@@ -1003,7 +1003,7 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-gauge .g-lbl b{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .art-gauge .g-lbl span{display:block;font-size:13px;line-height:1.4;color:var(--silver);margin-top:4px}
 .art-gauge .lo b{color:var(--blue-hi)}.art-gauge .ok b{color:#fff}.art-gauge .hi b{color:var(--red-hi)}
-@media (max-width:560px){.art-gauge{padding:16px 12px 14px}.art-gauge .g-lbl b{font-size:11px;letter-spacing:.05em}.art-gauge .g-lbl span{font-size:12px}}
+@media (max-width:560px){.art-gauge{padding:16px 12px 14px}.art-gauge .g-lbl b{font-size:12.5px;letter-spacing:.02em;text-transform:none}.art-gauge .g-lbl span{font-size:13px}}
 /* relógio biológico */
 .art-clock{margin-top:24px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 8px}
 .art-clock .ck-axis{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));font-family:var(--mono);font-size:11px;color:var(--muted);text-align:center;border-bottom:1px solid var(--line-2);padding-bottom:8px}
@@ -1032,7 +1032,7 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-flow .fl-q>span{width:30px;height:30px;border-radius:50%;background:var(--line-2);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:15px;color:#fff}
 .art-body .art-flow .fl-q p{margin:0;font-size:15.5px;line-height:1.45;color:var(--fg)}
 .art-flow em{font-style:normal;white-space:nowrap;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 11px;color:#fff}
-.art-flow em.pause{background:var(--red)}.art-flow em.down{background:#B57A12}.art-flow em.keep{background:var(--blue)}.art-flow em.up{background:#7A4DE0}
+.art-flow em.pause{background:var(--red)}.art-flow em.down{background:#8F5F0A}.art-flow em.keep{background:var(--blue)}.art-flow em.up{background:#7A4DE0}
 .art-flow .fl-no{position:relative;height:30px;margin-left:28px;padding-left:18px;font-family:var(--mono);font-size:11.5px;line-height:30px;color:var(--muted);border-left:2px dashed var(--line-2)}
 .art-body .art-flow .fl-end{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--silver)}
 @media (max-width:560px){.art-flow .fl-q{grid-template-columns:30px minmax(0,1fr)}.art-flow em{grid-column:2;justify-self:start;margin-top:-2px}}
@@ -1164,6 +1164,40 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-phone dd{margin:3px 0 0;font-size:14.5px;line-height:1.4;color:#fff}
 .art-phone .pn-tag{display:block;text-align:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
 @media (prefers-reduced-motion:no-preference){.art-gauge .ok,.art-clock .ck-t i,.art-levels .lv-bar i{transition:box-shadow .3s}}
+/* Leitura dos artigos: índice recolhível, progresso, botão Índice, compartilhar */
+.art-toc{scroll-margin-top:80px}
+.art-toc summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.art-toc summary::-webkit-details-marker{display:none}
+.art-toc summary b{margin-bottom:0}
+.art-toc details[open] summary{margin-bottom:8px}
+.art-toc .toc-n{display:none}
+@media (min-width:681px){.art-toc summary{pointer-events:none}}
+@media (max-width:680px){
+  .art-toc{padding:14px 16px}
+  .art-toc summary{cursor:pointer;min-height:24px}
+  .art-toc .toc-n{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;color:var(--blue-hi)}
+  .art-toc .toc-n::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+  .art-toc details[open] .toc-n::after{transform:translateY(1px) rotate(-135deg)}
+}
+.art-prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;pointer-events:none}
+.art-prog i{display:block;height:100%;background:var(--grad);transform:scaleX(0);transform-origin:0 50%}
+.art-idx{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:3;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);border-radius:999px;background:rgba(9,20,49,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--fg);font-family:var(--body);font-weight:600;font-size:14px;padding:11px 16px;box-shadow:0 10px 30px rgba(0,0,0,.5);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+.art-idx.on{opacity:1;visibility:visible;transform:none}
+.art-idx:hover{border-color:var(--blue-hi)}
+.art-idx svg{width:16px;height:16px;flex:none}
+@media (prefers-reduced-motion:reduce){.art-idx,.art-toc .toc-n::after{transition:none}}
+.art-end .art-share{cursor:pointer;font-family:inherit}
+/* Artigos no celular: carrossel das 4 lógicas e tamanho mínimo de letra */
+.art-body .art-swipe{display:none}
+@media (max-width:680px){
+  .art-shapes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-left:-16px;margin-right:-16px;padding:2px 16px 10px;scroll-padding-inline:16px;scrollbar-width:none;overscroll-behavior-x:contain}
+  .art-shapes::-webkit-scrollbar{display:none}
+  .art-shapes>div{flex:0 0 86%;scroll-snap-align:start}
+  .art-body .art-swipe{display:flex;align-items:center;gap:8px;margin:18px 0 0;font-family:var(--mono);font-size:12.5px;line-height:1.4;color:var(--blue-hi)}
+  .art-tag,.art-duo .ph,.art-phases .ph,.art-toc b,.art-table th,.art-meals time,.art-stats small,.art-kicker,.art-lock small,.art-clock .ck-g,.art-clock .ck-axis,.art-signals small,.art-flow>b,.art-flow .fl-no,.art-cmp td[data-l]::before,.art-acc .acc-zone span,.art-acc .acc-ss,.art-acc .acc-axis,.art-levels .lv-bar em,.art-week>b,.art-cycle .cy-n,.art-duo .mini i em,.art-phone dt,.art-phone .pn-tag,.art-phone .pn-top small{font-size:12px!important}
+  .art-week .wk span small{font-size:11px}
+  .art-meta,.art-body .art-note,.art-body .art-acc .acc-cap,.art-acc .acc-h span,.art-shapes .sh-cap,.art-shapes .chips span,.art-ladder .ld-steps span,.art-flow em,.art-cycle .cy-h span,.art-duo .mini-cap{font-size:13px!important}
+}
 /* Faixa gigante so aparece com o catalogo completo */
 body:not(.rails) .megatype{display:none}
 
@@ -1547,7 +1581,7 @@ body:not(.rails) .megatype{display:none}
   <div class="sheet-bar"><div class="wrap">
     <a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao catálogo</a>
     <img src="img/logo.png" alt="Virtus Peptides" width="372" height="154" class="cv-logo">
-  </div></div>
+  </div><div class="art-prog" aria-hidden="true"><i></i></div></div>
   <div class="wrap cv-body">
     <section id="artList">
       <div class="art-list-head">
@@ -1559,6 +1593,7 @@ body:not(.rails) .megatype{display:none}
     </section>
     <article class="art-read" id="artRead" hidden></article>
   </div>
+  <button class="art-idx" type="button" aria-label="Voltar ao índice do artigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Índice</button>
 </div>
 <template id="tpl-progressao-reducao-doses">
 <p class="art-lead">Duas pessoas iniciam o mesmo protocolo na mesma semana, usando o mesmo peptídeo e o mesmo lote. Trinta dias depois, uma relata saciedade estável, perda de medidas e ótima disposição; a outra diz que não sentiu nada e desconfia que o produto não funcionou. Na maioria das vezes, a diferença não está no frasco, mas em saber ler os sinais do corpo para ajustar a dose no momento certo.</p>
@@ -1627,6 +1662,7 @@ body:not(.rails) .megatype{display:none}
 
 <h2 id="logicas">As 4 lógicas de dosagem nos peptídeos (e onde entra o seu protocolo)</h2>
 <p>Um erro muito comum é achar que todos os peptídeos precisam de progressão de dose igual aos emagrecedores. Na prática, quase todos os compostos se encaixam em <b>4 lógicas diferentes de ajuste</b>:</p>
+<p class="art-swipe" aria-hidden="true">Arraste para o lado para ver as 4 lógicas →</p>
 <div class="art-shapes">
   <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 52H44V40H82V28H120V14H154" fill="none" stroke="#A97BFF" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">a dose sobe em degraus</span><h4>Escalonamento progressivo</h4><div class="chips"><span>Retatrutida</span><span>Tirzepatida</span><span>Cagrilintide</span></div><p>Metabólicos. Começam em faixa de adaptação e sobem em degraus conforme platô real e tolerância digestiva.</p></div>
   <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 14H50V32H98" fill="none" stroke="#FF5068" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M98 32V54H126V32" fill="none" stroke="#FF5068" stroke-width="3" stroke-dasharray="4 4" stroke-linejoin="round" vector-effect="non-scaling-stroke" opacity=".6"/><path d="M126 32H154" fill="none" stroke="#FF5068" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">ataque → manutenção → pausa</span><h4>Ataque, manutenção e pausa</h4><div class="chips"><span>BPC-157</span><span>TB-500</span><span>KPV</span></div><p>Reparo e inflamação. Não sobem indefinidamente; a dose acompanha a intensidade do sintoma ou da lesão, recua para manutenção após a melhora aguda e exige ciclo OFF.</p></div>
@@ -2923,7 +2959,7 @@ function closeSheet(){
 const ARTIGOS = [
   {slug:"progressao-reducao-doses", capa:"img/capa-progressao-doses.webp", capaAlt:"Frascos de Tirzepatida, Retatrutida, BPC-157 e TB-500 sobre uma linha de dose que sobe, se mantém, desce e pausa", titulo:"Progressão e redução de doses: quando aumentar, manter ou diminuir seus peptídeos", tag:"Protocolos e dosagem",
    resumo:"Por que os receptores se adaptam ao longo do ciclo, as 4 lógicas de ajuste de dose para Retatrutida, Tirzepatida, BPC-157, TB-500 e outros peptídeos, e como evitar a falsa sensação de que o protocolo parou de funcionar.",
-   leitura:"11 min de leitura", data:"Dezembro de 2026", zap:"Olá! Li o artigo sobre progressão e redução de doses no site e queria tirar uma dúvida."},
+   leitura:"14 min de leitura", data:"Dezembro de 2026", zap:"Olá! Li o artigo sobre progressão e redução de doses no site e queria tirar uma dúvida."},
   {slug:"keto-glp1", capa:"img/capa-keto-glp1-v2.webp", capaAlt:"Homem segurando prato com carnes, salmão, ovo, queijo e castanhas em uma academia caseira", titulo:"Keto e GLP‑1: combinando dietas cetogênicas com terapia peptídica", tag:"Emagrecimento",
    resumo:"Como a cetose e a semaglutida ou tirzepatida atuam juntas, macros e cardápio, eletrólitos, quem não deve combinar e como usar a cetose para sair do GLP-1 sem efeito rebote.",
    leitura:"11 min de leitura", data:"Novembro de 2026"},
@@ -2934,22 +2970,57 @@ const ARTIGOS = [
 const artBySlug = Object.fromEntries(ARTIGOS.map(a=>[a.slug,a]));
 document.getElementById("artGrid").innerHTML = ARTIGOS.map(a=>
   '<a class="art-card'+(a.capa?' has-cover':'')+'" href="#artigo-'+a.slug+'">'+(a.capa?'<img class="art-cover-sm" src="'+a.capa+'" alt="" loading="lazy" width="1200" height="675">':'')+'<span class="art-tag">'+esc(a.tag)+'</span><h3>'+esc(a.titulo)+'</h3><p>'+esc(a.resumo)+'</p><small>'+esc(a.leitura)+' · '+esc(a.data)+'</small><span class="more">Ler artigo →</span></a>').join("");
+/* Leitura dos artigos: posição salva, progresso, botão Índice e compartilhar */
+const SHARE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/></svg>';
+const artAv = document.getElementById("artigos"), artProg = artAv.querySelector(".art-prog i"), artIdx = artAv.querySelector(".art-idx");
+let artCur = "", artFresh = false, artTick = false, artPos = {};
+try{ artPos = JSON.parse(sessionStorage.getItem("virtus-art-pos")) || {}; }catch(e){}
+function artSavePos(){
+  if(!artCur || artAv.hidden) return;
+  artPos[artCur] = artAv.scrollTop;
+  try{ sessionStorage.setItem("virtus-art-pos", JSON.stringify(artPos)); }catch(e){}
+}
+window.addEventListener("pagehide", artSavePos);
+/* abrir um artigo por um link (card ou link no texto) começa do topo; voltar pelo navegador retoma de onde parou */
+document.addEventListener("click", e=>{ if(e.target.closest && e.target.closest('a[href^="#artigo-"]')) artFresh = true; }, true);
+function artUpdate(){
+  artTick = false;
+  const reading = !artAv.hidden && !document.getElementById("artRead").hidden;
+  const max = artAv.scrollHeight - artAv.clientHeight;
+  const p = reading && max > 0 ? Math.min(1, artAv.scrollTop / max) : 0;
+  artProg.style.transform = "scaleX(" + p.toFixed(4) + ")";
+  const toc = reading ? artAv.querySelector(".art-toc") : null;
+  artIdx.classList.toggle("on", !!toc && toc.getBoundingClientRect().bottom < 0);
+}
+artAv.addEventListener("scroll", ()=>{ if(!artTick){ artTick = true; requestAnimationFrame(artUpdate); } }, {passive:true});
+artIdx.addEventListener("click", ()=>{
+  const toc = artAv.querySelector(".art-toc"); if(!toc) return;
+  const d = toc.querySelector("details"); if(d) d.open = true;
+  toc.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+});
+function artShare(a){
+  const url = location.origin + "/artigos/" + a.slug + "/";
+  if(navigator.share){ navigator.share({title:a.titulo, url:url}).catch(()=>{}); return; }
+  window.open("https://wa.me/?text=" + encodeURIComponent(a.titulo + "\n" + url), "_blank", "noopener");
+}
 function showArticles(h){
   const list = document.getElementById("artList"), read = document.getElementById("artRead");
   const slug = h.indexOf("artigo-")===0 ? h.slice(7) : "";
   const a = artBySlug[slug], tpl = a && document.getElementById("tpl-"+slug);
-  if(!a || !tpl){ list.hidden = false; read.hidden = true; read.innerHTML = ""; try{ document.title = "Artigos · Virtus"; }catch(e){} return; }
+  if(!a || !tpl){ artCur = ""; list.hidden = false; read.hidden = true; read.innerHTML = ""; try{ document.title = "Artigos · Virtus"; }catch(e){} return; }
   const frag = tpl.content.cloneNode(true);
   const toc = Array.from(frag.querySelectorAll("h2[id]")).map(x=>'<li><a href="#" data-to="'+x.id+'">'+esc(x.textContent)+'</a></li>').join("");
   read.innerHTML = '<a class="art-back" href="#artigos">← Todos os artigos</a><span class="art-tag" style="display:block;width:max-content;margin-top:22px">'+esc(a.tag)+'</span>' +
     '<h1>'+esc(a.titulo)+'</h1><div class="art-meta"><span>'+esc(a.leitura)+'</span><span>'+esc(a.data)+'</span><span>Equipe Virtus</span></div>' +
     (a.capa ? '<img class="art-cover" src="'+a.capa+'" alt="'+esc(a.capaAlt||'')+'" width="1200" height="675">' : '') +
-    (toc ? '<nav class="art-toc" aria-label="Neste artigo"><b>Neste artigo</b><ol>'+toc+'</ol></nav>' : '') + '<div class="art-body"></div>' +
+    (toc ? '<nav class="art-toc" aria-label="Neste artigo"><details'+(matchMedia("(max-width:680px)").matches ? '' : ' open')+'><summary><b>Neste artigo</b><span class="toc-n">'+(toc.match(/<li>/g)||[]).length+' tópicos</span></summary><ol>'+toc+'</ol></details></nav>' : '') + '<div class="art-body"></div>' +
     '<div class="art-end"><a class="btn btn-line" href="#artigos">Ver todos os artigos</a><a class="btn btn-calc" href="#calculadora">Calculadora de Reconstituição</a>' +
-    (a.zap ? '<a class="btn btn-gold" href="'+wa(a.zap)+'" target="_blank" rel="noopener">'+WA_ICON+'Falar com a equipe Virtus</a>' : '') + '</div>';
+    (a.zap ? '<a class="btn btn-gold" href="'+wa(a.zap)+'" target="_blank" rel="noopener">'+WA_ICON+'Falar com a equipe Virtus</a>' : '') +
+    '<button class="btn btn-line art-share" type="button">'+SHARE_ICON+'Compartilhar</button></div>';
   read.querySelector(".art-body").appendChild(frag);
   read.querySelectorAll(".art-toc a").forEach(l=>l.addEventListener("click", e=>{ e.preventDefault(); const t = document.getElementById(l.dataset.to); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); }));
-  list.hidden = true; read.hidden = false;
+  read.querySelector(".art-share").addEventListener("click", ()=>artShare(a));
+  list.hidden = true; read.hidden = false; artCur = slug;
   try{ document.title = a.titulo + " · Virtus"; }catch(e){}
 }
 
@@ -2957,12 +3028,14 @@ function route(){
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
   const cv = document.getElementById("calculadora");
   const av = document.getElementById("artigos");
+  artSavePos(); const artNew = artFresh; artFresh = false;
   if(h === "artigos" || h.indexOf("artigo-") === 0){
     if(!sheet.hidden){ sheet.hidden = true; sheet.innerHTML = ""; }
     if(!cv.hidden) cv.hidden = true;
     if(av.hidden){ lastScroll = window.scrollY; av.hidden = false; }
-    showArticles(h); av.scrollTop = 0;
+    showArticles(h); av.scrollTop = (artCur && !artNew && artPos[artCur]) || 0;
     document.body.style.overflow = "hidden";
+    artUpdate();
     return;
   }
   if(!av.hidden){ av.hidden = true; document.body.style.overflow = ""; document.title = "Catálogo Virtus"; if(h !== "calculadora" && !(h && bySlug[h])) window.scrollTo(0, lastScroll); }

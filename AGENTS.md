@@ -9,7 +9,7 @@ O domínio foi registrado no Netlify e o **DNS continua no Netlify** (4 registro
   - topo, banner da Black Week e carrossel de blends;
   - abertura com vitrine de frascos passando, busca instantânea e faixa de confiança;
   - categorias (chips com pílula deslizante e ícones), catálogo e fichas dos produtos (abrem por `#slug`);
-  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`);
+  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`). Cada artigo tem também uma página própria só para a prévia de compartilhamento (WhatsApp): `artigos/<slug>/index.html`, com `og:*` e imagem `img/og-artigo-<slug>.jpg` (1200x630, JPG), que redireciona para `#artigo-<slug>`. **Artigo novo precisa dessa página e dessa imagem**; o botão "Compartilhar" do artigo envia esse endereço;
   - lista de pedido (carrinho que envia um único pedido pelo WhatsApp, salvo em `localStorage` com a chave `virtus-lista-v1`).
 - `dados/precos.js`: preços do catálogo. **Mudar preço é aqui**, não no `index.html`.
 - `dados/estoque.js`: selos `"esgotado"` e `"ultimas"` (ou `{status:"ultimas", max:2}`, que limita a quantidade).
