@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="claro">
 <head>
 <meta charset="utf-8">
+<script>/* Tema: claro e o padrao; "escuro" salvo no aparelho vale para o site todo */try{if(localStorage.getItem("virtus-tema")==="escuro")document.documentElement.classList.remove("claro")}catch(e){}</script>
 <script>if(Date.now()<=Date.parse("2026-11-27T23:59:59-03:00"))document.documentElement.classList.add("black")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página não encontrada · Virtus</title>
@@ -13,6 +14,9 @@
 <style>
 :root{--bg:#040A1A;--panel:#091431;--fg:#F2F5FB;--silver:#BAC5DC;--accent:#2D63FF;--red:#E0203F;--glow:rgba(45,99,255,.25)}
 html.black{--bg:#0B0C0E;--panel:#16171C;--silver:#C8C9CE;--accent:#E0203F;--glow:rgba(224,32,63,.28)}
+/* Tema claro (padrao do site) */
+html.claro{--bg:#FFFFFF;--panel:#F5F7FC;--fg:#0A1536;--silver:#3D4A6C;--glow:rgba(45,99,255,.12);color-scheme:light}
+html.claro .logo{filter:brightness(0)}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 16px;background:radial-gradient(60% 50% at 50% 30%,var(--glow),transparent 70%),var(--bg);color:var(--fg);font-family:"IBM Plex Sans",Arial,sans-serif;text-align:center}

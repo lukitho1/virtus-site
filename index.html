@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="claro">
 <head>
 <meta charset="utf-8">
+<script>/* Tema: claro e o padrao; "escuro" salvo no aparelho vale para o site todo */try{if(localStorage.getItem("virtus-tema")==="escuro")document.documentElement.classList.remove("claro")}catch(e){}</script>
 <script>/* TEMA BLACK: liga ate o fim da Black */if(Date.now()<=Date.parse("2026-11-27T23:59:59-03:00"))document.documentElement.classList.add("black")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Virtus Biohacking: biblioteca e comunidade sobre peptídeos, com protocolos de pesquisa, artigos e calculadora de reconstituição.">
@@ -18,7 +19,7 @@
 <meta property="og:image:alt" content="Virtus Biohacking · Comunidade e biblioteca">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://virtusbiohacking.com/img/og-comunidade.jpg">
-<meta name="theme-color" content="#050507">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="img/marca.png">
 <link rel="apple-touch-icon" href="img/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -1050,7 +1051,7 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-cmp td{font-family:var(--body)!important;font-size:14.5px!important;line-height:1.5;vertical-align:top;color:#DCE3F1!important}
 .art-cmp td:first-child{white-space:nowrap}
 .art-cmp .pep{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff}
-.art-cmp .pep img{width:30px;height:45px;object-fit:cover;border-radius:6px;mix-blend-mode:lighten;flex:none}
+.art-cmp .pep img{width:30px;height:45px;object-fit:contain;flex:none}
 @media (max-width:680px){
   .art-cmp{border:0;overflow:visible}
   .art-cmp thead{display:none}
@@ -1094,12 +1095,11 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-ladder .ld-notes span{font-size:13.5px;line-height:1.45;color:var(--silver);border:1px solid var(--line-2);border-radius:10px;padding:9px 12px;background:var(--bg)}
 .art-ladder .ld-notes span:last-child{border-color:rgba(255,80,104,.4)}
 /* cards com foto do frasco */
-.art-phases .pk{display:grid;grid-template-columns:78px minmax(0,1fr);gap:16px;align-items:start}
-.art-phases .pk img{width:78px;height:117px;object-fit:cover;border-radius:10px;mix-blend-mode:lighten}
+.art-phases .pk{display:block}
+.art-phases .pk img{width:78px;height:117px;object-fit:contain}
 .art-phases .pk .lk{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13.5px;font-weight:600}
 .art-phases .pk .lk a{color:var(--blue-hi);text-decoration:none}
 .art-phases .pk .lk a:hover{color:#fff}
-@media (max-width:480px){.art-phases .pk{grid-template-columns:56px minmax(0,1fr);gap:12px}.art-phases .pk img{width:56px;height:84px}}
 /* BPC-157: faixas por objetivo */
 .art-levels{display:grid;gap:10px;margin-top:22px}
 .art-levels>div{border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:14px 18px 16px}
@@ -1194,7 +1194,7 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-view.claro .art-tema .lua{display:block}
 @media (max-width:480px){.art-tema span{display:none}.art-tema{padding:7px 9px;margin-right:8px}}
 .art-view.claro{--bg:#F3F6FB;--panel:#FFFFFF;--panel-2:#EEF2FA;--line:#E3E9F3;--line-2:#D3DBEA;--fg:#0A1536;--silver:#3D4A6C;--muted:#5B6785;--blue-hi:#1F4FE0;--red-hi:#C8183A;color:var(--fg);background-color:var(--bg);background-image:radial-gradient(60% 40% at 100% 0%,rgba(45,99,255,.07),transparent 70%);color-scheme:light}
-.art-view.claro .sheet-bar{--fg:#F2F5FB;--line-2:rgba(110,150,255,.32);--blue-hi:#7FA4FF;color:#F2F5FB}
+/* barra do topo dos artigos segue o tema do site (no claro, fundo claro e logo escura) */
 .art-view.claro .art-body p,.art-view.claro .art-body li,.art-view.claro .art-timeline span{color:#26324F}
 .art-view.claro .art-body b,.art-view.claro .art-body h3,.art-view.claro .art-faq summary,.art-view.claro .art-signals h4,.art-view.claro .art-shapes h4,.art-view.claro .art-gauge .ok b,.art-view.claro .art-acc .acc-h b,.art-view.claro .art-duo .art-dose b,.art-view.claro .art-ladder .ld-steps b,.art-view.claro .art-levels .lv-h b,.art-view.claro .art-cycle .cy-h b,.art-view.claro .art-cycle .cy-leg b,.art-view.claro .art-cmp .pep,.art-view.claro .art-flow .fl-q>span,.art-view.claro .art-toc a:hover,.art-view.claro .art-phases .pk .lk a:hover{color:var(--fg)}
 .art-view.claro .art-cmp td{color:#26324F!important}
@@ -1325,6 +1325,38 @@ body:not(.rails) .megatype{display:none}
 .foot-col .contact.com{display:block;max-width:34ch}
 @media (max-width:680px){.hero-cta .btn{flex:1 1 100%}.ask{padding:16px}.lib-card{padding:20px}}
 @media (prefers-reduced-motion:reduce){.ask-q,.lib-card{transition:none}.ask-q:hover,.lib-card:hover{transform:none}}
+
+/* ===== Tema claro (padrao do site). O escuro e opcao do visitante: html sem a classe "claro" ===== */
+.tema-btn{flex:none;width:40px;height:40px;padding:0;border-radius:999px;border:1.5px solid var(--line-2);background:transparent;color:var(--fg);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.tema-btn:hover{border-color:var(--blue-hi)}
+.tema-btn svg{width:18px;height:18px}
+.tema-btn .lua,html.claro .tema-btn .sol,html.claro .art-tema .sol{display:none}
+html.claro .tema-btn .lua,html.claro .art-tema .lua{display:block}
+.m-actions .tema-btn{border:0;width:42px;height:42px;border-radius:12px}
+@media (min-width:681px) and (max-width:1120px){.top .lg{display:none}.top .sm{display:inline}.top-actions{gap:8px}.top .btn{padding:9px 14px}}
+.calc-view .sheet-bar .art-tema{margin-left:auto}
+html.claro{--bg:#FFFFFF;--panel:#F5F7FC;--panel-2:#EEF2FA;--line:#E3E9F3;--line-2:#D3DBEA;--fg:#0A1536;--silver:#3D4A6C;--muted:#5B6785;--blue-hi:#1F4FE0;--red-hi:#C8183A;color-scheme:light}
+html.claro body{background-image:radial-gradient(60% 40% at 100% 0%,rgba(45,99,255,.07),transparent 70%),radial-gradient(50% 35% at 0% 55%,rgba(45,99,255,.04),transparent 70%)}
+html.claro .top,html.claro .sheet-bar{background:rgba(255,255,255,.9);border-bottom-color:var(--line)}
+html.claro .brand img,html.claro .m-menu-head img,html.claro .foot-logo,html.claro .cv-logo,html.claro .foot-wolf{filter:brightness(0)}
+html.claro .foot-wolf{opacity:.05}
+html.claro .orbs i{opacity:.13}
+html.claro .orbs i:nth-child(2){opacity:.09}
+html.claro .orbs i:nth-child(3){opacity:.06}
+html.claro .ask{background:var(--panel);box-shadow:0 18px 44px rgba(10,21,54,.09)}
+html.claro .ask-q{background:#fff}
+html.claro .lib-card{background:#fff}
+html.claro .lib-card .lib-n{color:rgba(10,21,54,.06)}
+html.claro .lib-card:hover,html.claro .art-card:hover{box-shadow:0 14px 34px rgba(45,99,255,.12)}
+html.claro .foot-glow{opacity:.35}
+html.claro .fab{box-shadow:0 10px 26px rgba(10,21,54,.18),0 6px 18px rgba(224,32,63,.25)}
+html.claro .m-menu-bg{background:rgba(10,21,54,.35)}
+html.claro .syringe-svg line[stroke="#BAC5DC"],html.claro .syringe-svg rect[stroke="#BAC5DC"]{stroke:#5B6785}
+html.claro .syringe-svg path[fill="#BAC5DC"]{fill:#5B6785}
+html.claro .syringe-svg text{fill:#3D4A6C}
+html.claro .syringe-svg rect[fill="#0D1A3D"]{fill:#E3E9F3}
+html.claro .syringe-svg rect[fill="#1C2C5C"]{fill:#C3CDE2}
+html.claro .syringe-svg rect[stroke="#7F8DAD"]{stroke:#5B6785}
 </style>
 </head>
 <body>
@@ -1345,8 +1377,10 @@ body:not(.rails) .megatype{display:none}
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
       <span class="lg">Entrar na comunidade</span><span class="sm">Comunidade</span>
     </a>
+    <button type="button" class="tema-btn" aria-label="Usar fundo escuro"><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     </div>
     <div class="m-actions">
+      <button type="button" class="tema-btn" aria-label="Usar fundo escuro"><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
       <button type="button" class="m-ic" id="mMenuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -1497,6 +1531,7 @@ body:not(.rails) .megatype{display:none}
 <div class="calc-view" id="calculadora" hidden role="dialog" aria-modal="true" aria-labelledby="calcTitle">
   <div class="sheet-bar"><div class="wrap">
     <a class="back" href="#" id="calcBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao início</a>
+    <button class="art-tema" type="button" aria-label="Usar fundo escuro"><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Fundo claro</span></button>
     <img src="img/logo.png" alt="Virtus Biohacking" width="372" height="154" class="cv-logo">
   </div></div>
   <div class="wrap cv-body">
@@ -1662,10 +1697,10 @@ body:not(.rails) .megatype{display:none}
 <div class="art-table art-cmp"><table>
   <thead><tr><th>Peptídeo</th><th>Lógica da dose</th><th>Quando progredir</th><th>Quando reduzir ou pausar</th></tr></thead>
   <tbody>
-    <tr><td><span class="pep"><img src="img/retatrutida-40.webp" alt="" width="30" height="45" loading="lazy">Retatrutida</span></td><td data-l="Lógica da dose">Escalonamento gradual 1x/semana</td><td data-l="Quando progredir">Após 2 a 4 semanas sem redução de apetite ou em platô real com boa tolerância</td><td data-l="Quando reduzir ou pausar">Reduzir se houver náusea intensa, vômito ou dificuldade de ingerir proteína</td></tr>
-    <tr><td><span class="pep"><img src="img/tirzepatida.webp" alt="" width="30" height="45" loading="lazy">Tirzepatida</span></td><td data-l="Lógica da dose">Escalonamento mensal 1x/semana</td><td data-l="Quando progredir">A cada 4 semanas se o peso ou o apetite estagnar com boa tolerância</td><td data-l="Quando reduzir ou pausar">Recuar um degrau se colaterais digestivos comprometerem hidratação ou nutrição</td></tr>
-    <tr><td><span class="pep"><img src="img/bpc-157-10.webp" alt="" width="30" height="45" loading="lazy">BPC-157</span></td><td data-l="Lógica da dose">Faixa definida pelo objetivo</td><td data-l="Quando progredir">Subir de 250 mcg para 500 mcg em lesão ativa ou baixa resposta inicial</td><td data-l="Quando reduzir ou pausar">Reduzir para manutenção após alívio agudo; seguir 5 dias ON / 2 dias OFF</td></tr>
-    <tr><td><span class="pep"><img src="img/tb-500-10.webp" alt="" width="30" height="45" loading="lazy">TB-500</span></td><td data-l="Lógica da dose">Ação sistêmica cumulativa</td><td data-l="Quando progredir">Ajustar apenas com orientação em lesões crônicas extensas</td><td data-l="Quando reduzir ou pausar">Cumprir pausa obrigatória de 4 semanas após ciclo de 8 a 12 semanas</td></tr>
+    <tr><td><span class="pep">Retatrutida</span></td><td data-l="Lógica da dose">Escalonamento gradual 1x/semana</td><td data-l="Quando progredir">Após 2 a 4 semanas sem redução de apetite ou em platô real com boa tolerância</td><td data-l="Quando reduzir ou pausar">Reduzir se houver náusea intensa, vômito ou dificuldade de ingerir proteína</td></tr>
+    <tr><td><span class="pep">Tirzepatida</span></td><td data-l="Lógica da dose">Escalonamento mensal 1x/semana</td><td data-l="Quando progredir">A cada 4 semanas se o peso ou o apetite estagnar com boa tolerância</td><td data-l="Quando reduzir ou pausar">Recuar um degrau se colaterais digestivos comprometerem hidratação ou nutrição</td></tr>
+    <tr><td><span class="pep">BPC-157</span></td><td data-l="Lógica da dose">Faixa definida pelo objetivo</td><td data-l="Quando progredir">Subir de 250 mcg para 500 mcg em lesão ativa ou baixa resposta inicial</td><td data-l="Quando reduzir ou pausar">Reduzir para manutenção após alívio agudo; seguir 5 dias ON / 2 dias OFF</td></tr>
+    <tr><td><span class="pep">TB-500</span></td><td data-l="Lógica da dose">Ação sistêmica cumulativa</td><td data-l="Quando progredir">Ajustar apenas com orientação em lesões crônicas extensas</td><td data-l="Quando reduzir ou pausar">Cumprir pausa obrigatória de 4 semanas após ciclo de 8 a 12 semanas</td></tr>
   </tbody>
 </table></div>
 
@@ -1709,8 +1744,8 @@ body:not(.rails) .megatype{display:none}
 </div>
 <p class="art-note">UI na mesma diluição (40 mg em 2 ml). Mudou a diluição? Refaça a conta na <a href="#calculadora">Calculadora de Reconstituição</a>.</p>
 <div class="art-phases">
-  <div class="pk"><img src="img/retatrutida-40.webp" alt="Frasco de Retatrutida 40 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Retatrutida (GLP-1 / GIP / Glucagon)</span><p>Além de controlar saciedade e insulina, ativa o receptor de glucagon, estimulando gasto energético e queima de gordura visceral e hepática. No início, a supressão de apetite pode parecer mais suave do que na Tirzepatida em doses altas, mas o efeito metabólico cresce de forma consistente na faixa certa.</p><div class="lk"><a href="protocolos/retatrutida/">Ver protocolo →</a></div></div></div>
-  <div class="pk"><img src="img/tirzepatida.webp" alt="Frasco de Tirzepatida 60 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Tirzepatida (GLP-1 / GIP)</span><p>Entrega controle marcante de saciedade e glicemia, com escalonamento clássico a cada 4 semanas (partindo de 2,5 mg para 5 mg, 7,5 mg e faixas seguintes). Ao migrar de uma dose moderada ou alta de Tirzepatida para Retatrutida, lembre que a equivalência em miligramas não é igual, e a dose mínima inicial pode parecer leve até o ajuste correto.</p><div class="lk"><a href="protocolos/tirzepatida/">Ver protocolo →</a></div></div></div>
+  <div class="pk"><div><span class="ph">Retatrutida (GLP-1 / GIP / Glucagon)</span><p>Além de controlar saciedade e insulina, ativa o receptor de glucagon, estimulando gasto energético e queima de gordura visceral e hepática. No início, a supressão de apetite pode parecer mais suave do que na Tirzepatida em doses altas, mas o efeito metabólico cresce de forma consistente na faixa certa.</p><div class="lk"><a href="protocolos/retatrutida/">Ver protocolo →</a></div></div></div>
+  <div class="pk"><div><span class="ph">Tirzepatida (GLP-1 / GIP)</span><p>Entrega controle marcante de saciedade e glicemia, com escalonamento clássico a cada 4 semanas (partindo de 2,5 mg para 5 mg, 7,5 mg e faixas seguintes). Ao migrar de uma dose moderada ou alta de Tirzepatida para Retatrutida, lembre que a equivalência em miligramas não é igual, e a dose mínima inicial pode parecer leve até o ajuste correto.</p><div class="lk"><a href="protocolos/tirzepatida/">Ver protocolo →</a></div></div></div>
 </div>
 <figure class="art-fig wide"><!-- Foto: Victor Freitas / Unsplash (Licença Unsplash) --><img src="img/foto-progressao-treino.webp" alt="Mulher segurando a barra com anilhas antes de um levantamento terra na academia" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <div class="art-box"><p><b>Por que subir rápido demais sabota o resultado:</b> forçar uma dose alta antes da adaptação causa aversão à comida. Quando você não consegue ingerir proteína suficiente (meta prática de 1,6 a 2,2 g por quilo de peso alvo) nem treinar força, o corpo perde massa muscular junto com gordura. O objetivo é apetite controlado, não estômago travado.</p></div>
@@ -2185,8 +2220,9 @@ const FICHAS = new Set(["semax","n-acetyl-semax","n-acetyl-selank","selank","ill
 let lastScroll = 0;
 
 /* Artigos */
+/* Capa do artigo de progressão: foto de Thirdman / Pexels (licença Pexels, uso livre) */
 const ARTIGOS = [
-  {slug:"progressao-reducao-doses", capa:"img/capa-progressao-doses.webp", capaAlt:"Frascos de Tirzepatida, Retatrutida, BPC-157 e TB-500 sobre uma linha de dose que sobe, se mantém, desce e pausa", titulo:"Progressão e redução de doses: quando aumentar, manter ou diminuir seus peptídeos", tag:"Protocolos e dosagem",
+  {slug:"progressao-reducao-doses", capa:"img/capa-progressao-doses-v2.webp", capaAlt:"Seringa apoiada sobre frascos de vidro", titulo:"Progressão e redução de doses: quando aumentar, manter ou diminuir seus peptídeos", tag:"Protocolos e dosagem",
    resumo:"Por que os receptores se adaptam ao longo do ciclo, as 4 lógicas de ajuste de dose para Retatrutida, Tirzepatida, BPC-157, TB-500 e outros peptídeos, e como evitar a falsa sensação de que o protocolo parou de funcionar.",
    leitura:"14 min de leitura", data:"Dezembro de 2026"},
   {slug:"keto-glp1", capa:"img/capa-keto-glp1-v2.webp", capaAlt:"Homem segurando prato com carnes, salmão, ovo, queijo e castanhas em uma academia caseira", titulo:"Keto e GLP‑1: combinando dietas cetogênicas com terapia peptídica", tag:"Emagrecimento",
@@ -2230,17 +2266,18 @@ artIdx.addEventListener("click", ()=>{
   const d = toc.querySelector("details"); if(d) d.open = true;
   toc.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
 });
-/* Fundo da leitura dos artigos: abre no claro; quem preferir troca para o escuro (a escolha fica salva no aparelho) */
-const artTemaBtn = artAv.querySelector(".art-tema");
-function artTema(claro){
+/* Tema do site: abre no claro; quem preferir troca para o escuro (vale para o site todo e fica salvo no aparelho) */
+const temaBtns = Array.from(document.querySelectorAll(".tema-btn, .art-tema"));
+function setTema(claro){
+  document.documentElement.classList.toggle("claro", claro);
   artAv.classList.toggle("claro", claro);
-  artTemaBtn.querySelector("span").textContent = claro ? "Fundo escuro" : "Fundo claro";
-  artTemaBtn.setAttribute("aria-label", claro ? "Ler com fundo escuro" : "Ler com fundo claro");
+  temaBtns.forEach(b=>{ const t = b.querySelector("span"); if(t) t.textContent = claro ? "Fundo escuro" : "Fundo claro"; b.setAttribute("aria-label", claro ? "Usar fundo escuro" : "Usar fundo claro"); });
+  const m = document.querySelector('meta[name="theme-color"]'); if(m) m.content = claro ? "#FFFFFF" : "#040A1A";
 }
-let artClaro = true;
-try{ artClaro = localStorage.getItem("virtus-art-tema") !== "escuro"; }catch(e){}
-artTema(artClaro);
-artTemaBtn.addEventListener("click", ()=>{ artClaro = !artClaro; artTema(artClaro); try{ localStorage.setItem("virtus-art-tema", artClaro ? "claro" : "escuro"); }catch(e){} });
+setTema(document.documentElement.classList.contains("claro"));
+temaBtns.forEach(b=>b.addEventListener("click", ()=>{ const claro = !document.documentElement.classList.contains("claro"); setTema(claro); try{ localStorage.setItem("virtus-tema", claro ? "claro" : "escuro"); }catch(e){} }));
+/* voltando de outra pagina do site (ex.: fichas), segue a escolha feita la */
+window.addEventListener("pageshow", ()=>{ let c = true; try{ c = localStorage.getItem("virtus-tema") !== "escuro"; }catch(e){} if(c !== document.documentElement.classList.contains("claro")) setTema(c); });
 function artShare(a){
   const url = location.origin + "/artigos/" + a.slug + "/";
   if(navigator.share){ navigator.share({title:a.titulo, url:url}).catch(()=>{}); return; }

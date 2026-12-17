@@ -9,12 +9,17 @@ O domínio foi registrado no Netlify e o **DNS continua no Netlify** (4 registro
   - topo, abertura com "Dúvidas comuns", biblioteca (protocolos, artigos e calculadora), artigos recentes, comunidade, como funciona e dúvidas frequentes;
   - **toda chamada para ação leva à comunidade do WhatsApp** (`https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi`, constante `COMMUNITY` no script). O site não fala em compra, preço ou pedido;
   - endereços antigos de produto (`#<slug>`) abrem a ficha de pesquisa em `protocolos/#ficha/<slug>`;
-  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`). Cada artigo tem também uma página própria só para a prévia de compartilhamento (WhatsApp): `artigos/<slug>/index.html`, com `og:*` e imagem `img/og-artigo-<slug>.jpg` (1200x630, JPG), que redireciona para `#artigo-<slug>`. **Artigo novo precisa dessa página e dessa imagem**; o botão "Compartilhar" do artigo envia esse endereço. A leitura dos artigos abre com **fundo claro** (classe `claro` em `#artigos`, paleta `--paper`/`--ink`); o botão "Fundo escuro" na barra do topo troca e a escolha fica salva em `localStorage` (`virtus-art-tema`). Componente novo de artigo precisa ficar legível nos dois fundos.
+  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`). Cada artigo tem também uma página própria só para a prévia de compartilhamento (WhatsApp): `artigos/<slug>/index.html`, com `og:*` e imagem `img/og-artigo-<slug>.jpg` (1200x630, JPG), que redireciona para `#artigo-<slug>`. **Artigo novo precisa dessa página e dessa imagem**; o botão "Compartilhar" do artigo envia esse endereço. Os artigos seguem o tema do site (classe `claro` também em `#artigos`).
 - `blends/1` a `blends/8`: só redirecionam para o início (eram ofertas da Black Week).
 - `dados/metricas.js`: ID do Umami (métricas sem cookies). Vazio = métricas desligadas.
 - `protocolos/`: biblioteca de protocolos, de outro autor. Lista em `protocolos/index.html` + `protocolos.js`; cada ficha em `protocolos/<slug>/index.html`, com estilo compartilhado em `protocolos/bpc-157/bpc-157.css` e `bpc-157.js` (que mostra o botão "Tirar dúvidas na comunidade").
-- `img/`: logo (`logo.png`, "VIRTUS / BIOHACKING"; o "BIOHACKING" é Montserrat), fotos dos frascos em `.webp` (600x900, usadas nas fichas e artigos), capas e fotos dos artigos, ícones (`icone-180/192/512.png`), prévia de compartilhamento da página inicial (`og-comunidade.jpg`).
+- `img/`: logo (`logo.png`, "VIRTUS / BIOHACKING"; o "BIOHACKING" é Montserrat; no tema claro fica escura por `filter`), fotos reais de frascos **sem marca** no topo das fichas (`foto-frasco-<categoria>.webp`, 720x960, Pexels, uso livre; crédito no `bpc-157.js`), capas e fotos dos artigos, ícones (`icone-180/192/512.png`), prévia de compartilhamento da página inicial (`og-comunidade.jpg`).
 - `CNAME`, `.nojekyll`, `404.html`, `manifest.webmanifest`: infraestrutura do GitHub Pages. Não apagar.
+
+## Tema claro e escuro
+- **O site todo abre com fundo claro** (classe `claro` no `<html>` de cada página, inclusive fichas, biblioteca e 404). O botão de sol/lua troca para o escuro, e a escolha fica salva em `localStorage` (`virtus-tema`) e vale para todas as páginas (um script no `<head>` aplica antes de pintar).
+- Cores do claro: `html.claro{...}` no `index.html`, em `protocolos/protocolos.css` e em `protocolos/bpc-157/bpc-157.css`. Componente novo precisa ficar legível nos dois fundos; cores fixas (`#fff`, fundos escuros) precisam de regra `html.claro` própria.
+- Nunca mostre frasco com rótulo de marca (nem Virtus nem de terceiros).
 
 ## Comportamentos com data marcada
 - O tema Black (classe `html.black`) já se desligou sozinho em 27/11/2026. O banner, os blends e os preços da Black saíram do site junto com o catálogo.

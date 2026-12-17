@@ -330,3 +330,37 @@ html.fx .closing .catalog-button{background:#fff;color:#0B0C0E;border:0}
 }
 @media (prefers-reduced-motion:reduce){.fx-hero::after,.fx-vial img{animation:none}}
 @media print{.fx-toc,.fx-buy,.fx-mbar,.fx-prevnext,.fx-calc,.fx-syr,.fx-progress{display:none!important}.fx-body{display:block}.fx .fx-rv{opacity:1!important;transform:none!important}.fx-refs .references{display:block}}
+/* foto real de frascos (sem marca) no topo da ficha: cartao com cantos arredondados */
+.fx-vial img[src*="foto-frasco-"]{-webkit-mask:none;mask:none;animation:none;aspect-ratio:3/4;max-width:300px;max-height:none;object-fit:cover;border-radius:22px;border:1px solid var(--fx-line2);filter:none;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+@media (max-width:680px){.fx-vial img[src*="foto-frasco-"]{width:100%;max-width:none;aspect-ratio:16/10;object-position:50% 55%;border-radius:18px}}
+/* ===== Tema claro (padrao do site). O escuro e opcao do visitante: html sem a classe "claro" ===== */
+.tema-btn{flex:none;width:38px;height:38px;padding:0;border-radius:999px;border:1.5px solid var(--fx-line2,#29344a);background:transparent;color:inherit;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.tema-btn:hover{border-color:var(--fx-red-hi,#ff607b)}
+.tema-btn svg{width:17px;height:17px}
+.tema-btn .lua,html.claro .tema-btn .sol{display:none}
+html.claro .tema-btn .lua{display:block}
+.header-inner .nav-back{margin-left:auto}
+.header-inner .tema-btn{margin-left:10px}
+html.claro{color-scheme:light;--background:#FFFFFF;--surface:#F5F7FC;--surface-high:#EEF2FA;--border:#D3DBEA;--text:#24304F;--muted:#5B6785;--white:#0A1536;--accent:#C8183A;--accent-fill:#E0203F;--blue:#1F4FE0}
+html.claro.fx{--fx-bg:#FFFFFF;--fx-panel:#F5F7FC;--fx-panel2:#EEF2FA;--fx-line:#E3E9F3;--fx-line2:#D3DBEA;--fx-fg:#0A1536;--fx-silver:#3D4A6C;--fx-muted:#5B6785;--fx-red:#E0203F;--fx-red-hi:#C8183A;--fx-amber:#9A6200}
+html.claro .brand img{filter:brightness(0)}
+html.claro .fx-hero{background:radial-gradient(70% 120% at 100% 0%,rgba(224,32,63,.10),transparent 60%),linear-gradient(160deg,#FFFFFF,#F3F6FB)}
+html.claro .fx-hero::after{opacity:.45}
+html.claro.fx .site-header.fx-top{background:rgba(255,255,255,.9)}
+html.claro .category{color:#0B6B4F;border-color:rgba(31,169,127,.45);background:rgba(31,169,127,.10)}
+html.claro .tagline{color:var(--fx-silver,#3D4A6C)}
+html.claro .review-note,html.claro .editorial{background:var(--fx-panel,#F5F7FC);border-color:var(--fx-line2,#D3DBEA)}
+html.claro .review-note strong,html.claro .editorial h2{color:var(--fx-red-hi,#C8183A)}
+html.claro .review-note p{color:var(--fx-silver,#3D4A6C)}
+html.claro .review-note a,html.claro .editorial a{color:#1F4FE0}
+html.claro.fx h1,html.claro .fx-facts b,html.claro .fx-toc a:hover,html.claro .fx-toc a.on,html.claro .fx-toc a.on i,html.claro.fx .protocol-section h2,html.claro.fx .editorial h2,html.claro.fx .protocol-section strong,html.claro.fx .row-label,html.claro.fx td:last-child,html.claro.fx .fx-mat-card h3,html.claro .fx-pn b,html.claro .fx-btn-line:hover,html.claro.fx .nav-back:hover,html.claro.fx .page-tools button:hover{color:var(--fx-fg)}
+html.claro .fx-facts div{background:#fff}
+html.claro.fx th{background:var(--fx-panel2)}
+html.claro.fx tbody tr:hover{background:rgba(10,21,54,.03)}
+html.claro .fx-pn img,html.claro .fx-pn .ph{background:#fff}
+html.claro .fx-vial img[src*="foto-frasco-"]{box-shadow:0 18px 40px rgba(10,21,54,.14)}
+html.claro .fx-toc{background:rgba(255,255,255,.94)}
+html.claro .fx-mbar{background:rgba(255,255,255,.95);border-top-color:var(--fx-line)}
+html.claro.fx .closing h2{color:#fff}
+html.claro .fx-toc a i{color:var(--fx-muted)}
+html.claro .fx-toc a.on i{color:var(--fx-red-hi)}

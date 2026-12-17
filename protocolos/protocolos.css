@@ -189,3 +189,21 @@ footer .foot{align-items:center}
   .card-price{top:10px;right:10px}
 }
 @media (prefers-reduced-motion:reduce){.protocol-card,.card-thumb img{transition:none!important}}
+/* ===== Tema claro (padrao do site). O escuro e opcao do visitante: html sem a classe "claro" ===== */
+.tema-btn{flex:none;width:38px;height:38px;padding:0;border-radius:999px;border:1.5px solid var(--lx-line2,#2a3951);background:transparent;color:inherit;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.tema-btn:hover{border-color:var(--lx-red-hi,#ff7189)}
+.tema-btn svg{width:17px;height:17px}
+.tema-btn .lua,html.claro .tema-btn .sol{display:none}
+html.claro .tema-btn .lua{display:block}
+.site-header nav .tema-btn{margin-left:4px}
+html.claro{color-scheme:light;--background:#FFFFFF;--surface:#F5F7FC;--surface-raised:#EEF2FA;--border:#D3DBEA;--text:#0A1536;--muted:#5B6785;--red:#C8183A;--focus:#1F4FE0;--lx-bg:#FFFFFF;--lx-panel:#F5F7FC;--lx-line:#E3E9F3;--lx-line2:#D3DBEA;--lx-fg:#0A1536;--lx-silver:#3D4A6C;--lx-muted:#5B6785;--lx-red:#E0203F;--lx-red-hi:#C8183A}
+html.claro body{background-image:radial-gradient(60% 40% at 100% 0%,rgba(224,32,63,.05),transparent 70%)!important}
+html.claro .brand img,html.claro .foot-logo{filter:brightness(0)}
+html.claro .site-header{background:rgba(255,255,255,.9)!important}
+html.claro .nav-extra:hover,html.claro .goal-chip:hover{color:var(--lx-fg);background:rgba(10,21,54,.05)}
+html.claro .goal-chip:hover{border-color:rgba(10,21,54,.3)}
+html.claro #index-title,html.claro .group-letter,html.claro .card-name{color:var(--lx-fg)!important}
+html.claro .goal-chips{background:rgba(255,255,255,.92)}
+html.claro .alphabet [aria-pressed=true]{color:var(--lx-red-hi)!important}
+html.claro .card-thumb{background:radial-gradient(120% 80% at 50% 30%,#FFFFFF,#EEF2FA 72%)}
+html.claro #details a{color:#1F4FE0}

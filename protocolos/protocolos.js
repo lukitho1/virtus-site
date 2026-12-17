@@ -431,7 +431,6 @@ for (const letter of ['', ...new Set(records.map(firstLetter))]) {
 const standalonePages = new Set(['bpc-157', 'ghk-cu', 'glutationa', 'glow', 'klow', 'kpv', 'melanotan-2', 'mots-c', 'pt-141', 'retatrutida', 'semax', 'selank', 'tb-500', 'tesamorelin', 'thymosin-alpha-1', 'tirzepatida', 'dsip', 'ipamorelin-cjc', 'cartalax', 'bpc-tb', 'ara-290', 'aod-9604', '5-amino-1mq', 'epitalon', 'nad']);
 
 /* LIST-UX: fotos, preco e agrupamento por objetivo */
-const FOTO = {"semax":"semax","n-acetyl-semax":"n-acetyl-semax","selank":"selank","n-acetyl-selank":"n-acetyl-selank","dsip":"dsip","nad":"nad","mots-c":"mots-c-10","ss-31":"ss-31","tesamorelin":"tesamorelin-10","retatrutida":"retatrutida-30","cagrilintide":"cagrilintide","aod-9604":"aod-9604","bpc-157":"bpc-157-10","tb-500":"tb-500-10","bpc-tb":"bpc-tb","ipamorelin-cjc":"ipamorelin-cjc","ghk-cu":"ghk-cu-50","melanotan-2":"melanotan-2","pt-141":"pt-141","thymosin-alpha-1":"thymosin-alpha-1","kpv":"kpv","glutationa":"glutationa","glow":"glow","klow":"klow","cartalax":"cartalax-20","tirzepatida":"tirzepatida","illumineuro":"illumineuro"};
 const GROUP_ORDER = ['cognicao','sono','energia','metabolismo','recuperacao','pele','libido','insumos'];
 const GROUP_ICON = {
   cognicao:'<path d="M9 4a3 3 0 0 0-3 3v.2A3 3 0 0 0 4 10a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17a3 3 0 0 0 3 3V4Zm6 0a3 3 0 0 1 3 3v.2A3 3 0 0 1 20 10a3 3 0 0 1-1 2.2A3 3 0 0 1 18 17a3 3 0 0 1-3 3V4Z"/>',
@@ -451,8 +450,7 @@ function protocolCard(record) {
   link.style.setProperty('--tone', palette[record.group]);
   link.setAttribute('aria-label', 'Abrir ficha de ' + record.name);
   const thumb = element('span', '', 'card-thumb');
-  if (FOTO[record.id]) { const im = document.createElement('img'); im.src = '../img/' + FOTO[record.id] + '.webp'; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.width = 600; im.height = 900; thumb.append(im); }
-  else thumb.innerHTML = groupIcon(record.group);
+  thumb.innerHTML = groupIcon(record.group);
   link.append(thumb);
   const tag = element('span', record.category, 'tag');
   tag.insertAdjacentHTML('afterbegin', groupIcon(record.group));
@@ -578,3 +576,16 @@ if (goalChips) {
 }
 render();
 route();
+
+/* Tema do site: claro e o padrao; o botao troca para o escuro (vale para o site todo e fica salvo no aparelho) */
+(function(){
+  var host = document.querySelector(".site-header nav"); if(!host) return;
+  var b = document.createElement("button"); b.type = "button"; b.className = "tema-btn";
+  b.innerHTML = '<svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' + '<svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function set(c){ document.documentElement.classList.toggle("claro", c); b.setAttribute("aria-label", c ? "Usar fundo escuro" : "Usar fundo claro"); if(meta) meta.content = c ? "#FFFFFF" : "#080e1b"; }
+  set(document.documentElement.classList.contains("claro"));
+  b.addEventListener("click", function(){ var c = !document.documentElement.classList.contains("claro"); set(c); try{ localStorage.setItem("virtus-tema", c ? "claro" : "escuro"); }catch(e){} });
+  window.addEventListener("pageshow", function(){ var c = true; try{ c = localStorage.getItem("virtus-tema") !== "escuro"; }catch(e){} set(c); });
+  host.appendChild(b);
+})();
