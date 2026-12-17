@@ -978,6 +978,192 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-fig.wide img{aspect-ratio:16/9;object-fit:cover}
 @media (min-width:700px){.art-fig.side img{aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}}
 @media (max-width:699px){.art-fig.side img{aspect-ratio:4/5;object-fit:cover}}
+/* Artigo "Progressão e redução de doses": componentes visuais */
+.art-body .art-kicker{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:26px 0 0}
+.art-body .art-note{font-family:var(--mono);font-size:12.5px;line-height:1.55;color:var(--muted);margin-top:10px}
+.art-body .art-note a{color:var(--blue-hi)}
+/* chave e fechadura */
+.art-lock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.art-lock>div{border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:16px 16px 18px;text-align:center;min-width:0}
+.art-lock svg{display:block;width:100%;max-width:132px;height:auto;margin:0 auto}
+.art-lock small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.art-lock b{display:block;font-size:16px;line-height:1.3;margin-top:4px}
+.art-body .art-lock p{font-size:14.5px;line-height:1.5;color:var(--silver);margin:6px 0 0}
+.art-lock .dim{border-style:dashed}
+@media (max-width:640px){.art-lock{grid-template-columns:1fr;gap:10px}.art-lock>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:center;text-align:left;padding:12px 14px}.art-lock small{margin-top:0}}
+/* faixa da zona ideal */
+.art-gauge{margin-top:24px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 16px}
+.art-gauge .g-bar{position:relative;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:4px;height:14px}
+.art-gauge .g-bar span{border-radius:999px}
+.art-gauge .g-bar .lo{background:linear-gradient(90deg,rgba(127,164,255,.12),rgba(127,164,255,.34))}
+.art-gauge .g-bar .ok{background:linear-gradient(90deg,#3E72FF,var(--blue));box-shadow:0 0 18px rgba(45,99,255,.55)}
+.art-gauge .g-bar .hi{background:linear-gradient(90deg,rgba(255,80,104,.45),var(--red))}
+.art-gauge .g-pin{position:absolute;left:50%;top:-9px;width:0;height:0;border:7px solid transparent;border-top:9px solid #fff;transform:translateX(-50%)}
+.art-gauge .g-lbl{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:4px;margin-top:12px;text-align:center}
+.art-gauge .g-lbl b{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.art-gauge .g-lbl span{display:block;font-size:13px;line-height:1.4;color:var(--silver);margin-top:4px}
+.art-gauge .lo b{color:var(--blue-hi)}.art-gauge .ok b{color:#fff}.art-gauge .hi b{color:var(--red-hi)}
+@media (max-width:560px){.art-gauge{padding:16px 12px 14px}.art-gauge .g-lbl b{font-size:11px;letter-spacing:.05em}.art-gauge .g-lbl span{font-size:12px}}
+/* relógio biológico */
+.art-clock{margin-top:24px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 8px}
+.art-clock .ck-axis{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));font-family:var(--mono);font-size:11px;color:var(--muted);text-align:center;border-bottom:1px solid var(--line-2);padding-bottom:8px}
+.art-clock .ck-g{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-hi);margin:16px 0 2px}
+.art-clock .rep .ck-g{color:var(--red-hi)}
+.art-clock .ck-row{padding:8px 0 10px}
+.art-clock .ck-l{display:block;font-size:14px;line-height:1.35;color:var(--fg);margin-bottom:7px}
+.art-clock .ck-t{position:relative;height:12px;border-radius:999px;background:repeating-linear-gradient(90deg,rgba(110,150,255,.07) 0 calc(12.5% - 1px),rgba(110,150,255,.2) calc(12.5% - 1px) 12.5%)}
+.art-clock .ck-t i{position:absolute;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#3E72FF,var(--blue-hi));box-shadow:0 0 14px rgba(45,99,255,.5)}
+.art-clock .rep .ck-t i{background:linear-gradient(90deg,var(--red),var(--red-hi));box-shadow:0 0 14px rgba(224,32,63,.45)}
+/* 4 sinais */
+.art-signals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+@media (max-width:640px){.art-signals{grid-template-columns:1fr}}
+.art-signals>div{--c:var(--blue-hi);position:relative;border:1px solid var(--line-2);border-top:3px solid var(--c);border-radius:14px;background:var(--panel);padding:16px 18px 18px;min-width:0}
+.art-signals .up{--c:#A97BFF}.art-signals .keep{--c:var(--blue-hi)}.art-signals .down{--c:#F5B54A}.art-signals .pause{--c:var(--red-hi)}
+.art-signals .keep{background:linear-gradient(180deg,rgba(45,99,255,.14),transparent 70%),var(--panel)}
+.art-signals .sg-h{display:flex;align-items:center;gap:12px}
+.art-signals .sg-h svg{flex:none;width:38px;height:38px;border-radius:50%;padding:9px;color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.art-signals h4{font-family:var(--display);font-weight:800;font-size:21px;line-height:1.1;margin:0;color:#fff;letter-spacing:-.01em}
+.art-signals small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-top:3px}
+.art-body .art-signals p{font-size:15.5px;line-height:1.6;margin:12px 0 0}
+/* fluxo de decisão */
+.art-flow{margin-top:22px;border:1px solid var(--line-2);border-radius:14px;background:radial-gradient(90% 120% at 100% 0%,rgba(45,99,255,.14),transparent 60%),var(--panel);padding:18px 18px 16px}
+.art-flow>b{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.art-flow .fl-q{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid var(--line-2);border-radius:12px;background:var(--bg);padding:12px 14px}
+.art-flow .fl-q>span{width:30px;height:30px;border-radius:50%;background:var(--line-2);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:15px;color:#fff}
+.art-body .art-flow .fl-q p{margin:0;font-size:15.5px;line-height:1.45;color:var(--fg)}
+.art-flow em{font-style:normal;white-space:nowrap;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 11px;color:#fff}
+.art-flow em.pause{background:var(--red)}.art-flow em.down{background:#B57A12}.art-flow em.keep{background:var(--blue)}.art-flow em.up{background:#7A4DE0}
+.art-flow .fl-no{position:relative;height:30px;margin-left:28px;padding-left:18px;font-family:var(--mono);font-size:11.5px;line-height:30px;color:var(--muted);border-left:2px dashed var(--line-2)}
+.art-body .art-flow .fl-end{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--silver)}
+@media (max-width:560px){.art-flow .fl-q{grid-template-columns:30px minmax(0,1fr)}.art-flow em{grid-column:2;justify-self:start;margin-top:-2px}}
+/* formato das 4 lógicas */
+.art-shapes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+@media (max-width:640px){.art-shapes{grid-template-columns:1fr}}
+.art-shapes>div{border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:16px 18px 18px;min-width:0}
+.art-shapes svg{display:block;width:100%;height:64px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.art-shapes .sh-cap{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:6px}
+.art-shapes h4{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.2;margin:12px 0 0;color:#fff}
+.art-shapes .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.art-shapes .chips span{font-size:12px;font-weight:600;color:var(--fg);border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;background:rgba(127,164,255,.06)}
+.art-body .art-shapes p{font-size:15px;line-height:1.6;margin:10px 0 0;color:var(--silver)}
+/* tabela comparativa (vira cards no celular) */
+.art-cmp table{min-width:0}
+.art-cmp td{font-family:var(--body)!important;font-size:14.5px!important;line-height:1.5;vertical-align:top;color:#DCE3F1!important}
+.art-cmp td:first-child{white-space:nowrap}
+.art-cmp .pep{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff}
+.art-cmp .pep img{width:30px;height:45px;object-fit:cover;border-radius:6px;mix-blend-mode:lighten;flex:none}
+@media (max-width:680px){
+  .art-cmp{border:0;overflow:visible}
+  .art-cmp thead{display:none}
+  .art-cmp table,.art-cmp tbody,.art-cmp tr,.art-cmp td{display:block;width:100%}
+  .art-cmp tr{border:1px solid var(--line-2);border-radius:12px;background:var(--panel);margin-top:10px;overflow:hidden}
+  .art-cmp td{border-bottom:1px solid var(--line)!important;padding:10px 14px!important;white-space:normal!important}
+  .art-cmp td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-hi);margin-bottom:3px}
+  .art-cmp td:first-child{background:rgba(45,99,255,.1)}
+}
+/* gráfico do acúmulo */
+.art-acc{margin:24px 0 0;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 14px}
+.art-acc .acc-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;align-items:baseline}
+.art-acc .acc-h b{font-family:var(--display);font-weight:800;font-size:19px;color:#fff}
+.art-acc .acc-h span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.art-acc .acc-plot{position:relative;height:220px;margin-top:16px;border-bottom:1px solid var(--line-2)}
+@media (max-width:560px){.art-acc .acc-plot{height:180px}}
+.art-acc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.art-acc .acc-zone{position:absolute;top:0;bottom:0;border-radius:8px 8px 0 0;background:linear-gradient(180deg,rgba(45,99,255,.16),rgba(45,99,255,.03));border:1px dashed rgba(127,164,255,.35);border-bottom:0}
+.art-acc .acc-zone span{position:absolute;top:6px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-hi);background:var(--panel);border:1px solid rgba(127,164,255,.35);border-radius:999px;padding:3px 9px}
+.art-acc .acc-ss{position:absolute;right:0;font-family:var(--mono);font-size:11px;color:var(--silver);transform:translateY(-120%)}
+.art-acc .acc-dose{position:absolute;bottom:-7px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--red);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--red-hi)}
+.art-acc .acc-axis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:10px}
+.art-acc .acc-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--silver)}
+.art-acc .acc-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:-1px}
+.art-acc .acc-leg i.ln{width:18px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--red),#8A3DD0,var(--blue-hi));vertical-align:3px}
+.art-body .art-acc .acc-cap{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+/* dose de entrada */
+.art-duo .art-dose{display:flex;align-items:baseline;gap:10px;margin-top:12px}
+.art-duo .art-dose b{font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1;color:#fff}
+.art-duo .art-dose span{font-family:var(--mono);font-size:14px;color:var(--red-hi);border:1px solid rgba(255,80,104,.45);border-radius:6px;padding:2px 8px}
+.art-duo .alt .ph{background:#7A4DE0}
+/* escada de doses */
+.art-ladder{margin-top:22px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 14px}
+.art-ladder .ld-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:end;height:230px}
+.art-ladder .ld-steps>div{display:flex;flex-direction:column;justify-content:flex-end;min-width:0;height:100%}
+.art-ladder .ld-steps b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(14px,2.2vw,19px);line-height:1.15;color:#fff;text-wrap:balance}
+.art-ladder .ld-steps span{display:block;font-family:var(--mono);font-size:12px;color:var(--red-hi);margin:3px 0 8px}
+.art-ladder .ld-steps i{display:block;height:var(--h);border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--c,#3E72FF),rgba(45,99,255,.18));box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.art-ladder .ld-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+@media (max-width:560px){.art-ladder .ld-notes{grid-template-columns:1fr}}
+.art-ladder .ld-notes span{font-size:13.5px;line-height:1.45;color:var(--silver);border:1px solid var(--line-2);border-radius:10px;padding:9px 12px;background:var(--bg)}
+.art-ladder .ld-notes span:last-child{border-color:rgba(255,80,104,.4)}
+/* cards com foto do frasco */
+.art-phases .pk{display:grid;grid-template-columns:78px minmax(0,1fr);gap:16px;align-items:start}
+.art-phases .pk img{width:78px;height:117px;object-fit:cover;border-radius:10px;mix-blend-mode:lighten}
+.art-phases .pk .lk{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13.5px;font-weight:600}
+.art-phases .pk .lk a{color:var(--blue-hi);text-decoration:none}
+.art-phases .pk .lk a:hover{color:#fff}
+@media (max-width:480px){.art-phases .pk{grid-template-columns:56px minmax(0,1fr);gap:12px}.art-phases .pk img{width:56px;height:84px}}
+/* BPC-157: faixas por objetivo */
+.art-levels{display:grid;gap:10px;margin-top:22px}
+.art-levels>div{border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:14px 18px 16px}
+.art-levels .lv-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.art-levels .lv-h b{font-size:16px;color:#fff}
+.art-levels .lv-h span{font-family:var(--mono);font-size:13px;color:var(--blue-hi)}
+.art-levels .hi .lv-h span{color:var(--red-hi)}
+.art-levels .lv-bar{position:relative;height:10px;border-radius:999px;background:rgba(110,150,255,.12);margin-top:10px}
+.art-levels .lv-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#3E72FF,var(--blue-hi))}
+.art-levels .hi .lv-bar i{background:linear-gradient(90deg,var(--blue),#8A3DD0,var(--red))}
+.art-levels .lv-bar em{position:absolute;right:0;top:14px;font-style:normal;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.art-body .art-levels p{font-size:15px;line-height:1.55;margin:22px 0 0;color:var(--silver)}
+/* ritmo 5 ON / 2 OFF */
+.art-week{margin-top:12px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:16px 18px}
+.art-week>b{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.art-week .wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.art-week .wk span{text-align:center;border-radius:10px;padding:10px 0 8px;font-size:12.5px;font-weight:700;letter-spacing:.04em}
+.art-week .wk span small{display:block;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.08em;margin-top:3px;opacity:.85}
+.art-week .wk .on{background:linear-gradient(180deg,#3E72FF,var(--blue));color:#fff}
+.art-week .wk .off{border:1.5px dashed var(--line-2);color:var(--muted)}
+.art-body .art-week p{font-size:15px;line-height:1.55;margin:12px 0 0;color:var(--silver)}
+/* ciclo do TB-500 */
+.art-cycle{margin-top:22px;border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:18px 18px 16px}
+.art-cycle .cy-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;align-items:baseline}
+.art-cycle .cy-h b{font-family:var(--display);font-weight:800;font-size:19px;color:#fff}
+.art-cycle .cy-h span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.art-cycle .cy-bar,.art-cycle .cy-n{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px;margin-top:14px}
+.art-cycle .cy-bar i{height:26px;border-radius:5px}
+.art-cycle .cy-n{margin-top:5px;font-family:var(--mono);font-size:10px;color:var(--muted);text-align:center}
+.art-cycle .a{background:rgba(127,164,255,.35)}
+.art-cycle .r{background:var(--blue)}
+.art-cycle .t{background:linear-gradient(90deg,var(--blue),#8A3DD0)}
+.art-cycle .c{background:#8A3DD0}
+.art-cycle .o{background:repeating-linear-gradient(135deg,rgba(255,80,104,.16) 0 5px,rgba(255,80,104,.05) 5px 10px);border:1px dashed rgba(255,80,104,.55)}
+.art-cycle .cy-leg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin-top:14px}
+@media (max-width:560px){.art-cycle .cy-leg{grid-template-columns:1fr}}
+.art-cycle .cy-leg div{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.45;color:var(--silver)}
+.art-cycle .cy-leg div i{width:14px;height:14px;border-radius:4px;margin-top:3px}
+.art-cycle .cy-leg b{color:#fff}
+/* recuo e saída (mini gráficos) */
+.art-duo .mini{display:flex;align-items:flex-end;gap:6px;height:74px;margin-top:14px;padding:0 2px;border-bottom:1px solid var(--line-2)}
+.art-duo .mini i{flex:1;max-width:46px;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#3E72FF,rgba(45,99,255,.25));position:relative}
+.art-duo .mini i.x{background:linear-gradient(180deg,var(--red-hi),rgba(224,32,63,.25))}
+.art-duo .mini i em{position:absolute;left:50%;top:-18px;transform:translateX(-50%);font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--silver);white-space:nowrap}
+.art-duo .mini-cap{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:6px}
+/* linha do tempo com título por fase */
+.art-timeline.big>div{grid-template-columns:130px minmax(0,1fr)}
+.art-timeline.big span b{display:block;font-size:16.5px;margin-bottom:2px}
+@media (max-width:480px){.art-timeline.big>div{grid-template-columns:1fr}}
+/* diário de 4 marcadores */
+.art-diary{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:center;margin-top:10px}
+@media (max-width:720px){.art-diary{grid-template-columns:1fr}}
+.art-phone{position:relative;max-width:300px;margin:0 auto;border:1.5px solid var(--line-2);border-radius:30px;background:linear-gradient(180deg,#0C1A40,var(--bg));padding:26px 16px 18px;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 0 6px rgba(127,164,255,.05)}
+.art-phone::before{content:"";position:absolute;top:10px;left:50%;width:70px;height:6px;border-radius:999px;background:var(--line-2);transform:translateX(-50%)}
+.art-phone .pn-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 4px 10px;border-bottom:1px solid var(--line-2)}
+.art-phone .pn-top b{font-family:var(--display);font-weight:800;font-size:17px;color:#fff}
+.art-phone .pn-top small{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.art-phone dl{margin:0;display:grid;gap:8px;padding-top:12px}
+.art-phone dl div{border-radius:12px;background:rgba(127,164,255,.07);border:1px solid var(--line);padding:9px 12px}
+.art-phone dt{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-hi)}
+.art-phone dd{margin:3px 0 0;font-size:14.5px;line-height:1.4;color:#fff}
+.art-phone .pn-tag{display:block;text-align:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+@media (prefers-reduced-motion:no-preference){.art-gauge .ok,.art-clock .ck-t i,.art-levels .lv-bar i{transition:box-shadow .3s}}
 /* Faixa gigante so aparece com o catalogo completo */
 body:not(.rails) .megatype{display:none}
 
@@ -1374,6 +1560,222 @@ body:not(.rails) .megatype{display:none}
     <article class="art-read" id="artRead" hidden></article>
   </div>
 </div>
+<template id="tpl-progressao-reducao-doses">
+<p class="art-lead">Duas pessoas iniciam o mesmo protocolo na mesma semana, usando o mesmo peptídeo e o mesmo lote. Trinta dias depois, uma relata saciedade estável, perda de medidas e ótima disposição; a outra diz que não sentiu nada e desconfia que o produto não funcionou. Na maioria das vezes, a diferença não está no frasco, mas em saber ler os sinais do corpo para ajustar a dose no momento certo.</p>
+<p>Seguir o protocolo impresso à risca é ótimo para começar com segurança, mas nenhum papel conhece a velocidade com que o seu organismo se adapta. Entender quando avançar, quando manter e quando recuar é o que garante resultado real, tanto em emagrecedores como Retatrutida e Tirzepatida quanto em peptídeos de reparo como BPC-157 e TB-500, além de outros compostos usados para estética, sono, imunidade e energia.</p>
+<span class="art-kicker">Em 30 segundos</span>
+<div class="art-stats">
+  <div><b>3ª–4ª</b><span>semana: é quando Retatrutida e Tirzepatida atingem o nível estável da dose no sangue</span><small>Efeito de acúmulo</small></div>
+  <div><b>3–6</b><span>semanas para a reorganização das fibras em tendões e músculos com BPC-157 e TB-500</span><small>Reparo tecidual</small></div>
+  <div><b>2–3</b><span>semanas de peso e medidas travados, com retorno da fome, para considerar platô real</span><small>Antes de subir a dose</small></div>
+</div>
+
+<h2 id="receptores">Por que a dose certa muda ao longo do ciclo (e o papel dos receptores)</h2>
+<p>Para entender por que uma dose que parecia forte na primeira semana pode ficar leve na sexta semana, pense em como os peptídeos conversam com as suas células. Cada peptídeo atua como uma chave que se encaixa em fechaduras específicas no corpo, chamadas de <b>receptores celulares</b>. Quando a chave gira, o organismo dispara a resposta esperada: reduz a fome, acelera o gasto energético ou envia células de reparo para um tendão inflamado.</p>
+<div class="art-lock">
+  <div><svg viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M57 44V34a15 15 0 0 1 30 0v10" stroke="#7FA4FF" stroke-width="6"/><rect x="44" y="44" width="56" height="44" rx="10" fill="rgba(45,99,255,.25)" stroke="#7FA4FF" stroke-width="4"/><path d="M108 36l8-7M110 54h9M108 72l8 7" stroke="#7FA4FF" stroke-width="4"/><circle cx="20" cy="66" r="10" stroke="#FF5068" stroke-width="5"/><path d="M30 66h42M50 66v8M59 66v6" stroke="#FF5068" stroke-width="5"/></g></svg><div><small>Semana 1</small><b>A chave gira com força</b><p>O peptídeo encaixa no receptor e o corpo responde: menos fome, mais gasto energético ou reparo.</p></div></div>
+  <div class="dim"><svg viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".6"><path d="M57 44V34a15 15 0 0 1 30 0v10" stroke="#98A4C0" stroke-width="6"/><rect x="44" y="44" width="56" height="44" rx="10" fill="rgba(152,164,192,.08)" stroke="#98A4C0" stroke-width="4"/><path d="M110 54h6" stroke="#98A4C0" stroke-width="4"/><circle cx="20" cy="66" r="10" stroke="#FF5068" stroke-width="5"/><path d="M30 66h42M50 66v8M59 66v6" stroke="#FF5068" stroke-width="5"/></g></svg><div><small>Semanas seguintes</small><b>A fechadura fica menos sensível</b><p>Com o mesmo estímulo repetido, alguns receptores dessensibilizam e a resposta perde força.</p></div></div>
+  <div><svg viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M57 44V34a15 15 0 0 1 30 0v10" stroke="#7FA4FF" stroke-width="6"/><rect x="44" y="44" width="56" height="44" rx="10" fill="rgba(45,99,255,.25)" stroke="#7FA4FF" stroke-width="4"/><path d="M108 36l8-7M110 54h9M108 72l8 7" stroke="#7FA4FF" stroke-width="4"/><circle cx="20" cy="66" r="10" stroke="#FF5068" stroke-width="5"/><path d="M30 66h42M50 66v8M59 66v6" stroke="#FF5068" stroke-width="5"/><circle cx="22" cy="24" r="15" fill="rgba(255,80,104,.16)" stroke="none"/><path d="M29 20a8 8 0 1 0 1 7" stroke="#FF5068" stroke-width="3.5"/><path d="M30 13v7h-7" stroke="#FF5068" stroke-width="3.5"/></g></svg><div><small>Ajuste ou ciclo OFF</small><b>A resposta volta com força</b><p>Um degrau a mais de dose ou uma pausa programada devolve a sensibilidade aos receptores.</p></div></div>
+</div>
+<p>O corpo humano, porém, se adapta a estímulos repetidos na mesma intensidade. Na fisiologia, isso se chama <b>dessensibilização de receptores</b>: algumas fechaduras ficam temporariamente menos sensíveis, exigindo um estímulo um pouco maior (progressão de dose) ou uma pausa programada (ciclo OFF) para voltarem a responder com força total.</p>
+<p>Existe também a individualidade desde o dia 1. Quem já usou agonistas de GLP-1 recentemente, tem peso inicial mais elevado ou convive com inflamação crônica de longa data raramente responde igual a um iniciante absoluto. Por isso, a dose inicial não é uma regra fixa: ela é o degrau de entrada para testar tolerância.</p>
+<div class="art-gauge" role="img" aria-label="Faixa de dose: baixa demais, zona ideal com a menor dose eficaz, alta demais">
+  <div class="g-bar"><span class="lo"></span><span class="ok"></span><span class="hi"></span><i class="g-pin"></i></div>
+  <div class="g-lbl"><div class="lo"><b>Baixa demais</b><span>sem resposta, falsa sensação de falha</span></div><div class="ok"><b>Zona ideal</b><span>menor dose eficaz com boa tolerância</span></div><div class="hi"><b>Alta demais</b><span>colaterais e pausas bruscas</span></div></div>
+</div>
+<div class="art-duo">
+  <div><span class="ph">Abaixo da zona</span><h4>Dose baixa demais para o momento</h4><p>Permanecer na dose de adaptação quando o corpo já tolerou bem e não mostra resposta gera falsa sensação de falha do produto, desperdício de tempo e abandono precoce.</p></div>
+  <div class="no"><span class="ph">Acima da zona</span><h4>Dose alta demais ou subida precoce</h4><p>Antecipar aumentos sem respeitar a janela de adaptação dispara colaterais evitáveis (náusea forte, fadiga), força pausas bruscas e acelera a dessensibilização dos receptores.</p></div>
+</div>
+
+<h2 id="nao-funcionou">A diferença entre "o produto não funcionou" e falta de ajuste ou tempo</h2>
+<p>Antes de concluir que um peptídeo não está agindo, separe dois cenários comuns: <b>estar abaixo da sua dose eficaz</b> ou <b>ainda estar dentro da janela biológica normal de resposta</b>.</p>
+<p>Nos emagrecedores (Retatrutida e Tirzepatida), o primeiro sinal de ação aparece no comportamento alimentar antes mesmo da balança: menos barulho mental por comida, saciedade mais rápida e redução da compulsão. Se passaram duas semanas na dose mínima, você não sentiu nenhum colateral e a fome continua idêntica, o problema dificilmente é o produto. A dose inicial cumpriu o papel de adaptação, mas ainda está abaixo do limiar necessário para o seu metabolismo.</p>
+<p>Nos peptídeos de reparo tecidual (BPC-157 e TB-500), o relógio biológico é outro. O alívio de dor aguda pode começar entre 3 e 7 dias, mas a reorganização de fibras em tendões e músculos leva de <b>3 a 6 semanas</b>. Subir a dose por ansiedade na primeira semana ou abandonar o frasco cedo demais impede o tecido de concluir a cicatrização.</p>
+<div class="art-clock" role="img" aria-label="Linha do tempo de 8 semanas: nos emagrecedores, primeiros sinais no apetite nas semanas 1 e 2 e nível estável nas semanas 3 e 4; no reparo, alívio da dor entre 3 e 7 dias e reorganização das fibras entre as semanas 3 e 6">
+  <div class="ck-axis"><span>S1</span><span>S2</span><span>S3</span><span>S4</span><span>S5</span><span>S6</span><span>S7</span><span>S8</span></div>
+  <div><b class="ck-g">Emagrecedores · Retatrutida e Tirzepatida</b>
+    <div class="ck-row"><span class="ck-l">Primeiros sinais: menos fome e compulsão, antes da balança</span><div class="ck-t"><i style="left:0;width:25%"></i></div></div>
+    <div class="ck-row"><span class="ck-l">Nível estável da dose no sangue</span><div class="ck-t"><i style="left:25%;width:25%"></i></div></div>
+  </div>
+  <div class="rep"><b class="ck-g">Reparo · BPC-157 e TB-500</b>
+    <div class="ck-row"><span class="ck-l">Alívio da dor aguda (3 a 7 dias)</span><div class="ck-t"><i style="left:5.4%;width:7.1%"></i></div></div>
+    <div class="ck-row"><span class="ck-l">Reorganização das fibras em tendões e músculos</span><div class="ck-t"><i style="left:25%;width:50%"></i></div></div>
+  </div>
+</div>
+<div class="art-box"><p><b>A regra da menor dose eficaz:</b> o objetivo nunca é chegar ao teto da tabela, e sim encontrar a <b>menor dose que entrega resultado constante com boa tolerância</b>. Se uma faixa intermediária está controlando seu apetite ou aliviando sua dor semana após semana, não existe motivo para subir apenas porque o calendário mudou.</p></div>
+
+<h2 id="sinais">Os 4 sinais práticos para decidir: aumentar, manter, reduzir ou pausar</h2>
+<p>Avalie seu corpo sob quatro critérios objetivos ao final de cada bloco de semanas:</p>
+<div class="art-signals">
+  <div class="up"><div class="sg-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg><div><h4>Aumentar</h4><small>Progressão</small></div></div><p>Você cumpriu o tempo mínimo na dose atual, está tolerando bem (sem náusea forte ou mal-estar), mas o efeito não apareceu ou perdeu força claramente (a fome voltou antes do fim da semana, ou uma lesão ativa não respondeu à dose base).</p></div>
+  <div class="keep"><div class="sg-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg><div><h4>Manter</h4><small>Zona ideal</small></div></div><p>Os sinais evoluem na direção certa. O apetite está controlado com queda gradual de peso e medidas, ou a dor articular diminui semana a semana. Havendo resposta positiva e boa tolerância, <b>mantenha a dose</b>.</p></div>
+  <div class="down"><div class="sg-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg><div><h4>Reduzir</h4><small>Recuo inteligente</small></div></div><p>Surgiram colaterais que atrapalham sua rotina, como náusea persistente, dificuldade de bater a proteína diária, tontura frequente ou fadiga intensa. Voltar um degrau na semana seguinte protege a continuidade do ciclo.</p></div>
+  <div class="pause"><div class="sg-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><div><h4>Pausar</h4><small>Ciclo OFF</small></div></div><p>Você concluiu o período contínuo previsto para peptídeos cíclicos (como 6 a 8 semanas de BPC-157 ou 8 a 12 semanas de TB-500). A pausa devolve sensibilidade aos receptores para o próximo bloco render bem.</p></div>
+</div>
+<div class="art-flow">
+  <b>Na dúvida, responda nesta ordem</b>
+  <div class="fl-q"><span>1</span><p>Você concluiu o período contínuo previsto para o ciclo?</p><em class="pause">Sim · Pausar</em></div>
+  <div class="fl-no">não</div>
+  <div class="fl-q"><span>2</span><p>Surgiram colaterais que atrapalham sua rotina?</p><em class="down">Sim · Reduzir</em></div>
+  <div class="fl-no">não</div>
+  <div class="fl-q"><span>3</span><p>Os sinais evoluem na direção certa, com boa tolerância?</p><em class="keep">Sim · Manter</em></div>
+  <div class="fl-no">não</div>
+  <div class="fl-q"><span>4</span><p>Cumpriu o tempo mínimo na dose atual e o efeito não apareceu ou perdeu força?</p><em class="up">Sim · Aumentar</em></div>
+  <p class="fl-end">Se ainda não cumpriu o tempo mínimo na dose atual, mantenha e continue observando.</p>
+</div>
+
+<h2 id="logicas">As 4 lógicas de dosagem nos peptídeos (e onde entra o seu protocolo)</h2>
+<p>Um erro muito comum é achar que todos os peptídeos precisam de progressão de dose igual aos emagrecedores. Na prática, quase todos os compostos se encaixam em <b>4 lógicas diferentes de ajuste</b>:</p>
+<div class="art-shapes">
+  <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 52H44V40H82V28H120V14H154" fill="none" stroke="#A97BFF" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">a dose sobe em degraus</span><h4>Escalonamento progressivo</h4><div class="chips"><span>Retatrutida</span><span>Tirzepatida</span><span>Cagrilintide</span></div><p>Metabólicos. Começam em faixa de adaptação e sobem em degraus conforme platô real e tolerância digestiva.</p></div>
+  <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 14H50V32H98" fill="none" stroke="#FF5068" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M98 32V54H126V32" fill="none" stroke="#FF5068" stroke-width="3" stroke-dasharray="4 4" stroke-linejoin="round" vector-effect="non-scaling-stroke" opacity=".6"/><path d="M126 32H154" fill="none" stroke="#FF5068" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">ataque → manutenção → pausa</span><h4>Ataque, manutenção e pausa</h4><div class="chips"><span>BPC-157</span><span>TB-500</span><span>KPV</span></div><p>Reparo e inflamação. Não sobem indefinidamente; a dose acompanha a intensidade do sintoma ou da lesão, recua para manutenção após a melhora aguda e exige ciclo OFF.</p></div>
+  <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 54C60 52 100 38 154 12" fill="none" stroke="#7FA4FF" stroke-width="2" stroke-dasharray="4 5" vector-effect="non-scaling-stroke" opacity=".55"/><path d="M6 34H154" fill="none" stroke="#7FA4FF" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">dose constante (linha) · resultado que se acumula (tracejado)</span><h4>Dose fixa cumulativa</h4><div class="chips"><span>GHK-Cu</span><span>Ipamorelin + CJC</span><span>Tesamorelin</span><span>SS-31</span></div><p>Estética, GH e mitocôndria. Aqui <b>não se faz progressão por pressa</b>: o resultado depende de constância diária e tempo biológico (subir a dose de GHK-Cu no primeiro mês, por exemplo, não acelera o colágeno e só aumenta o desconforto local).</p></div>
+  <div><svg viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M6 54H26V16H34V54H74V16H82V54H122V16H130V54H154" fill="none" stroke="#F5B54A" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="sh-cap">pulsos com intervalos</span><h4>Uso intermitente ou sob demanda</h4><div class="chips"><span>Ocitocina</span><span>PT-141</span><span>Semax</span><span>Selank</span></div><p>Neuromoduladores e libido. Nesta categoria, menos é mais: usar doses altas ou aplicações diárias sem pausa costuma derrubar a resposta rapidamente por dessensibilização dos receptores.</p></div>
+</div>
+<div class="art-table art-cmp"><table>
+  <thead><tr><th>Peptídeo</th><th>Lógica da dose</th><th>Quando progredir</th><th>Quando reduzir ou pausar</th></tr></thead>
+  <tbody>
+    <tr><td><span class="pep"><img src="img/retatrutida-40.webp" alt="" width="30" height="45" loading="lazy">Retatrutida</span></td><td data-l="Lógica da dose">Escalonamento gradual 1x/semana</td><td data-l="Quando progredir">Após 2 a 4 semanas sem redução de apetite ou em platô real com boa tolerância</td><td data-l="Quando reduzir ou pausar">Reduzir se houver náusea intensa, vômito ou dificuldade de ingerir proteína</td></tr>
+    <tr><td><span class="pep"><img src="img/tirzepatida.webp" alt="" width="30" height="45" loading="lazy">Tirzepatida</span></td><td data-l="Lógica da dose">Escalonamento mensal 1x/semana</td><td data-l="Quando progredir">A cada 4 semanas se o peso ou o apetite estagnar com boa tolerância</td><td data-l="Quando reduzir ou pausar">Recuar um degrau se colaterais digestivos comprometerem hidratação ou nutrição</td></tr>
+    <tr><td><span class="pep"><img src="img/bpc-157-10.webp" alt="" width="30" height="45" loading="lazy">BPC-157</span></td><td data-l="Lógica da dose">Faixa definida pelo objetivo</td><td data-l="Quando progredir">Subir de 250 mcg para 500 mcg em lesão ativa ou baixa resposta inicial</td><td data-l="Quando reduzir ou pausar">Reduzir para manutenção após alívio agudo; seguir 5 dias ON / 2 dias OFF</td></tr>
+    <tr><td><span class="pep"><img src="img/tb-500-10.webp" alt="" width="30" height="45" loading="lazy">TB-500</span></td><td data-l="Lógica da dose">Ação sistêmica cumulativa</td><td data-l="Quando progredir">Ajustar apenas com orientação em lesões crônicas extensas</td><td data-l="Quando reduzir ou pausar">Cumprir pausa obrigatória de 4 semanas após ciclo de 8 a 12 semanas</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="metabolicos">Retatrutida e Tirzepatida: escalonamento e o efeito de acúmulo no sangue</h2>
+<p>Nos peptídeos metabólicos, existe um detalhe farmacológico que quase ninguém explica ao iniciante: o <b>efeito de acúmulo (meia-vida)</b>. Tanto a Retatrutida quanto a Tirzepatida permanecem ativas no organismo por vários dias (meia-vida próxima de 5 a 6 dias). Na prática, quando você faz a segunda e a terceira aplicação semanal, parte da dose anterior ainda está circulando no sangue e se soma à nova aplicação.</p>
+<figure class="art-acc">
+  <figcaption class="acc-h"><b>Efeito de acúmulo</b><span>mesma dose · 1 aplicação por semana</span></figcaption>
+  <div class="acc-plot" role="img" aria-label="Gráfico: o nível no sangue sobe a cada aplicação semanal e se estabiliza entre a 3ª e a 4ª semana">
+    <div class="acc-zone" style="left:33.33%;width:33.33%"><span>3ª–4ª semana</span></div>
+    <svg viewBox="0 0 420 200" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="accFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D63FF" stop-opacity=".42"/><stop offset="1" stop-color="#2D63FF" stop-opacity="0"/></linearGradient><linearGradient id="accLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF5068"/><stop offset=".45" stop-color="#A97BFF"/><stop offset="1" stop-color="#7FA4FF"/></linearGradient></defs>
+      <rect x="0" y="30.5" width="420" height="76.5" fill="rgba(127,164,255,.07)"/>
+      <line x1="0" x2="420" y1="30.5" y2="30.5" stroke="rgba(127,164,255,.45)" stroke-width="1" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
+      <line x1="0" x2="420" y1="107.0" y2="107.0" stroke="rgba(127,164,255,.3)" stroke-width="1" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
+      <path d="M0.0,200.0 L1.0,184.6 L2.0,171.4 L3.0,160.1 L4.0,150.4 L5.0,142.2 L6.0,135.2 L7.0,129.3 L8.0,124.4 L9.0,120.3 L10.0,116.8 L11.0,114.0 L12.0,111.8 L13.0,109.9 L14.0,108.5 L15.0,107.5 L16.0,106.7 L17.0,106.2 L18.0,105.9 L19.0,105.8 L20.0,105.9 L21.0,106.1 L22.0,106.5 L23.0,106.9 L24.0,107.4 L25.0,108.0 L26.0,108.7 L27.0,109.4 L28.0,110.2 L29.0,111.0 L30.0,111.8 L31.0,112.7 L32.0,113.6 L33.0,114.5 L34.0,115.4 L35.0,116.3 L36.0,117.3 L37.0,118.2 L38.0,119.1 L39.0,120.1 L40.0,121.0 L41.0,121.9 L42.0,122.8 L43.0,123.8 L44.0,124.7 L45.0,125.6 L46.0,126.5 L47.0,127.4 L48.0,128.3 L49.0,129.1 L50.0,130.0 L51.0,130.9 L52.0,131.7 L53.0,132.6 L54.0,133.4 L55.0,134.2 L56.0,135.0 L57.0,135.9 L58.0,136.7 L59.0,137.4 L60.0,138.2 L61.0,139.0 L62.0,139.8 L63.0,140.5 L64.0,141.2 L65.0,142.0 L66.0,142.7 L67.0,143.4 L68.0,144.1 L69.0,144.8 L70.0,145.5 L71.0,130.8 L72.0,118.3 L73.0,107.6 L74.0,98.6 L75.0,91.0 L76.0,84.7 L77.0,79.5 L78.0,75.1 L79.0,71.6 L80.0,68.8 L81.0,66.6 L82.0,64.9 L83.0,63.7 L84.0,62.9 L85.0,62.4 L86.0,62.2 L87.0,62.2 L88.0,62.5 L89.0,62.9 L90.0,63.5 L91.0,64.3 L92.0,65.2 L93.0,66.1 L94.0,67.2 L95.0,68.3 L96.0,69.4 L97.0,70.7 L98.0,71.9 L99.0,73.2 L100.0,74.5 L101.0,75.8 L102.0,77.2 L103.0,78.5 L104.0,79.9 L105.0,81.3 L106.0,82.6 L107.0,84.0 L108.0,85.4 L109.0,86.7 L110.0,88.1 L111.0,89.4 L112.0,90.7 L113.0,92.1 L114.0,93.4 L115.0,94.7 L116.0,96.0 L117.0,97.2 L118.0,98.5 L119.0,99.8 L120.0,101.0 L121.0,102.2 L122.0,103.4 L123.0,104.6 L124.0,105.8 L125.0,107.0 L126.0,108.1 L127.0,109.3 L128.0,110.4 L129.0,111.5 L130.0,112.6 L131.0,113.7 L132.0,114.8 L133.0,115.9 L134.0,116.9 L135.0,118.0 L136.0,119.0 L137.0,120.0 L138.0,121.0 L139.0,122.0 L140.0,123.0 L141.0,108.5 L142.0,96.3 L143.0,85.9 L144.0,77.2 L145.0,69.9 L146.0,63.8 L147.0,58.8 L148.0,54.7 L149.0,51.5 L150.0,48.9 L151.0,47.0 L152.0,45.5 L153.0,44.5 L154.0,44.0 L155.0,43.7 L156.0,43.7 L157.0,44.0 L158.0,44.5 L159.0,45.2 L160.0,46.0 L161.0,47.0 L162.0,48.1 L163.0,49.2 L164.0,50.5 L165.0,51.8 L166.0,53.2 L167.0,54.6 L168.0,56.1 L169.0,57.5 L170.0,59.1 L171.0,60.6 L172.0,62.1 L173.0,63.7 L174.0,65.2 L175.0,66.8 L176.0,68.3 L177.0,69.9 L178.0,71.4 L179.0,72.9 L180.0,74.4 L181.0,76.0 L182.0,77.5 L183.0,78.9 L184.0,80.4 L185.0,81.9 L186.0,83.3 L187.0,84.8 L188.0,86.2 L189.0,87.6 L190.0,89.0 L191.0,90.4 L192.0,91.7 L193.0,93.1 L194.0,94.4 L195.0,95.7 L196.0,97.0 L197.0,98.3 L198.0,99.6 L199.0,100.8 L200.0,102.0 L201.0,103.3 L202.0,104.5 L203.0,105.7 L204.0,106.9 L205.0,108.0 L206.0,109.2 L207.0,110.3 L208.0,111.4 L209.0,112.5 L210.0,113.6 L211.0,99.3 L212.0,87.2 L213.0,76.9 L214.0,68.3 L215.0,61.1 L216.0,55.1 L217.0,50.3 L218.0,46.3 L219.0,43.1 L220.0,40.7 L221.0,38.8 L222.0,37.5 L223.0,36.6 L224.0,36.1 L225.0,36.0 L226.0,36.1 L227.0,36.5 L228.0,37.1 L229.0,37.8 L230.0,38.8 L231.0,39.8 L232.0,41.0 L233.0,42.3 L234.0,43.6 L235.0,45.0 L236.0,46.5 L237.0,48.0 L238.0,49.5 L239.0,51.1 L240.0,52.7 L241.0,54.3 L242.0,55.9 L243.0,57.5 L244.0,59.1 L245.0,60.8 L246.0,62.4 L247.0,64.0 L248.0,65.6 L249.0,67.2 L250.0,68.8 L251.0,70.4 L252.0,72.0 L253.0,73.5 L254.0,75.1 L255.0,76.6 L256.0,78.1 L257.0,79.6 L258.0,81.1 L259.0,82.6 L260.0,84.0 L261.0,85.5 L262.0,86.9 L263.0,88.3 L264.0,89.7 L265.0,91.0 L266.0,92.4 L267.0,93.7 L268.0,95.1 L269.0,96.4 L270.0,97.7 L271.0,98.9 L272.0,100.2 L273.0,101.5 L274.0,102.7 L275.0,103.9 L276.0,105.1 L277.0,106.3 L278.0,107.5 L279.0,108.6 L280.0,109.8 L281.0,95.5 L282.0,83.4 L283.0,73.2 L284.0,64.6 L285.0,57.5 L286.0,51.6 L287.0,46.7 L288.0,42.8 L289.0,39.7 L290.0,37.3 L291.0,35.5 L292.0,34.2 L293.0,33.3 L294.0,32.9 L295.0,32.8 L296.0,32.9 L297.0,33.4 L298.0,34.0 L299.0,34.8 L300.0,35.8 L301.0,36.9 L302.0,38.1 L303.0,39.4 L304.0,40.7 L305.0,42.2 L306.0,43.7 L307.0,45.2 L308.0,46.8 L309.0,48.4 L310.0,50.0 L311.0,51.6 L312.0,53.3 L313.0,55.0 L314.0,56.6 L315.0,58.3 L316.0,59.9 L317.0,61.6 L318.0,63.2 L319.0,64.8 L320.0,66.5 L321.0,68.1 L322.0,69.7 L323.0,71.3 L324.0,72.8 L325.0,74.4 L326.0,75.9 L327.0,77.5 L328.0,79.0 L329.0,80.5 L330.0,82.0 L331.0,83.4 L332.0,84.9 L333.0,86.3 L334.0,87.7 L335.0,89.1 L336.0,90.5 L337.0,91.9 L338.0,93.2 L339.0,94.5 L340.0,95.9 L341.0,97.2 L342.0,98.4 L343.0,99.7 L344.0,101.0 L345.0,102.2 L346.0,103.4 L347.0,104.6 L348.0,105.8 L349.0,107.0 L350.0,108.2 L351.0,93.9 L352.0,81.8 L353.0,71.7 L354.0,63.1 L355.0,56.0 L356.0,50.1 L357.0,45.3 L358.0,41.4 L359.0,38.3 L360.0,35.9 L361.0,34.1 L362.0,32.8 L363.0,32.0 L364.0,31.6 L365.0,31.4 L366.0,31.6 L367.0,32.1 L368.0,32.7 L369.0,33.5 L370.0,34.5 L371.0,35.6 L372.0,36.8 L373.0,38.2 L374.0,39.6 L375.0,41.0 L376.0,42.5 L377.0,44.1 L378.0,45.7 L379.0,47.3 L380.0,48.9 L381.0,50.6 L382.0,52.2 L383.0,53.9 L384.0,55.6 L385.0,57.2 L386.0,58.9 L387.0,60.6 L388.0,62.2 L389.0,63.9 L390.0,65.5 L391.0,67.1 L392.0,68.7 L393.0,70.3 L394.0,71.9 L395.0,73.5 L396.0,75.0 L397.0,76.6 L398.0,78.1 L399.0,79.6 L400.0,81.1 L401.0,82.6 L402.0,84.0 L403.0,85.5 L404.0,86.9 L405.0,88.3 L406.0,89.7 L407.0,91.1 L408.0,92.4 L409.0,93.8 L410.0,95.1 L411.0,96.4 L412.0,97.7 L413.0,99.0 L414.0,100.2 L415.0,101.5 L416.0,102.7 L417.0,103.9 L418.0,105.1 L419.0,106.3 L420.0,107.5 L420,200 L0,200 Z" fill="url(#accFill)"/>
+      <path d="M0.0,200.0 L1.0,184.6 L2.0,171.4 L3.0,160.1 L4.0,150.4 L5.0,142.2 L6.0,135.2 L7.0,129.3 L8.0,124.4 L9.0,120.3 L10.0,116.8 L11.0,114.0 L12.0,111.8 L13.0,109.9 L14.0,108.5 L15.0,107.5 L16.0,106.7 L17.0,106.2 L18.0,105.9 L19.0,105.8 L20.0,105.9 L21.0,106.1 L22.0,106.5 L23.0,106.9 L24.0,107.4 L25.0,108.0 L26.0,108.7 L27.0,109.4 L28.0,110.2 L29.0,111.0 L30.0,111.8 L31.0,112.7 L32.0,113.6 L33.0,114.5 L34.0,115.4 L35.0,116.3 L36.0,117.3 L37.0,118.2 L38.0,119.1 L39.0,120.1 L40.0,121.0 L41.0,121.9 L42.0,122.8 L43.0,123.8 L44.0,124.7 L45.0,125.6 L46.0,126.5 L47.0,127.4 L48.0,128.3 L49.0,129.1 L50.0,130.0 L51.0,130.9 L52.0,131.7 L53.0,132.6 L54.0,133.4 L55.0,134.2 L56.0,135.0 L57.0,135.9 L58.0,136.7 L59.0,137.4 L60.0,138.2 L61.0,139.0 L62.0,139.8 L63.0,140.5 L64.0,141.2 L65.0,142.0 L66.0,142.7 L67.0,143.4 L68.0,144.1 L69.0,144.8 L70.0,145.5 L71.0,130.8 L72.0,118.3 L73.0,107.6 L74.0,98.6 L75.0,91.0 L76.0,84.7 L77.0,79.5 L78.0,75.1 L79.0,71.6 L80.0,68.8 L81.0,66.6 L82.0,64.9 L83.0,63.7 L84.0,62.9 L85.0,62.4 L86.0,62.2 L87.0,62.2 L88.0,62.5 L89.0,62.9 L90.0,63.5 L91.0,64.3 L92.0,65.2 L93.0,66.1 L94.0,67.2 L95.0,68.3 L96.0,69.4 L97.0,70.7 L98.0,71.9 L99.0,73.2 L100.0,74.5 L101.0,75.8 L102.0,77.2 L103.0,78.5 L104.0,79.9 L105.0,81.3 L106.0,82.6 L107.0,84.0 L108.0,85.4 L109.0,86.7 L110.0,88.1 L111.0,89.4 L112.0,90.7 L113.0,92.1 L114.0,93.4 L115.0,94.7 L116.0,96.0 L117.0,97.2 L118.0,98.5 L119.0,99.8 L120.0,101.0 L121.0,102.2 L122.0,103.4 L123.0,104.6 L124.0,105.8 L125.0,107.0 L126.0,108.1 L127.0,109.3 L128.0,110.4 L129.0,111.5 L130.0,112.6 L131.0,113.7 L132.0,114.8 L133.0,115.9 L134.0,116.9 L135.0,118.0 L136.0,119.0 L137.0,120.0 L138.0,121.0 L139.0,122.0 L140.0,123.0 L141.0,108.5 L142.0,96.3 L143.0,85.9 L144.0,77.2 L145.0,69.9 L146.0,63.8 L147.0,58.8 L148.0,54.7 L149.0,51.5 L150.0,48.9 L151.0,47.0 L152.0,45.5 L153.0,44.5 L154.0,44.0 L155.0,43.7 L156.0,43.7 L157.0,44.0 L158.0,44.5 L159.0,45.2 L160.0,46.0 L161.0,47.0 L162.0,48.1 L163.0,49.2 L164.0,50.5 L165.0,51.8 L166.0,53.2 L167.0,54.6 L168.0,56.1 L169.0,57.5 L170.0,59.1 L171.0,60.6 L172.0,62.1 L173.0,63.7 L174.0,65.2 L175.0,66.8 L176.0,68.3 L177.0,69.9 L178.0,71.4 L179.0,72.9 L180.0,74.4 L181.0,76.0 L182.0,77.5 L183.0,78.9 L184.0,80.4 L185.0,81.9 L186.0,83.3 L187.0,84.8 L188.0,86.2 L189.0,87.6 L190.0,89.0 L191.0,90.4 L192.0,91.7 L193.0,93.1 L194.0,94.4 L195.0,95.7 L196.0,97.0 L197.0,98.3 L198.0,99.6 L199.0,100.8 L200.0,102.0 L201.0,103.3 L202.0,104.5 L203.0,105.7 L204.0,106.9 L205.0,108.0 L206.0,109.2 L207.0,110.3 L208.0,111.4 L209.0,112.5 L210.0,113.6 L211.0,99.3 L212.0,87.2 L213.0,76.9 L214.0,68.3 L215.0,61.1 L216.0,55.1 L217.0,50.3 L218.0,46.3 L219.0,43.1 L220.0,40.7 L221.0,38.8 L222.0,37.5 L223.0,36.6 L224.0,36.1 L225.0,36.0 L226.0,36.1 L227.0,36.5 L228.0,37.1 L229.0,37.8 L230.0,38.8 L231.0,39.8 L232.0,41.0 L233.0,42.3 L234.0,43.6 L235.0,45.0 L236.0,46.5 L237.0,48.0 L238.0,49.5 L239.0,51.1 L240.0,52.7 L241.0,54.3 L242.0,55.9 L243.0,57.5 L244.0,59.1 L245.0,60.8 L246.0,62.4 L247.0,64.0 L248.0,65.6 L249.0,67.2 L250.0,68.8 L251.0,70.4 L252.0,72.0 L253.0,73.5 L254.0,75.1 L255.0,76.6 L256.0,78.1 L257.0,79.6 L258.0,81.1 L259.0,82.6 L260.0,84.0 L261.0,85.5 L262.0,86.9 L263.0,88.3 L264.0,89.7 L265.0,91.0 L266.0,92.4 L267.0,93.7 L268.0,95.1 L269.0,96.4 L270.0,97.7 L271.0,98.9 L272.0,100.2 L273.0,101.5 L274.0,102.7 L275.0,103.9 L276.0,105.1 L277.0,106.3 L278.0,107.5 L279.0,108.6 L280.0,109.8 L281.0,95.5 L282.0,83.4 L283.0,73.2 L284.0,64.6 L285.0,57.5 L286.0,51.6 L287.0,46.7 L288.0,42.8 L289.0,39.7 L290.0,37.3 L291.0,35.5 L292.0,34.2 L293.0,33.3 L294.0,32.9 L295.0,32.8 L296.0,32.9 L297.0,33.4 L298.0,34.0 L299.0,34.8 L300.0,35.8 L301.0,36.9 L302.0,38.1 L303.0,39.4 L304.0,40.7 L305.0,42.2 L306.0,43.7 L307.0,45.2 L308.0,46.8 L309.0,48.4 L310.0,50.0 L311.0,51.6 L312.0,53.3 L313.0,55.0 L314.0,56.6 L315.0,58.3 L316.0,59.9 L317.0,61.6 L318.0,63.2 L319.0,64.8 L320.0,66.5 L321.0,68.1 L322.0,69.7 L323.0,71.3 L324.0,72.8 L325.0,74.4 L326.0,75.9 L327.0,77.5 L328.0,79.0 L329.0,80.5 L330.0,82.0 L331.0,83.4 L332.0,84.9 L333.0,86.3 L334.0,87.7 L335.0,89.1 L336.0,90.5 L337.0,91.9 L338.0,93.2 L339.0,94.5 L340.0,95.9 L341.0,97.2 L342.0,98.4 L343.0,99.7 L344.0,101.0 L345.0,102.2 L346.0,103.4 L347.0,104.6 L348.0,105.8 L349.0,107.0 L350.0,108.2 L351.0,93.9 L352.0,81.8 L353.0,71.7 L354.0,63.1 L355.0,56.0 L356.0,50.1 L357.0,45.3 L358.0,41.4 L359.0,38.3 L360.0,35.9 L361.0,34.1 L362.0,32.8 L363.0,32.0 L364.0,31.6 L365.0,31.4 L366.0,31.6 L367.0,32.1 L368.0,32.7 L369.0,33.5 L370.0,34.5 L371.0,35.6 L372.0,36.8 L373.0,38.2 L374.0,39.6 L375.0,41.0 L376.0,42.5 L377.0,44.1 L378.0,45.7 L379.0,47.3 L380.0,48.9 L381.0,50.6 L382.0,52.2 L383.0,53.9 L384.0,55.6 L385.0,57.2 L386.0,58.9 L387.0,60.6 L388.0,62.2 L389.0,63.9 L390.0,65.5 L391.0,67.1 L392.0,68.7 L393.0,70.3 L394.0,71.9 L395.0,73.5 L396.0,75.0 L397.0,76.6 L398.0,78.1 L399.0,79.6 L400.0,81.1 L401.0,82.6 L402.0,84.0 L403.0,85.5 L404.0,86.9 L405.0,88.3 L406.0,89.7 L407.0,91.1 L408.0,92.4 L409.0,93.8 L410.0,95.1 L411.0,96.4 L412.0,97.7 L413.0,99.0 L414.0,100.2 L415.0,101.5 L416.0,102.7 L417.0,103.9 L418.0,105.1 L419.0,106.3 L420.0,107.5" fill="none" stroke="url(#accLine)" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <span class="acc-ss" style="top:15.3%">faixa estável</span>
+    <i class="acc-dose" style="left:0%"></i><i class="acc-dose" style="left:16.67%"></i><i class="acc-dose" style="left:33.33%"></i><i class="acc-dose" style="left:50%"></i><i class="acc-dose" style="left:66.67%"></i><i class="acc-dose" style="left:83.33%"></i>
+  </div>
+  <div class="acc-axis"><span>Sem 1</span><span>Sem 2</span><span>Sem 3</span><span>Sem 4</span><span>Sem 5</span><span>Sem 6</span></div>
+  <div class="acc-leg"><span><i></i>aplicação semanal</span><span><i class="ln"></i>nível no sangue</span></div>
+  <p class="acc-cap">Curva ilustrativa, com meia-vida de cerca de 5,5 dias. Na 3ª aplicação o nível já chega a cerca de 90% do estável; na 4ª, praticamente a 100%.</p>
+</figure>
+<p>Por causa desse acúmulo, o nível real e estável daquela dose no organismo só é atingido entre a <b>3ª e a 4ª semana</b>. Entender isso evita dois sustos frequentes: primeiro, mostra por que não se deve dobrar a dose por impulso sem observar como o corpo reage nas semanas seguintes; segundo, explica por que um efeito colateral (como náusea ou empachamento) às vezes só aparece na terceira semana, mesmo sem você ter mudado a quantidade na seringa.</p>
+<p>No protocolo da <b>Retatrutida</b>, existem dois caminhos de entrada bem definidos conforme o perfil:</p>
+<div class="art-duo">
+  <div><span class="ph">Início conservador</span><div class="art-dose"><b>1,5 mg</b><span>7,5 UI</span></div><p>Indicado para quem nunca usou GLP-1 ou tem meta mais enxuta (até 5 kg). Nas semanas 1 e 2, observe apetite e compulsão. Se o apetite caiu, mantenha; se não houve mudança e a tolerância foi ótima, já faz sentido avaliar o avanço.</p></div>
+  <div class="alt"><span class="ph">Início intermediário</span><div class="art-dose"><b>3 mg</b><span>15 UI</span></div><p>Pensado para metas maiores (15 a 40 kg) ou para quem já utilizou Semaglutida ou Tirzepatida recentemente. Quem já usou outros emagrecedores costuma ter receptores menos sensíveis à dose mínima, fazendo com que 1,5 mg passe quase despercebido.</p></div>
+</div>
+<p class="art-note">UI na diluição de 40 mg em 2 ml de água BAC (20 mg/ml).</p>
+<p>A partir daí, o escalonamento avança em degraus previsíveis (1,5 mg, 2,5 ou 3 mg, 3,5 ou 4 mg, até 5 mg), reavaliando peso, medidas, fome e tolerância a cada <b>2 a 4 semanas</b>. Doses acima de 5 mg devem ser avaliadas individualmente com o especialista.</p>
+<div class="art-ladder" role="img" aria-label="Escada de doses da Retatrutida: 1,5 mg, 2,5 ou 3 mg, 3,5 ou 4 mg e 5 mg">
+  <div class="ld-steps">
+    <div><b>1,5 mg</b><span>7,5 UI</span><i style="--h:22%;--c:#5B83FF"></i></div>
+    <div><b>2,5 ou 3 mg</b><span>12,5 ou 15 UI</span><i style="--h:42%;--c:#6E6CF0"></i></div>
+    <div><b>3,5 ou 4 mg</b><span>17,5 ou 20 UI</span><i style="--h:60%;--c:#8A4FE0"></i></div>
+    <div><b>5 mg</b><span>25 UI</span><i style="--h:78%;--c:#B23C9A"></i></div>
+  </div>
+  <div class="ld-notes"><span>Entre um degrau e outro: reavaliar peso, medidas, fome e tolerância a cada 2 a 4 semanas.</span><span>Acima de 5 mg: avaliação individual com o especialista.</span></div>
+</div>
+<p class="art-note">UI na mesma diluição (40 mg em 2 ml). Mudou a diluição? Refaça a conta na <a href="#calculadora">Calculadora de Reconstituição</a>.</p>
+<div class="art-phases">
+  <div class="pk"><img src="img/retatrutida-40.webp" alt="Frasco de Retatrutida 40 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Retatrutida (GLP-1 / GIP / Glucagon)</span><p>Além de controlar saciedade e insulina, ativa o receptor de glucagon, estimulando gasto energético e queima de gordura visceral e hepática. No início, a supressão de apetite pode parecer mais suave do que na Tirzepatida em doses altas, mas o efeito metabólico cresce de forma consistente na faixa certa.</p><div class="lk"><a href="protocolos/retatrutida/">Ver protocolo →</a><a href="#retatrutida">Ver no catálogo →</a></div></div></div>
+  <div class="pk"><img src="img/tirzepatida.webp" alt="Frasco de Tirzepatida 60 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Tirzepatida (GLP-1 / GIP)</span><p>Entrega controle marcante de saciedade e glicemia, com escalonamento clássico a cada 4 semanas (partindo de 2,5 mg para 5 mg, 7,5 mg e faixas seguintes). Ao migrar de uma dose moderada ou alta de Tirzepatida para Retatrutida, lembre que a equivalência em miligramas não é igual, e a dose mínima inicial pode parecer leve até o ajuste correto.</p><div class="lk"><a href="protocolos/tirzepatida/">Ver protocolo →</a><a href="#tirzepatida">Ver no catálogo →</a></div></div></div>
+</div>
+<div class="art-box"><p><b>Por que subir rápido demais sabota o resultado:</b> forçar uma dose alta antes da adaptação causa aversão à comida. Quando você não consegue ingerir proteína suficiente (meta prática de 1,6 a 2,2 g por quilo de peso alvo) nem treinar força, o corpo perde massa muscular junto com gordura. O objetivo é apetite controlado, não estômago travado.</p></div>
+
+<h2 id="reparo">BPC-157 e TB-500: ajuste por objetivo, ataque e manutenção</h2>
+<p>Peptídeos de reparo não seguem a lógica de "aumentar todo mês". O ajuste depende da <b>gravidade da lesão</b> e do <b>respeito às pausas dos receptores</b>.</p>
+<p>No <b>BPC-157</b>, as faixas se dividem por objetivo:</p>
+<div class="art-levels">
+  <div><div class="lv-h"><b>Manutenção e prevenção</b><span>250 mcg · 1x ao dia</span></div><div class="lv-bar"><i style="width:25%"></i><em>250 mcg/dia</em></div><p>Suporte para treinos pesados, proteção gastrointestinal leve ou consolidação pós-melhora.</p></div>
+  <div><div class="lv-h"><b>Lesão ativa e recuperação</b><span>500 mcg · 1x ao dia</span></div><div class="lv-bar"><i style="width:50%"></i><em>500 mcg/dia</em></div><p>Para tendinite, distensão muscular ou dor articular persistente que não respondeu à faixa base.</p></div>
+  <div class="hi"><div class="lv-h"><b>Lesão grave ou pós-cirúrgico</b><span>500 mcg · 2x ao dia</span></div><div class="lv-bar"><i style="width:100%"></i><em>1.000 mcg/dia</em></div><p>Usada em fases agudas sob orientação, reduzindo para 1x ao dia assim que a dor aguda estabiliza.</p></div>
+</div>
+<div class="art-week">
+  <b>Ritmo semanal · 5 dias ON / 2 dias OFF</b>
+  <div class="wk"><span class="on">Seg<small>ON</small></span><span class="on">Ter<small>ON</small></span><span class="on">Qua<small>ON</small></span><span class="on">Qui<small>ON</small></span><span class="on">Sex<small>ON</small></span><span class="off">Sáb<small>OFF</small></span><span class="off">Dom<small>OFF</small></span></div>
+  <p>Aplicar de segunda a sexta e descansar no fim de semana evita dessensibilização e mantém a eficácia ao longo de 6 a 8 semanas.</p>
+</div>
+<p>No <b>TB-500 (Thymosin Beta-4)</b>, a ação é sistêmica e cumulativa: ele regula a actina celular, acelerando a chegada das células de reparo ao tecido lesionado. O erro clássico aqui é achar que não funcionou na primeira semana ou forçar o treino logo que a dor alivia na semana 2. O reparo estrutural acontece entre as <b>semanas 3 e 6</b> e consolida entre <b>8 e 12 semanas</b>, seguido de <b>4 semanas de pausa OFF</b>.</p>
+<div class="art-cycle" role="img" aria-label="Ciclo do TB-500: semanas 1 e 2 de alívio inicial, 3 a 6 de reparo estrutural, consolidação até a semana 12 e 4 semanas de pausa">
+  <div class="cy-h"><b>Ciclo do TB-500</b><span>exemplo com 12 semanas + 4 de pausa</span></div>
+  <div class="cy-bar"><i class="a"></i><i class="a"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div>
+  <div class="cy-n"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></div>
+  <div class="cy-leg">
+    <div><i class="a"></i><span><b>Semanas 1 e 2:</b> a dor alivia, mas o tecido ainda não está pronto. Não force o treino.</span></div>
+    <div><i class="r"></i><span><b>Semanas 3 a 6:</b> reparo estrutural.</span></div>
+    <div><i class="c"></i><span><b>Semanas 8 a 12:</b> consolidação.</span></div>
+    <div><i class="o"></i><span><b>4 semanas OFF:</b> pausa obrigatória para os receptores.</span></div>
+  </div>
+</div>
+
+<h2 id="reduzir">Como reduzir a dose ou encerrar o ciclo sem perder resultados</h2>
+<p>Reduzir a dose na hora certa é tão importante quanto progredir. Isso acontece em dois cenários claros:</p>
+<div class="art-duo">
+  <div><span class="ph">Recuo tático por colateral</span><div class="mini" aria-hidden="true"><i style="height:30px"><em>3 mg</em></i><i class="x" style="height:44px"><em>4 mg</em></i><i style="height:30px"><em>3 mg</em></i><i style="height:30px"><em>3 mg</em></i></div><span class="mini-cap">subiu, a náusea pesou, voltou e estabilizou</span><p>Se você subiu a Retatrutida de 3 mg para 4 mg (ou a Tirzepatida de 5 mg para 7,5 mg) e passou a semana com náusea forte ou fadiga que atrapalhou a rotina, volte para a dose anterior na semana seguinte. Estabilize hidratação com eletrólitos e proteína por 2 a 3 semanas antes de reavaliar.</p></div>
+  <div><span class="ph">Transição para manutenção ou saída</span><div class="mini" aria-hidden="true"><i style="height:48px"><em>meta</em></i><i style="height:48px"></i><i style="height:36px"></i><i style="height:24px"></i><i style="height:12px"></i></div><span class="mini-cap">meta atingida, depois redução em degraus</span><p>Depois de atingir o objetivo, interromper um GLP-1 abruptamente facilita o retorno rápido da fome e o efeito rebote. Reduzir a dose em degraus enquanto mantém proteína alta e treino de força permite ao metabolismo se adaptar sem sustos.</p></div>
+</div>
+<span class="art-kicker">O ciclo em 4 momentos</span>
+<div class="art-timeline big">
+  <div><time>Semanas 1 e 2</time><span><b>Leitura de tolerância</b>Inicie na faixa adequada ao seu perfil. Observe colaterais, sono e sinais iniciais (apetite nos GLP-1 ou alívio inicial no BPC-157), sem julgar o resultado final.</span></div>
+  <div><time>Semanas 3 e 4</time><span><b>Primeira decisão</b>Sem resposta perceptível e com boa tolerância? Avalie progredir um degrau. Evolução constante? Mantenha a dose sem pressa.</span></div>
+  <div><time>Semanas 5 a 8</time><span><b>Ajuste fino</b>Nos emagrecedores, suba apenas em platô real de 2 a 3 semanas com retorno da fome. Nos peptídeos de reparo, avalie baixar da fase de ataque para manutenção se a dor aguda cedeu.</span></div>
+  <div><time>Fim do bloco</time><span><b>Pausa ou transição</b>Em BPC-157 e TB-500, cumpra a pausa OFF para ressensibilizar receptores. Nos emagrecedores, ao bater a meta, reduza em degraus mantendo hábitos sólidos.</span></div>
+</div>
+
+<h2 id="diario">O diário simples de 4 marcadores que elimina o achismo</h2>
+<p>A memória engana facilmente. Anotar <b>4 marcadores uma vez por semana</b> no celular dá clareza total para decidir qualquer ajuste:</p>
+<div class="art-diary">
+  <ol class="art-errs">
+    <li><b>Sinal principal:</b> nota de 0 a 10 para controle da fome e compulsão (emagrecedores) ou nota de 0 a 10 para dor no movimento (reparo).</li>
+    <li><b>Medida objetiva:</b> peso em jejum no mesmo dia da semana e circunferência abdominal (ou mobilidade da região lesionada).</li>
+    <li><b>Energia e sono:</b> se você acorda disposto e consegue sustentar seus treinos normalmente.</li>
+    <li><b>Efeitos colaterais:</b> qualquer náusea, refluxo, constipação, tontura ou reação local, anotando quantos dias após a aplicação apareceu.</li>
+  </ol>
+  <div class="art-phone" role="img" aria-label="Exemplo de anotação semanal no celular com os 4 marcadores">
+    <div class="pn-top"><b>Diário · Semana 4</b><small>seg · 7h10</small></div>
+    <dl>
+      <div><dt>Fome e compulsão</dt><dd>3 de 10</dd></div>
+      <div><dt>Peso e cintura</dt><dd>81,4 kg · 92 cm</dd></div>
+      <div><dt>Energia e sono</dt><dd>Acordando disposto, treinos normais</dd></div>
+      <div><dt>Colaterais</dt><dd>Náusea leve no 2º dia após a aplicação</dd></div>
+    </dl>
+    <span class="pn-tag">Exemplo de anotação</span>
+  </div>
+</div>
+
+<h2 id="quando-nao">Quando NÃO ajustar a dose por conta própria</h2>
+<ul class="art-x">
+  <li><b>Acima das faixas padrão:</b> avançar além de 5 mg na Retatrutida ou usar doses intensivas em lesões graves exige orientação individualizada.</li>
+  <li><b>Histórico oncológico ou condições clínicas:</b> BPC-157 e TB-500 são contraindicados em câncer ativo ou histórico de neoplasias; diabéticos em uso de insulina ou sulfonilureias precisam de acompanhamento médico rigoroso com emagrecedores.</li>
+  <li><b>Alteração de humor ou fadiga persistente:</b> relatos raros de ansiedade, anedonia ou fadiga intensa que não cedem são sinal para suspender e buscar avaliação, não para mudar a dose sozinho.</li>
+  <li><b>Troca de frasco ou diluição:</b> alterar o volume de água BAC muda completamente quantas UI correspondem à mesma dose. Sempre refaça a conta na <a href="#calculadora">calculadora</a> antes de aspirar.</li>
+</ul>
+<div class="art-box warn"><p><b>Atenção:</b> suspenda o uso e procure atendimento médico em caso de dor abdominal intensa e persistente, vômito incontrolável, sinais de hipoglicemia (tontura forte, suor frio, confusão mental), secreção ou vermelhidão crescente no ponto de aplicação ou reação alérgica sistêmica (urticária ou falta de ar).</p></div>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<div class="art-faq">
+  <details><summary>Não senti nada na primeira semana de Retatrutida. Devo aumentar na segunda?</summary><p>Se você começou na dose conservadora (1,5 mg), tolerou sem nenhum colateral e não notou mudança alguma no apetite, avançar para o próximo degrau já na semana seguinte pode ser avaliado. Se a fome já reduziu um pouco, mesmo sem grande queda na balança, mantenha e respeite a adaptação.</p></details>
+  <details><summary>Quanto tempo sem emagrecer conta como platô real para subir a dose?</summary><p>Uma semana parada na balança não é platô: retenção hídrica, intestino preso ou ciclo menstrual alteram o peso facilmente. Considere platô real quando peso e medidas travam por <b>2 a 3 semanas seguidas</b>, junto com retorno claro da fome.</p></details>
+  <details><summary>Se eu reduzir a dose por causa de náusea, vou perder o progresso?</summary><p>Não. Recuar um degrau retira o excesso de estímulo que sobrecarregava o estômago. Você continua sob efeito do peptídeo, consegue manter hidratação e proteína em dia e protege sua massa muscular.</p></details>
+  <details><summary>No BPC-157 e no TB-500, se a dor sumiu na terceira semana, já posso parar?</summary><p>Parar cedo demais facilita o retorno da lesão. A dor alivia antes da cicatrização completa das fibras. O caminho mais seguro é reduzir da fase de ataque para manutenção e concluir o ciclo previsto sem sobrecarregar a região.</p></details>
+</div>
+
+<h2 id="fontes">Recursos externos</h2>
+<ul class="art-src">
+  <li>Jastreboff AM et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2301972" target="_blank" rel="noopener">Triple-Hormone-Receptor Agonist Retatrutide for Obesity: A Phase 2 Trial</a>, New England Journal of Medicine (NEJM), 2023</li>
+  <li>Jastreboff AM et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2206038" target="_blank" rel="noopener">Tirzepatide Once Weekly for the Treatment of Obesity (SURMOUNT-1)</a>, New England Journal of Medicine (NEJM), 2022</li>
+  <li>Seiwerth S et al. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=BPC+157+and+Standard+Angiogenic+Growth+Factors+Seiwerth" target="_blank" rel="noopener">BPC 157 and Standard Angiogenic Growth Factors: Gastrointestinal Tract Healing, Lessons from Tendon, Ligament, Muscle and Bone Healing</a>, Current Pharmaceutical Design, 2018</li>
+  <li>Goldstein AL, Hannappel E, Sosne G, Kleinman HK. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Thymosin+beta4+multi-functional+regenerative+peptide+Goldstein" target="_blank" rel="noopener">Thymosin β4: a multi-functional regenerative peptide. Basic properties and clinical applications</a>, Expert Opinion on Biological Therapy, 2012</li>
+</ul>
+<p class="art-disc">Conteúdo informativo. Não substitui a avaliação de um médico ou nutricionista. Protocolos com peptídeos e medicamentos incretínicos devem ser acompanhados por profissional de saúde.</p>
+</template>
+
 <template id="tpl-jejum-intermitente-glp1">
 <p class="art-lead">Alguns usuários de GLP-1 quase não pensam em quando comem. Eles injetam a medicação, o apetite diminui e, naturalmente, comem menos. Perdem peso. Funciona. Outros seguem um cronograma estruturado de jejum intermitente, planejando suas janelas de alimentação com precisão, monitorando a ingestão de proteínas e coordenando os dias de injeção com o período de jejum. Eles perdem muito mais peso. Preservam mais massa muscular. E se sentem melhor fazendo isso.</p>
 <p>A diferença nos resultados é drástica e se resume a uma coisa: entender como essas duas abordagens interagem em nível biológico.</p>
@@ -2519,6 +2921,9 @@ function closeSheet(){
 }
 /* Artigos */
 const ARTIGOS = [
+  {slug:"progressao-reducao-doses", capa:"img/capa-progressao-doses.webp", capaAlt:"Frascos de Tirzepatida, Retatrutida, BPC-157 e TB-500 sobre uma linha de dose que sobe, se mantém, desce e pausa", titulo:"Progressão e redução de doses: quando aumentar, manter ou diminuir seus peptídeos", tag:"Protocolos e dosagem",
+   resumo:"Por que os receptores se adaptam ao longo do ciclo, as 4 lógicas de ajuste de dose para Retatrutida, Tirzepatida, BPC-157, TB-500 e outros peptídeos, e como evitar a falsa sensação de que o protocolo parou de funcionar.",
+   leitura:"11 min de leitura", data:"Dezembro de 2026", zap:"Olá! Li o artigo sobre progressão e redução de doses no site e queria tirar uma dúvida."},
   {slug:"keto-glp1", capa:"img/capa-keto-glp1-v2.webp", capaAlt:"Homem segurando prato com carnes, salmão, ovo, queijo e castanhas em uma academia caseira", titulo:"Keto e GLP‑1: combinando dietas cetogênicas com terapia peptídica", tag:"Emagrecimento",
    resumo:"Como a cetose e a semaglutida ou tirzepatida atuam juntas, macros e cardápio, eletrólitos, quem não deve combinar e como usar a cetose para sair do GLP-1 sem efeito rebote.",
    leitura:"11 min de leitura", data:"Novembro de 2026"},
@@ -2540,7 +2945,8 @@ function showArticles(h){
     '<h1>'+esc(a.titulo)+'</h1><div class="art-meta"><span>'+esc(a.leitura)+'</span><span>'+esc(a.data)+'</span><span>Equipe Virtus</span></div>' +
     (a.capa ? '<img class="art-cover" src="'+a.capa+'" alt="'+esc(a.capaAlt||'')+'" width="1200" height="675">' : '') +
     (toc ? '<nav class="art-toc" aria-label="Neste artigo"><b>Neste artigo</b><ol>'+toc+'</ol></nav>' : '') + '<div class="art-body"></div>' +
-    '<div class="art-end"><a class="btn btn-line" href="#artigos">Ver todos os artigos</a><a class="btn btn-calc" href="#calculadora">Calculadora de Reconstituição</a></div>';
+    '<div class="art-end"><a class="btn btn-line" href="#artigos">Ver todos os artigos</a><a class="btn btn-calc" href="#calculadora">Calculadora de Reconstituição</a>' +
+    (a.zap ? '<a class="btn btn-gold" href="'+wa(a.zap)+'" target="_blank" rel="noopener">'+WA_ICON+'Falar com a equipe Virtus</a>' : '') + '</div>';
   read.querySelector(".art-body").appendChild(frag);
   read.querySelectorAll(".art-toc a").forEach(l=>l.addEventListener("click", e=>{ e.preventDefault(); const t = document.getElementById(l.dataset.to); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); }));
   list.hidden = true; read.hidden = false;
