@@ -4,28 +4,27 @@
 <meta charset="utf-8">
 <script>/* TEMA BLACK: liga ate o fim da Black */if(Date.now()<=Date.parse("2026-11-27T23:59:59-03:00"))document.documentElement.classList.add("black")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Catálogo Virtus Peptides: peptídeos organizados por objetivo, com fichas, valores e calculadora de reconstituição.">
-<meta property="og:title" content="Catálogo Virtus Peptides">
-<meta property="og:description" content="Peptídeos organizados por objetivo, com fichas, valores e calculadora de reconstituição.">
+<meta name="description" content="Virtus Biohacking: biblioteca e comunidade sobre peptídeos, com protocolos de pesquisa, artigos e calculadora de reconstituição.">
+<meta property="og:title" content="Virtus Biohacking · Comunidade e biblioteca">
+<meta property="og:description" content="Protocolos de pesquisa, artigos e calculadora de reconstituição, e uma comunidade no WhatsApp para tirar dúvidas sobre peptídeos.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://virtusbiohacking.com/">
-<meta property="og:site_name" content="Virtus Peptides">
-<meta property="og:image" content="https://virtusbiohacking.com/img/og.png">
-<meta property="og:image:secure_url" content="https://virtusbiohacking.com/img/og.png">
-<meta property="og:image:type" content="image/png">
+<meta property="og:site_name" content="Virtus Biohacking">
+<meta property="og:image" content="https://virtusbiohacking.com/img/og-comunidade.jpg">
+<meta property="og:image:secure_url" content="https://virtusbiohacking.com/img/og-comunidade.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Catálogo Virtus Peptides">
+<meta property="og:image:alt" content="Virtus Biohacking · Comunidade e biblioteca">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://virtusbiohacking.com/img/og.png">
+<meta name="twitter:image" content="https://virtusbiohacking.com/img/og-comunidade.jpg">
 <meta name="theme-color" content="#050507">
 <link rel="icon" type="image/png" href="img/marca.png">
 <link rel="apple-touch-icon" href="img/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script src="dados/metricas.js"></script>
 <script>if(window.VIRTUS_UMAMI_ID){var u=document.createElement("script");u.defer=1;u.src="https://cloud.umami.is/script.js";u.dataset.websiteId=window.VIRTUS_UMAMI_ID;document.head.appendChild(u)}</script>
-<title>Catálogo Virtus</title>
-<link rel="preload" as="image" href="img/black-week.webp" fetchpriority="high">
+<title>Virtus Biohacking · Comunidade e biblioteca</title>
 <link rel="preload" as="image" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -238,9 +237,9 @@ main{padding-bottom:40px}
 .foot-links{display:flex;flex-wrap:wrap;gap:10px}
 
 /* Painéis claros (Como comprar e Dúvidas) */
-#como-comprar,#duvidas{background:var(--paper);color:var(--ink);border:0;border-radius:22px;padding:40px clamp(18px,4vw,44px) 34px;margin-top:40px}
-#como-comprar>.eyebrow,#duvidas>.eyebrow{border-color:var(--ink);color:var(--ink);box-shadow:none}
-#como-comprar h2,#duvidas h2{color:var(--ink)}
+#como-funciona,#duvidas{background:var(--paper);color:var(--ink);border:0;border-radius:22px;padding:40px clamp(18px,4vw,44px) 34px;margin-top:40px}
+#como-funciona>.eyebrow,#duvidas>.eyebrow{border-color:var(--ink);color:var(--ink);box-shadow:none}
+#como-funciona h2,#duvidas h2{color:var(--ink)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:22px;border-top:1px solid var(--rule)}
 @media (max-width:760px){.steps{grid-template-columns:1fr}}
 .step{padding:20px 22px 18px 0;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start}
@@ -255,7 +254,7 @@ main{padding-bottom:40px}
 .faq summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s,background-color .2s}
 .faq details[open] summary::after{transform:rotate(45deg);background-color:var(--red)}
 .faq details p{margin:0 0 18px;color:var(--ink-2);max-width:70ch}
-#duvidas :focus-visible,#como-comprar :focus-visible{outline-color:var(--blue)}
+#duvidas :focus-visible,#como-funciona :focus-visible{outline-color:var(--blue)}
 
 /* Rodapé */
 footer{border-top:1px solid var(--line-2);margin-top:56px}
@@ -940,9 +939,9 @@ html.draw-on .cat-head.drawn h2::after,html.draw-on .band>h2.drawn::after{transf
 .btn:active,.chip:active,.card-add:active,.see-all:active,.mb-list:active,.mb-wa:active{transform:scale(.97)}
 .btn{transition:transform .12s ease,background .2s,border-color .2s,color .2s,box-shadow .2s}
 /* Como comprar e Duvidas no mesmo mundo escuro */
-#como-comprar,#duvidas{background:radial-gradient(90% 120% at 100% 0%,rgba(255,255,255,.05),transparent 60%),var(--panel)!important;color:var(--fg)!important;border:1px solid var(--line-2)!important}
-#como-comprar>.eyebrow,#duvidas>.eyebrow{border-color:var(--line-2)!important;color:var(--fg)!important}
-#como-comprar h2,#duvidas h2,.step h3,.faq summary{color:var(--fg)!important}
+#como-funciona,#duvidas{background:radial-gradient(90% 120% at 100% 0%,rgba(255,255,255,.05),transparent 60%),var(--panel)!important;color:var(--fg)!important;border:1px solid var(--line-2)!important}
+#como-funciona>.eyebrow,#duvidas>.eyebrow{border-color:var(--line-2)!important;color:var(--fg)!important}
+#como-funciona h2,#duvidas h2,.step h3,.faq summary{color:var(--fg)!important}
 .step p,.faq details p{color:var(--silver)!important}
 .steps,.faq{border-top-color:var(--line)!important}
 .faq details,.step{border-color:var(--line)!important}
@@ -1290,12 +1289,48 @@ body:not(.rails) .megatype{display:none}
   .bw-bl-end{justify-content:center;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){.kit48-tag b{animation:none}}
+
+/* ===== Comunidade e biblioteca (página inicial sem catálogo) ===== */
+#biblioteca,#leituras,#comunidade,#como-funciona,#duvidas{scroll-margin-top:calc(var(--hdr,64px) + 14px)}
+.hero-com{padding-bottom:40px}
+@media (min-width:900px){.hero-com .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:52px}}
+@media (min-width:900px){.hero-com h1{font-size:clamp(46px,4.7vw,64px)}.hero-com h1 br{display:none}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-cta .btn{padding:13px 22px;font-size:15px}
+.hero-cta .btn svg{width:18px;height:18px}
+.ask{position:relative;border:1px solid var(--line-2);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01)),var(--panel);padding:20px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.ask-head{display:flex;align-items:center;gap:10px;margin:2px 2px 6px}
+.ask-head b{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1.2}
+.ask-dot{flex:none;width:9px;height:9px;border-radius:50%;background:#25D366;box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+.ask>p{margin:0 2px 8px;color:var(--silver);font-size:14px}
+.ask-q{display:flex;flex-direction:column;gap:5px;padding:13px 16px;margin-top:8px;border-radius:16px 16px 16px 4px;background:rgba(255,255,255,.04);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.ask-q span{color:var(--fg);font-weight:600;font-size:15px;line-height:1.35}
+.ask-q small{font-family:var(--mono);font-size:12px;color:var(--blue-hi)}
+.ask-q:hover{border-color:var(--blue);transform:translateX(3px)}
+.ask-more{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:12px;border-radius:14px;border:1.5px dashed var(--line-2);color:var(--fg);font-weight:600;font-size:14px;text-decoration:none;text-align:center;transition:border-color .2s}
+.ask-more svg{flex:none;width:17px;height:17px;color:#25D366}
+.ask-more:hover{border-color:#25D366}
+.lib-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media (max-width:860px){.lib-grid{grid-template-columns:1fr}}
+.lib-card{position:relative;display:flex;flex-direction:column;gap:10px;min-width:0;overflow:hidden;padding:24px;border:1px solid var(--line-2);border-radius:18px;background:var(--panel);color:var(--fg);text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.lib-card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 14px 34px rgba(45,99,255,.2)}
+.lib-ic{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:rgba(45,99,255,.14);color:var(--blue-hi)}
+.lib-ic svg{width:24px;height:24px}
+.lib-card b{font-family:var(--display);font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.015em}
+.lib-card p{margin:0;color:var(--silver);font-size:14.5px}
+.lib-card .lib-n{position:absolute;right:18px;top:10px;font-family:var(--display);font-weight:900;font-size:64px;line-height:1;letter-spacing:-.04em;color:rgba(255,255,255,.06);pointer-events:none}
+.lib-card .go{margin-top:auto;padding-top:6px;color:var(--blue-hi);font-weight:600;font-size:14px}
+.home-arts{margin-top:28px}
+.band-more{display:flex;justify-content:flex-start;margin-top:18px}
+.foot-col .contact.com{display:block;max-width:34ch}
+@media (max-width:680px){.hero-cta .btn{flex:1 1 100%}.ask{padding:16px}.lib-card{padding:20px}}
+@media (prefers-reduced-motion:reduce){.ask-q,.lib-card{transition:none}.ask-q:hover,.lib-card:hover{transform:none}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#" aria-label="Virtus Peptides, início"><img src="img/logo.png" alt="Virtus Peptides" width="372" height="154"></a>
+    <a class="brand" href="#" aria-label="Virtus Biohacking, início"><img src="img/logo.png" alt="Virtus Biohacking" width="372" height="154"></a>
     <div class="top-actions">
     <a class="btn btn-calc protocols-nav" href="./protocolos/">Protocolos</a>
     <a class="btn btn-art" id="topArt" href="#artigos">
@@ -1306,14 +1341,12 @@ body:not(.rails) .megatype{display:none}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 2l4 4M20 4l-9.5 9.5M14 6l4 4M12.5 7.5l-8 8V20h4.5l8-8M3 21l2-2"/></svg>
       <span class="lg">Calculadora de Reconstituição</span><span class="sm">Calculadora</span>
     </a>
-    <a class="btn btn-line" id="topWa" target="_blank" rel="noopener">
+    <a class="btn btn-gold" id="topCom" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
-      <span class="lg">Falar com a equipe</span><span class="sm">Equipe</span>
+      <span class="lg">Entrar na comunidade</span><span class="sm">Comunidade</span>
     </a>
     </div>
     <div class="m-actions">
-      <button type="button" class="m-ic" id="mSearch" aria-label="Buscar produto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-      <button type="button" class="m-ic" id="mCart" aria-label="Abrir minha lista"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b id="mCartCount" hidden>0</b></button>
       <button type="button" class="m-ic" id="mMenuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -1321,170 +1354,104 @@ body:not(.rails) .megatype{display:none}
 <div class="m-menu" id="mMenu" hidden>
   <div class="m-menu-bg" data-mclose></div>
   <nav class="m-menu-panel" aria-label="Menu">
-    <div class="m-menu-head"><img src="img/logo.png" alt="Virtus Peptides" width="372" height="154"><button type="button" class="m-x" data-mclose aria-label="Fechar menu">×</button></div>
-    <a href="#blackWeek" data-mclose data-mto="blackWeek"><span>Black Week</span><small>20 a 27/11</small></a>
-    <a href="./protocolos/" data-mclose><span>Protocolos</span><small>Biblioteca de fichas</small></a>
+    <div class="m-menu-head"><img src="img/logo.png" alt="Virtus Biohacking" width="372" height="154"><button type="button" class="m-x" data-mclose aria-label="Fechar menu">×</button></div>
+    <a href="./protocolos/" data-mclose><span>Protocolos</span><small>Biblioteca de fichas de pesquisa</small></a>
     <a href="#artigos" data-mclose><span>Artigos</span><small>Guias e leituras</small></a>
     <a href="#calculadora" data-mclose><span>Calculadora de Reconstituição</span><small>Quanto puxar na seringa</small></a>
-    <a href="#" id="mMenuWa" target="_blank" rel="noopener" data-mclose class="m-wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg><span>Falar com a equipe</span></a>
+    <a href="#comunidade" data-mclose data-mto="comunidade"><span>Comunidade</span><small>Dúvidas e novidades no WhatsApp</small></a>
+    <a href="#duvidas" data-mclose data-mto="duvidas"><span>Dúvidas frequentes</span><small>Como a comunidade funciona</small></a>
+    <a href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener" data-mclose class="m-wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg><span>Entrar na comunidade</span></a>
   </nav>
 </div>
 
-<section class="bw" id="blackWeek" aria-label="Black Week Virtus 2026">
-  <div class="bw-ticker" aria-hidden="true"><div class="bw-track" id="bwTrack"><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span><span>Black Week Virtus 2026<i>✦</i>De 20 a 27 de novembro<i>✦</i></span></div></div>
-  <div class="wrap bw-phases" id="bwPhases">
-    <span data-s="2026-11-20T12:00:00-03:00" data-e="2026-11-23T23:59:59-03:00">Blends · 20 a 23/11</span>
-    <span data-s="2026-11-20T00:00:00-03:00" data-e="2026-11-27T23:59:59-03:00">Individuais · até 27/11</span>
-    <span class="surp">Ofertas surpresa</span>
-  </div>
-  <div class="wrap kit48" id="kit48" hidden>
-    <div class="kit48-card">
-      <a class="kit48-art" id="kit48Img" target="_blank" rel="noopener" aria-label="Quero o Kit GHK-Cu no WhatsApp"><img src="img/kit-ghk-cu-black.webp" alt="Kit GHK-Cu 100mg com 5 frascos Virtus: de R$ 3.250 por R$ 1.625" width="720" height="1080" fetchpriority="high"></a>
-      <div>
-        <span class="kit48-tag"><b></b>Oferta relâmpago · 48 horas</span>
-        <h3>Kit GHK-Cu 100mg<br><em>5 frascos</em></h3>
-        <p class="kit48-sub">1 ano de protocolo. O peptídeo de cobre da regeneração, para pele, cabelo e colágeno.</p>
-        <div class="kit48-price"><s>de R$ 3.250</s><b>R$ 1.625</b><em>-50%</em></div>
-        <div class="kit48-tags"><span>R$ 325 por frasco</span><span class="hot">Apenas 10 kits</span></div>
-        <div class="bw-count" id="kit48Count" aria-live="off"></div>
-        <a class="kit48-buy" id="kit48Wa" target="_blank" rel="noopener"></a>
-        <p class="kit48-note">Válido até 25/11, às 23h59, ou enquanto durarem os 10 kits.</p>
-      </div>
-    </div>
-  </div>
-  <div class="wrap bw-inner">
-    <div class="bw-badge"><img src="img/black-week.webp" alt="Black Week Virtus" width="420" height="420" fetchpriority="high"></div>
-    <div>
-      <h2>Black Week<br><em>Virtus 2026</em></h2>
-      <div class="bw-count" id="bwCount" aria-live="off"></div>
-      <a class="btn btn-gold bw-cta" id="bwWa" target="_blank" rel="noopener">Quero aproveitar a Black Week</a>
-    </div>
-  </div>
-  <div class="wrap bw-blends">
-    <div class="bw-bl-head">
-      <div><span class="bw-eyebrow" id="bwBlEye">Blends da Black · 20 a 23/11</span><h3 id="bwBlTitle">Os blends que vêm aí</h3></div>
-      <div class="bw-nav"><button type="button" id="bwPrev" aria-label="Blend anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" id="bwNext" aria-label="Próximo blend"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button></div>
-    </div>
-    <div class="bw-rail" id="bwRail" tabindex="0" aria-label="Blends da Black Week"></div>
-    <div class="bw-dots" id="bwDots" aria-hidden="true"></div>
-    <div class="bw-swipe">Arraste para o lado →</div>
-  </div>
-</section>
-
-<section class="hero">
+<section class="hero hero-com">
   <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Catálogo Virtus Peptides · 2026</span>
-      <h1>Peptídeos organizados<br>por <em>objetivo</em>.</h1>
-      <p class="lead">Conheça cada peptídeo da Virtus: o que é, onde atua no corpo e quanto rende cada frasco. Escolha com calma e fale com nossa equipe de especialistas para montar o seu protocolo.</p>
-    </div>
-    <div>
-      <form class="search" id="searchForm" role="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" enterkeyhint="search" placeholder="Nome ou objetivo: sono, pele, tendão…" autocomplete="off" aria-label="Buscar peptídeo">
-        <button class="clear-x" type="button" id="clearQ" hidden aria-label="Limpar busca">×</button>
-        <button class="btn btn-gold" type="submit" id="goQ">Pesquisar</button>
-      </form>
-      <div class="hint">Buscas comuns:
-        <button type="button" data-q="emagrecimento">emagrecimento</button>
-        <button type="button" data-q="articulação">articulação</button>
-        <button type="button" data-q="ansiedade">ansiedade</button>
-        <button type="button" data-q="colágeno">colágeno</button>
-        <button type="button" data-q="mitocôndria">mitocôndria</button>
+      <span class="eyebrow">Comunidade Virtus Biohacking</span>
+      <h1>Informação sobre peptídeos,<br> em <em>comunidade</em>.</h1>
+      <p class="lead">Uma biblioteca aberta com protocolos de pesquisa, artigos e ferramentas, e uma comunidade no WhatsApp para tirar dúvidas, trocar experiências e acompanhar as novidades do biohacking.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" id="heroCom" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>Entrar na comunidade</a>
+        <a class="btn btn-line" href="#biblioteca">Explorar a biblioteca</a>
       </div>
     </div>
+    <aside class="ask" aria-labelledby="askTitle">
+      <div class="ask-head"><span class="ask-dot" aria-hidden="true"></span><b id="askTitle">Dúvidas comuns</b></div>
+      <p>Perguntas que chegam com frequência e onde a biblioteca responde.</p>
+      <a class="ask-q" href="#calculadora"><span>Quanto puxar na seringa depois de reconstituir o frasco?</span><small>Calculadora de Reconstituição</small></a>
+      <a class="ask-q" href="#artigo-progressao-reducao-doses"><span>Quando faz sentido aumentar, manter ou reduzir a dose?</span><small>Artigo · 14 min</small></a>
+      <a class="ask-q" href="#artigo-jejum-intermitente-glp1"><span>Dá para combinar jejum intermitente com GLP‑1?</span><small>Artigo · 32 min</small></a>
+      <a class="ask-q" href="./protocolos/bpc-157/"><span>O que os estudos mostram sobre o BPC‑157?</span><small>Protocolo de pesquisa</small></a>
+      <a class="ask-more" id="askCom" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>Não achou a sua? Pergunte na comunidade</a>
+    </aside>
   </div>
-  <div class="showcase" id="showcase" aria-label="Vitrine de produtos"></div>
   <div class="wrap">
     <div class="trust">
-      <div><b>Laudos COA atualizados</b><span>Análise de identidade e pureza</span></div>
-      <div><b>99% de pureza</b><span>Padrão internacional de síntese</span></div>
-      <div><b>Pó liofilizado</b><span>Estável no envio, sem refrigeração</span></div>
-      <div><b>Curadoria de especialistas</b><span>Protocolo montado com você</span></div>
+      <div><b>30 fichas</b><span>Protocolos de pesquisa com fontes</span></div>
+      <div><b>Artigos</b><span>Guias aprofundados com referências</span></div>
+      <div><b>Calculadora</b><span>Reconstituição passo a passo</span></div>
+      <div><b>Comunidade</b><span>Dúvidas e novidades no WhatsApp</span></div>
     </div>
   </div>
 </section>
 
-<nav class="filters" aria-label="Filtrar por objetivo">
-  <div class="wrap"><div class="chips" id="chips"></div></div>
-</nav>
-
 <main>
   <div class="wrap">
-    <section class="seals-panel" aria-labelledby="sealsTitle">
-      <div class="seals-head">
-        <span class="eyebrow">Selos de evidência</span>
-        <h2 id="sealsTitle">Como ler as estrelas de cada produto</h2>
-      </div>
-      <div class="seal-grid">
-        <div class="seal-card"><span class="stars big"><span class="g">★</span><span class="g">★</span></span><b>Princípio ativo aprovado pela FDA</b><p>Princípio ativo aprovado pela FDA, agência federal do Departamento de Saúde dos EUA.</p><small data-seal="fda"></small></div>
-        <div class="seal-card"><span class="stars big"><span class="g">★</span></span><b>Base clínica robusta</b><p>Composto com base robusta de estudos clínicos ou uso documentado extenso há décadas.</p><small data-seal="estudos"></small></div>
-        <div class="seal-card"><span class="stars big"><span class="r">★</span></span><b>Manipulação nos EUA</b><p>Liberado para manipulação com receita nos EUA.</p><small data-seal="manip"></small></div>
+    <section class="band" id="biblioteca">
+      <span class="eyebrow">Biblioteca aberta</span>
+      <h2>Estude com calma, consulte as fontes</h2>
+      <p class="lead">Fichas de pesquisa com referências, guias aprofundados e uma ferramenta prática, organizados para consulta rápida.</p>
+      <div class="lib-grid">
+        <a class="lib-card" href="./protocolos/"><span class="lib-n" aria-hidden="true">30</span><span class="lib-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v5l-4.5 9.2A2 2 0 0 0 7.3 20h9.4a2 2 0 0 0 1.8-2.8L14 8V3"/><path d="M7.5 14h9"/></svg></span><b>Protocolos de pesquisa</b><p>Fichas com o que foi estudado sobre cada peptídeo, faixas usadas nos estudos e as fontes científicas para consulta.</p><span class="go">Abrir a biblioteca →</span></a>
+        <a class="lib-card" href="#artigos"><span class="lib-n" aria-hidden="true" id="artCount"></span><span class="lib-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><b>Artigos</b><p>Guias sobre emagrecimento, ajuste de dose e a combinação de peptídeos com dieta cetogênica e jejum.</p><span class="go">Ler os artigos →</span></a>
+        <a class="lib-card" href="#calculadora"><span class="lib-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 2l4 4M20 4l-9.5 9.5M14 6l4 4M12.5 7.5l-8 8V20h4.5l8-8M3 21l2-2"/></svg></span><b>Calculadora de Reconstituição</b><p>Informe o frasco, a água e a dose para saber exatamente quanto puxar na seringa de insulina.</p><span class="go">Abrir a calculadora →</span></a>
       </div>
     </section>
-    <div class="status" id="status" hidden><span id="statusTxt"></span><button type="button" id="resetAll">Ver todos os produtos</button></div>
-    <details class="upcoming-table">
-      <summary>Tabela de próximas opções</summary>
-      <div class="ref">
-        <table>
-          <thead><tr><th scope="col">Produto</th><th scope="col">Apresentação</th><th scope="col">Preço de venda</th><th scope="col">Status</th></tr></thead>
-          <tbody id="upcomingPrices"></tbody>
-        </table>
-      </div>
-    </details>
-    <div class="megatype" aria-hidden="true"><div class="mt-track" id="mtTrack"></div></div>
-    <div id="catalog"></div>
-    <div class="empty" id="empty" hidden>
-      <p>Nenhum peptídeo encontrado para essa busca. Nossa equipe pode indicar a melhor opção para o seu objetivo.</p>
-      <a class="btn btn-gold" id="emptyWa" target="_blank" rel="noopener">Perguntar para a equipe</a>
-    </div>
 
-    <section class="band" id="combinacoes">
-      <span class="eyebrow">Sinergia</span>
-      <h2>Combinações mais procuradas</h2>
-      <p class="lead">Alguns peptídeos rendem mais juntos porque atuam em etapas diferentes do mesmo processo. Toque em um nome para ver a ficha.</p>
-      <div class="combos" id="combos"></div>
+    <section class="band" id="leituras">
+      <span class="eyebrow">Artigos recentes</span>
+      <h2>Leituras para começar</h2>
+      <div class="art-grid home-arts" id="homeArts"></div>
+      <div class="band-more"><a class="btn btn-line" href="#artigos">Ver todos os artigos</a></div>
     </section>
 
     <section class="community" id="comunidade">
       <div>
         <span class="eyebrow">Comunidade Virtus</span>
-        <h2>Acompanhe a Virtus no WhatsApp</h2>
-        <p>Na nossa comunidade você recebe conteúdo semanal sobre peptídeos, combinações e novidades da Virtus, preparado pela nossa equipe de especialistas.</p>
+        <h2>Tire suas dúvidas na comunidade</h2>
+        <p>Um espaço no WhatsApp para quem estuda peptídeos e biohacking: perguntas, troca de experiências e aviso dos novos conteúdos da biblioteca.</p>
         <div class="actions">
-          <a class="btn btn-gold" id="communityLink" target="_blank" rel="noopener">Entrar na comunidade</a>
-          <a class="btn btn-line" id="communityBuy" target="_blank" rel="noopener">Falar com a equipe</a>
+          <a class="btn btn-gold" id="communityLink" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener">Entrar na comunidade</a>
         </div>
       </div>
       <ul>
-        <li>Conteúdo semanal sobre peptídeos e protocolos</li>
-        <li>Dúvidas da comunidade respondidas pela equipe</li>
-        <li>Lançamentos e condições exclusivas em primeira mão</li>
-        <li>Feedbacks de quem já usa os produtos Virtus</li>
+        <li>Espaço para perguntar e tirar dúvidas</li>
+        <li>Novos artigos e protocolos avisados em primeira mão</li>
+        <li>Troca de experiências com quem acompanha o tema</li>
+        <li>Estudos e novidades sobre peptídeos</li>
       </ul>
     </section>
 
-    <section class="band" id="como-comprar">
-      <span class="eyebrow">Como comprar</span>
-      <h2>Do catálogo ao seu protocolo</h2>
+    <section class="band" id="como-funciona">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Da dúvida à informação</h2>
       <div class="steps">
-        <div class="step"><span class="n">01</span><h3>Escolha pelo objetivo</h3><p>Navegue pelas categorias, compare gramaturas, valores e quanto cada frasco rende.</p></div>
-        <div class="step"><span class="n">02</span><h3>Chame a equipe no WhatsApp</h3><p>Confirme a disponibilidade, a forma de pagamento e receba a orientação de uso para o seu caso.</p></div>
-        <div class="step"><span class="n">03</span><h3>Receba em casa</h3><p>Embalamos e enviamos pela nossa própria equipe para todo o Brasil, por transportadora.</p></div>
+        <div class="step"><span class="n">01</span><h3>Consulte a biblioteca</h3><p>Leia as fichas de pesquisa e os artigos, com as fontes de cada informação.</p></div>
+        <div class="step"><span class="n">02</span><h3>Peça para entrar</h3><p>Toque em Entrar na comunidade. O WhatsApp abre o convite e você solicita a entrada.</p></div>
+        <div class="step"><span class="n">03</span><h3>Pergunte e acompanhe</h3><p>Leve suas dúvidas, troque experiências e receba os novos conteúdos.</p></div>
       </div>
     </section>
 
     <section class="band" id="duvidas">
       <span class="eyebrow">Dúvidas frequentes</span>
-      <h2>Antes de chamar a equipe</h2>
+      <h2>Antes de entrar na comunidade</h2>
       <div class="faq">
-        <details><summary>Os valores do catálogo estão atualizados?</summary><p>Sim, são os valores da nossa tabela atual. Kits, combinações e condições especiais de campanha são passados no atendimento pelo WhatsApp.</p></details>
-        <details><summary>O que significa o rendimento de cada frasco?</summary><p>É uma estimativa de quanto tempo um frasco dura no protocolo mais comum daquele peptídeo. O rendimento real muda conforme a dose definida para o seu objetivo.</p></details>
-        <details><summary>Os produtos precisam de refrigeração no envio?</summary><p>Não. Os peptídeos são enviados em pó liofilizado, forma estável em temperatura ambiente durante o transporte. Depois de reconstituído, o frasco vai para a geladeira.</p></details>
-        <details><summary>Preciso comprar Água BAC?</summary><p>Sim, para preparar qualquer peptídeo em pó. A água bacteriostática permite usar o mesmo frasco várias vezes com segurança. Temos as versões de 3 mL e 10 mL.</p></details>
-        <details><summary>Vocês ajudam a montar o protocolo?</summary><p>Sim. Nossa equipe de especialistas orienta a escolha, a combinação e a forma de uso. Para quem quer acompanhamento próximo, também temos o Acompanhamento Personalizado de 90 dias, com check-in semanal.</p></details>
-        <details><summary>Como sei a qualidade do que estou recebendo?</summary><p>Mantemos laudos COA atualizados, com análise de identidade e pureza. Se quiser, enviamos o laudo do seu produto no atendimento.</p></details>
+        <details><summary>O que é a comunidade Virtus?</summary><p>É um grupo no WhatsApp para quem quer entender melhor os peptídeos e o biohacking: tirar dúvidas, trocar experiências e saber quando sai conteúdo novo na biblioteca.</p></details>
+        <details><summary>Como faço para entrar?</summary><p>Toque em “Entrar na comunidade”. O link abre o convite no WhatsApp e você solicita a entrada.</p></details>
+        <details><summary>Preciso entender de peptídeos para participar?</summary><p>Não. A comunidade é para quem está começando e para quem já estuda o assunto. Os artigos da biblioteca são um bom ponto de partida.</p></details>
+        <details><summary>As fichas de protocolo são recomendações de uso?</summary><p>Não. As fichas resumem o que foi estudado e publicado sobre cada peptídeo, com as fontes para consulta. Elas não são prescrição e não substituem a avaliação de um profissional de saúde.</p></details>
+        <details><summary>Como uso a calculadora de reconstituição?</summary><p>Informe quantos mg tem o frasco, quanta água bacteriostática foi adicionada e a dose por aplicação. A calculadora mostra o volume e quantas unidades puxar na seringa de insulina.</p></details>
       </div>
     </section>
   </div>
@@ -1496,48 +1463,47 @@ body:not(.rails) .megatype{display:none}
     <div class="foot-grid">
       <div class="foot-brand">
         <img class="foot-wolf" src="img/marca.png" alt="" width="106" height="154" loading="lazy">
-        <img class="foot-logo" src="img/logo.png" alt="Virtus Peptides" width="372" height="154" loading="lazy">
-        <p>Peptídeos organizados por objetivo, com fichas, rendimento e atendimento de especialistas.</p>
+        <img class="foot-logo" src="img/logo.png" alt="Virtus Biohacking" width="372" height="154" loading="lazy">
+        <p>Biblioteca e comunidade sobre peptídeos e biohacking: protocolos de pesquisa, artigos e ferramentas para estudar com fontes.</p>
       </div>
       <nav class="foot-col" aria-label="Navegação do rodapé">
         <h3>Navegue</h3>
-        <a href="#blackWeek">Black Week</a>
         <a href="./protocolos/">Protocolos</a>
         <a href="#artigos">Artigos</a>
         <a href="#calculadora">Calculadora de Reconstituição</a>
+        <a href="#comunidade">Comunidade</a>
         <a href="#duvidas">Dúvidas frequentes</a>
       </nav>
       <div class="foot-col">
-        <h3>Atendimento</h3>
-        <div class="contact">Compras pelo WhatsApp <span id="phoneTxt">+55 81 98577-9232</span><button class="copy" type="button" id="copyPhone">Copiar número</button></div>
+        <h3>Comunidade</h3>
+        <div class="contact com">Tire dúvidas, troque experiências e acompanhe as novidades no WhatsApp.</div>
         <div class="foot-links">
-          <a class="btn btn-gold" id="footBuy" target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
-          <a class="btn btn-line" id="footCommunity" target="_blank" rel="noopener">Comunidade Virtus</a>
+          <a class="btn btn-gold" id="footCom" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener">Entrar na comunidade</a>
         </div>
       </div>
     </div>
     <div class="foot-bottom">
-      <p class="disc">Conteúdo informativo sobre perfil de uso e estudos publicados. As informações deste catálogo não substituem a avaliação de um profissional de saúde. Rendimentos são estimativas e variam conforme o protocolo.</p>
-      <small>© 2026 Virtus Peptides</small>
+      <p class="disc">Conteúdo informativo sobre estudos publicados. As informações deste site não substituem a avaliação de um profissional de saúde.</p>
+      <small>© 2026 Virtus Biohacking</small>
     </div>
   </div>
 </footer>
 
-<a class="btn btn-gold fab" id="fab" target="_blank" rel="noopener" aria-label="Falar com a equipe no WhatsApp">
+<a class="btn btn-gold fab" id="fab" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener" aria-label="Entrar na comunidade no WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
-  WhatsApp
+  Comunidade
 </a>
 
 <div class="calc-view" id="calculadora" hidden role="dialog" aria-modal="true" aria-labelledby="calcTitle">
   <div class="sheet-bar"><div class="wrap">
-    <a class="back" href="#" id="calcBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao catálogo</a>
-    <img src="img/logo.png" alt="Virtus Peptides" width="372" height="154" class="cv-logo">
+    <a class="back" href="#" id="calcBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao início</a>
+    <img src="img/logo.png" alt="Virtus Biohacking" width="372" height="154" class="cv-logo">
   </div></div>
   <div class="wrap cv-body">
     <section class="calc" id="calcSec" aria-labelledby="calcTitle">
       <h2 id="calcTitle">Calculadora de Reconstituição</h2>
       <p class="calc-sub">Informe o frasco, a água adicionada e a dose desejada para saber exatamente quanto puxar na seringa.</p>
-      <div class="presets" id="cPresets" aria-label="Frascos do catálogo"></div>
+      <div class="presets" id="cPresets" aria-label="Frascos comuns"></div>
       <form class="calc-form" id="calcForm" autocomplete="off">
         <div class="field">
           <label for="cMg">Peptídeo no frasco (mg)</label>
@@ -1602,9 +1568,9 @@ body:not(.rails) .megatype{display:none}
 
 <div class="calc-view art-view" id="artigos" hidden role="dialog" aria-modal="true" aria-label="Artigos Virtus">
   <div class="sheet-bar"><div class="wrap">
-    <a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao catálogo</a>
+    <a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao início</a>
     <button class="art-tema" type="button" aria-label="Ler com fundo escuro"><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Fundo claro</span></button>
-    <img src="img/logo.png" alt="Virtus Peptides" width="372" height="154" class="cv-logo">
+    <img src="img/logo.png" alt="Virtus Biohacking" width="372" height="154" class="cv-logo">
   </div><div class="art-prog" aria-hidden="true"><i></i></div></div>
   <div class="wrap cv-body">
     <section id="artList">
@@ -1743,8 +1709,8 @@ body:not(.rails) .megatype{display:none}
 </div>
 <p class="art-note">UI na mesma diluição (40 mg em 2 ml). Mudou a diluição? Refaça a conta na <a href="#calculadora">Calculadora de Reconstituição</a>.</p>
 <div class="art-phases">
-  <div class="pk"><img src="img/retatrutida-40.webp" alt="Frasco de Retatrutida 40 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Retatrutida (GLP-1 / GIP / Glucagon)</span><p>Além de controlar saciedade e insulina, ativa o receptor de glucagon, estimulando gasto energético e queima de gordura visceral e hepática. No início, a supressão de apetite pode parecer mais suave do que na Tirzepatida em doses altas, mas o efeito metabólico cresce de forma consistente na faixa certa.</p><div class="lk"><a href="protocolos/retatrutida/">Ver protocolo →</a><a href="#retatrutida">Ver no catálogo →</a></div></div></div>
-  <div class="pk"><img src="img/tirzepatida.webp" alt="Frasco de Tirzepatida 60 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Tirzepatida (GLP-1 / GIP)</span><p>Entrega controle marcante de saciedade e glicemia, com escalonamento clássico a cada 4 semanas (partindo de 2,5 mg para 5 mg, 7,5 mg e faixas seguintes). Ao migrar de uma dose moderada ou alta de Tirzepatida para Retatrutida, lembre que a equivalência em miligramas não é igual, e a dose mínima inicial pode parecer leve até o ajuste correto.</p><div class="lk"><a href="protocolos/tirzepatida/">Ver protocolo →</a><a href="#tirzepatida">Ver no catálogo →</a></div></div></div>
+  <div class="pk"><img src="img/retatrutida-40.webp" alt="Frasco de Retatrutida 40 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Retatrutida (GLP-1 / GIP / Glucagon)</span><p>Além de controlar saciedade e insulina, ativa o receptor de glucagon, estimulando gasto energético e queima de gordura visceral e hepática. No início, a supressão de apetite pode parecer mais suave do que na Tirzepatida em doses altas, mas o efeito metabólico cresce de forma consistente na faixa certa.</p><div class="lk"><a href="protocolos/retatrutida/">Ver protocolo →</a></div></div></div>
+  <div class="pk"><img src="img/tirzepatida.webp" alt="Frasco de Tirzepatida 60 mg Virtus" width="78" height="117" loading="lazy"><div><span class="ph">Tirzepatida (GLP-1 / GIP)</span><p>Entrega controle marcante de saciedade e glicemia, com escalonamento clássico a cada 4 semanas (partindo de 2,5 mg para 5 mg, 7,5 mg e faixas seguintes). Ao migrar de uma dose moderada ou alta de Tirzepatida para Retatrutida, lembre que a equivalência em miligramas não é igual, e a dose mínima inicial pode parecer leve até o ajuste correto.</p><div class="lk"><a href="protocolos/tirzepatida/">Ver protocolo →</a></div></div></div>
 </div>
 <figure class="art-fig wide"><!-- Foto: Victor Freitas / Unsplash (Licença Unsplash) --><img src="img/foto-progressao-treino.webp" alt="Mulher segurando a barra com anilhas antes de um levantamento terra na academia" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <div class="art-box"><p><b>Por que subir rápido demais sabota o resultado:</b> forçar uma dose alta antes da adaptação causa aversão à comida. Quando você não consegue ingerir proteína suficiente (meta prática de 1,6 a 2,2 g por quilo de peso alvo) nem treinar força, o corpo perde massa muscular junto com gordura. O objetivo é apetite controlado, não estômago travado.</p></div>
@@ -1884,7 +1850,7 @@ body:not(.rails) .megatype{display:none}
 <p><b>Eis a verdade nua e crua.</b> Não existem estudos clínicos randomizados e controlados publicados sobre a combinação de medicamentos GLP-1 e jejum intermitente. Nenhum. Simplesmente ainda não existem pesquisas sobre o assunto.</p>
 </div>
 <p>O que existe são evidências mecanísticas, séries de casos, observações clínicas e uma estrutura publicada no PMC que propõe uma abordagem estruturada em três fases para combinar as duas abordagens. Essa estrutura fundamentou grande parte do conteúdo deste guia. A ausência de ensaios clínicos diretos não significa que a combinação seja arriscada ou ineficaz. Significa que as recomendações deste guia são baseadas em raciocínio mecanístico e experiência clínica, e não em dados de ensaios clínicos específicos.</p>
-<p>Essa distinção é importante. Significa que você deve abordar a combinação com cautela, monitorar sua resposta cuidadosamente e ajustar o tratamento de acordo com a reação do seu corpo. Os protocolos da Virtus Peptides refletem as melhores práticas atuais, mas a área está evoluindo rapidamente e novas evidências continuarão a surgir.</p>
+<p>Essa distinção é importante. Significa que você deve abordar a combinação com cautela, monitorar sua resposta cuidadosamente e ajustar o tratamento de acordo com a reação do seu corpo. Os protocolos da Virtus Biohacking refletem as melhores práticas atuais, mas a área está evoluindo rapidamente e novas evidências continuarão a surgir.</p>
 
 <h2 id="esquemas">Qual o esquema de jejum mais eficaz com medicamentos GLP-1?</h2>
 <p>Nem todas as abordagens de jejum são iguais no contexto do GLP-1. O esvaziamento gástrico mais lento causado pela medicação altera o funcionamento dos sinais de fome e saciedade. A própria supressão do apetite distorce o feedback normal que ajuda as pessoas a avaliarem a dificuldade do jejum. E a restrição calórica decorrente da medicação significa que a restrição adicional proporcionada pelo jejum exige uma calibração mais cuidadosa.</p>
@@ -2204,787 +2170,25 @@ body:not(.rails) .megatype{display:none}
 <p class="art-disc">Conteúdo informativo. Não substitui a avaliação de um médico ou nutricionista. Medicamentos GLP-1 devem ser usados com prescrição e acompanhamento profissional.</p>
 
 </template>
-<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="pdName"></div>
 
-<script src="dados/precos.js"></script>
-<script src="dados/estoque.js"></script>
-<script src="dados/black.js"></script>
-<script src="dados/blends.js"></script>
-<script src="blends/oferta.js"></script>
-<script src="blends/bac.js"></script>
 <script>
 (function(){
-const PHONE = "5581985779232";
-const ICON_PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
-const ICON_BAG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>';
-const WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>';
-const wa = (msg) => "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
-
-/* Categorias na ordem da tabela. tom = cor da tampa do frasco ilustrado */
-const CATS = [
-  {id:"cognicao", code:"COG", nome:"Cognição e equilíbrio emocional", desc:"Foco, memória, clareza mental e controle da ansiedade.", tom:"silver"},
-  {id:"sono", code:"SON", nome:"Sono", desc:"Sono profundo e recuperação noturna.", tom:"silver"},
-  {id:"energia", code:"ENE", nome:"Energia e metabolismo celular", desc:"Mitocôndrias, disposição e longevidade.", tom:"red"},
-  {id:"metabolismo", code:"MET", nome:"Metabolismo e composição corporal", desc:"Emagrecimento, saciedade e recomposição corporal.", tom:"navy"},
-  {id:"recuperacao", code:"REC", nome:"Recuperação e suporte estrutural", desc:"Tendões, articulações, músculos, intestino e imunidade.", tom:"gold"},
-  {id:"pele", code:"PEL", nome:"Pele e estética", desc:"Colágeno, cabelo, regeneração e pigmentação.", tom:"navy"},
-  {id:"libido", code:"LIB", nome:"Libido e saúde sexual", desc:"Desejo e resposta sexual.", tom:"red"},
-  {id:"insumos", code:"INS", nome:"Insumos", desc:"O que você precisa para preparar seus peptídeos.", tom:"silver"}
-];
-
-/* selos: fda = ★★ | estudos = ★ | manip = ★ vermelha
-   img: foto enviada (img/slug.webp). Sem img, aparece o frasco ilustrado no lugar da foto. */
-const P = [
- {slug:"semax", nome:"Semax", cat:"cognicao", selos:["estudos","manip"],
-  v:[["10mg","até 50 dias"]],
-  classe:"Heptapeptídeo sintético, análogo do ACTH(4-10)", estrutura:"Met-Glu-His-Phe-Pro-Gly-Pro",
-  resumo:"Foco, memória e clareza mental.",
-  oque:"Peptídeo desenvolvido na Rússia a partir de um fragmento do ACTH, sem efeito hormonal. É usado clinicamente no país há décadas e estudado pela ação sobre o BDNF, proteína ligada à formação de memória e à plasticidade dos neurônios.",
-  atua:["Sistema nervoso central","BDNF e neuroplasticidade","Atenção","Memória"],
-  perfil:"Procurado por quem busca foco sustentado, desempenho mental em períodos de alta demanda e recuperação de fadiga cognitiva.",
-  combina:[["selank","Semax ativa o foco; Selank segura a ansiedade."]], kw:"nootropico produtividade estudo concentracao"},
- {slug:"n-acetyl-semax", nome:"N-Acetyl Semax", cat:"cognicao", selos:[],
-  v:[["50mg","até 6 meses"]],
-  classe:"Semax com acetilação N-terminal", estrutura:"Ac-Met-Glu-His-Phe-Pro-Gly-Pro",
-  resumo:"Semax de maior estabilidade, para ciclos longos.",
-  oque:"Versão modificada do Semax com um grupo acetil, o que aumenta a estabilidade da molécula e a duração da ação. Mantém o perfil do Semax original sobre foco e memória.",
-  atua:["Sistema nervoso central","BDNF e neuroplasticidade","Foco"],
-  perfil:"Escolha de quem já conhece o Semax e prefere um ciclo longo com um único frasco.",
-  combina:[["n-acetyl-selank","A dupla acetilada para foco com equilíbrio."]], kw:"nootropico produtividade concentracao"},
- {slug:"n-acetyl-selank", nome:"N-Acetyl Selank", cat:"cognicao", selos:["estudos"],
-  v:[["10mg","até 50 dias"]],
-  classe:"Selank com acetilação N-terminal", estrutura:"Ac-Thr-Lys-Pro-Arg-Pro-Gly-Pro",
-  resumo:"Calma e equilíbrio sem sedação.",
-  oque:"Versão acetilada do Selank, com maior estabilidade. O Selank é um análogo sintético da tuftsina, peptídeo do sistema imune, desenvolvido na Rússia e estudado pela ação ansiolítica sem sonolência e sem dependência.",
-  atua:["Sistema GABAérgico","Resposta ao estresse","Equilíbrio emocional"],
-  perfil:"Procurado para reduzir ansiedade e tensão mantendo a mente desperta e produtiva.",
-  combina:[["n-acetyl-semax","Foco com equilíbrio, em versão de maior estabilidade."]], kw:"ansiedade estresse calma humor"},
- {slug:"selank", nome:"Selank", cat:"cognicao", selos:[],
-  v:[["10mg","até 50 dias"],["50mg","",true]],
-  classe:"Heptapeptídeo sintético, análogo da tuftsina", estrutura:"Thr-Lys-Pro-Arg-Pro-Gly-Pro",
-  resumo:"Ansiedade sob controle, mente desperta.",
-  oque:"Peptídeo desenvolvido na Rússia a partir da tuftsina, fragmento de uma proteína do sistema imune. É estudado pela ação ansiolítica sem sedação e pela modulação de neurotransmissores ligados ao humor.",
-  atua:["Sistema GABAérgico","Serotonina e dopamina","Resposta ao estresse"],
-  perfil:"Procurado por quem vive sob pressão e quer reduzir a ansiedade sem perder rendimento.",
-  combina:[["semax","Selank estabiliza; Semax ativa o foco."],["dsip","Para quem a ansiedade atrapalha o sono."]], kw:"ansiedade estresse calma humor"},
- {slug:"illumineuro", nome:"Illumineuro", cat:"cognicao", selos:[],
-  v:[["48mg","até 60 dias"]],
-  classe:"Blend nootrópico de 4 peptídeos", estrutura:"N-Acetyl Semax 18mg + N-Acetyl Selank 10mg + Pinealon 10mg + PE-22-28 10mg",
-  resumo:"Foco, humor e proteção neural em um frasco.",
-  oque:"Blend que reúne quatro peptídeos de ação cerebral. O N-Acetyl Semax ativa foco e memória, o N-Acetyl Selank equilibra a ansiedade, o Pinealon é um biorregulador estudado pela proteção dos neurônios e o PE-22-28 é estudado pelo efeito sobre o humor e a formação de novos neurônios.",
-  atua:["Foco e memória","Equilíbrio emocional","Neuroproteção","Humor","Neuroplasticidade"],
-  perfil:"Procurado por quem quer desempenho mental completo, com foco, calma e humor, sem montar o protocolo com peptídeos separados.",
-  combina:[["dsip","Desempenho de dia, sono profundo à noite."]], kw:"nootropico foco concentracao blend humor depressao pinealon pe-22-28 semax selank"},
-
- {slug:"dsip", nome:"DSIP", cat:"sono", selos:[],
-  v:[["10mg","até 50 dias"]],
-  classe:"Nonapeptídeo (Delta Sleep-Inducing Peptide)", estrutura:"Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu",
-  resumo:"Sono profundo e recuperação noturna.",
-  oque:"Peptídeo isolado nos anos 1970 e estudado pela relação com o sono de ondas lentas, a fase mais profunda e restauradora do sono, e com a modulação do estresse.",
-  atua:["Sono profundo","Ritmo circadiano","Resposta ao estresse"],
-  perfil:"Procurado por quem tem dificuldade de aprofundar o sono e acorda sem sensação de descanso.",
-  combina:[["selank","Quando a ansiedade é o que tira o sono."],["ipamorelin-cjc","O pulso de GH acontece no sono profundo."]], kw:"insonia dormir descanso"},
-
- {slug:"nad", nome:"NAD+", cat:"energia", selos:["estudos"],
-  v:[["1000mg","até 75 dias"]],
-  classe:"Coenzima (dinucleotídeo de nicotinamida e adenina)", estrutura:"C21H27N7O14P2",
-  resumo:"Energia celular e longevidade.",
-  oque:"Coenzima presente em todas as células, essencial para a produção de energia nas mitocôndrias e para as enzimas de reparo do DNA, como as sirtuínas. Os níveis de NAD+ caem com a idade, o que o tornou um dos compostos mais estudados em longevidade.",
-  atua:["Mitocôndrias","Metabolismo energético","Reparo do DNA","Longevidade"],
-  perfil:"Procurado para energia, disposição, clareza mental e protocolos de longevidade.",
-  combina:[["mots-c","Combustível celular com sinalização metabólica."],["glutationa","Energia com proteção antioxidante."]], kw:"mitocondria longevidade antienvelhecimento disposicao cansaco"},
- {slug:"mots-c", nome:"MOTS-C", cat:"energia", selos:[],
-  v:[["10mg","até 14 dias"],["40mg","até 42 dias"]],
-  classe:"Peptídeo mitocondrial (16 aminoácidos)", estrutura:"MRWQEMGYIFYPRKLR",
-  resumo:"Sinalizador metabólico da mitocôndria.",
-  oque:"Peptídeo codificado no DNA da própria mitocôndria. Atua como sinalizador metabólico e é estudado pela ação sobre sensibilidade à insulina, uso de glicose pelos músculos e resistência física.",
-  atua:["Mitocôndrias","Músculo esquelético","Sensibilidade à insulina"],
-  perfil:"Procurado para disposição, desempenho em treino e suporte metabólico em protocolos de emagrecimento.",
-  combina:[["ss-31","Protocolo Virtus: SS-31 primeiro para reparar, MOTS-C depois para otimizar."],["retatrutida","Emagrecimento com suporte metabólico."]], kw:"mitocondria energia treino performance insulina emagrecimento"},
- {slug:"ss-31", nome:"SS-31", cat:"energia", selos:[],
-  v:[["50mg","até 25 dias"],["100mg","até 50 dias"]],
-  classe:"Tetrapeptídeo mitocondrial (elamipretida)", estrutura:"D-Arg-Dmt-Lys-Phe-NH₂",
-  resumo:"Reparo da membrana mitocondrial.",
-  oque:"Também conhecido como elamipretida. Liga-se à cardiolipina, lipídio da membrana interna da mitocôndria, ajudando a estabilizar a cadeia que produz energia e a reduzir o estresse oxidativo. Está em estudos clínicos para doenças mitocondriais.",
-  atua:["Membrana mitocondrial","Produção de ATP","Estresse oxidativo"],
-  perfil:"Procurado em protocolos de energia celular e longevidade, como etapa de reparo antes do MOTS-C.",
-  combina:[["mots-c","Em sequência: SS-31 repara, MOTS-C otimiza."]], kw:"mitocondria energia longevidade antioxidante elamipretida"},
-
- {slug:"tesamorelin", nome:"Tesamorelin", cat:"metabolismo", selos:["fda"],
-  v:[["10mg","até 10 dias"],["20mg","até 20 dias"]],
-  classe:"Análogo do GHRH (44 aminoácidos)", estrutura:"GHRH(1-44) com grupo trans-3-hexenoil",
-  resumo:"Redução de gordura visceral abdominal.",
-  oque:"Análogo do hormônio liberador do GH. O princípio ativo é aprovado pela FDA para redução de gordura abdominal em lipodistrofia associada ao HIV. Estimula a hipófise a liberar GH de forma pulsátil, dentro do padrão natural do corpo.",
-  atua:["Hipófise","Eixo GH / IGF-1","Gordura visceral"],
-  perfil:"Procurado para recomposição corporal com foco em gordura abdominal.",
-  combina:[["retatrutida","Trio de emagrecimento avançado, com MOTS-C."],["mots-c","Gordura visceral e sensibilidade à insulina."]], kw:"emagrecimento barriga gordura abdominal gh recomposicao"},
- {slug:"retatrutida", nome:"Retatrutida", cat:"metabolismo", selos:[],
-  v:[["30mg","até 3 meses"],["40mg","até 4 meses"]],
-  classe:"Agonista triplo GIP / GLP-1 / glucagon", estrutura:"Peptídeo sintético de cadeia única",
-  resumo:"Emagrecimento de nova geração.",
-  oque:"Molécula que age em três receptores hormonais ligados à saciedade, ao controle da glicose e ao gasto energético. Está em estudos clínicos de fase 3, com resultados de perda de peso entre os maiores já registrados para a classe.",
-  atua:["Saciedade","Glicemia","Gasto energético","Gordura corporal"],
-  perfil:"Procurado para emagrecimento com acompanhamento, inclusive por quem migra de outros agonistas de GLP-1.",
-  combina:[["mots-c","Suporte metabólico e de energia durante o emagrecimento."],["tesamorelin","Foco extra na gordura visceral."]], kw:"emagrecimento glp-1 obesidade saciedade peso"},
- {slug:"tirzepatida", nome:"Tirzepatida", cat:"metabolismo", selos:["fda"],
-  v:[["60mg","até 6 meses"]],
-  classe:"Agonista duplo GIP / GLP-1 (39 aminoácidos)", estrutura:"Peptídeo sintético acilado",
-  resumo:"Saciedade e controle glicêmico.",
-  oque:"Princípio ativo aprovado pela FDA para diabetes tipo 2 e controle de peso. Age em dois receptores de hormônios intestinais que regulam saciedade, esvaziamento gástrico e resposta à insulina.",
-  atua:["Saciedade","Glicemia","Composição corporal"],
-  perfil:"Procurado para emagrecimento e controle glicêmico, com ajuste gradual de dose orientado.",
-  combina:[["mots-c","Suporte metabólico durante o protocolo."]], kw:"emagrecimento glp-1 diabetes saciedade peso"},
- {slug:"cagrilintide", nome:"Cagrilintide", cat:"metabolismo", selos:[],
-  v:[["10mg","",true]],
-  classe:"Análogo de amilina de longa ação", estrutura:"Peptídeo sintético acilado, análogo da amilina",
-  resumo:"Saciedade pela via da amilina.",
-  oque:"Análogo de longa ação da amilina, hormônio liberado pelo pâncreas junto com a insulina que sinaliza saciedade ao cérebro e retarda o esvaziamento do estômago. Está em estudos clínicos de fase 3, sozinho e combinado à semaglutida.",
-  atua:["Saciedade","Esvaziamento gástrico","Glicemia"],
-  perfil:"Procurado em protocolos de emagrecimento, geralmente associado a um agonista de GLP-1.",
-  combina:[["retatrutida","Duas vias de saciedade diferentes, somadas."],["tirzepatida","Amilina com GIP e GLP-1, a lógica dos protocolos combinados."]], kw:"emagrecimento saciedade amilina glp-1 peso cagrisema"},
- {slug:"aod-9604", nome:"AOD-9604", cat:"metabolismo", selos:[],
-  v:[["5mg","até 25 dias"]],
-  classe:"Fragmento modificado do hGH (16 aminoácidos)", estrutura:"Tyr-hGH(177-191)",
-  resumo:"Fragmento do GH focado em gordura.",
-  oque:"Fragmento modificado da porção final do hormônio do crescimento, região ligada à quebra de gordura. É estudado pela ação sobre a lipólise sem os efeitos do GH sobre glicemia e crescimento.",
-  atua:["Tecido adiposo","Lipólise"],
-  perfil:"Procurado como apoio em protocolos de redução de gordura localizada.",
-  combina:[["retatrutida","Saciedade somada à quebra de gordura."],["mots-c","Lipólise com suporte metabólico."]], kw:"emagrecimento gordura localizada lipolise frag"},
-
- {slug:"bpc-157", nome:"BPC-157", cat:"recuperacao", selos:["manip"],
-  v:[["10mg","até 40 dias"],["20mg","até 80 dias"],["40mg","",true]],
-  classe:"Pentadecapeptídeo (15 aminoácidos)", estrutura:"Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val",
-  resumo:"Regeneração de tendões, músculos e intestino.",
-  oque:"Peptídeo derivado de uma proteína protetora do suco gástrico. É um dos mais estudados em regeneração, com pesquisas sobre formação de novos vasos e cicatrização de tendões, ligamentos, músculos e mucosa intestinal.",
-  atua:["Tendões e ligamentos","Músculos","Mucosa intestinal","Formação de vasos"],
-  perfil:"Procurado na recuperação de lesões, dores articulares e saúde intestinal.",
-  combina:[["tb-500","BPC-157 age no local; TB-500 leva reparo ao corpo todo."],["bpc-tb","Os dois juntos em um só frasco."],["ghk-cu","Pele e cabelo com regeneração."],["thymosin-alpha-1","Imunidade com proteção de mucosas."]], kw:"lesao tendao articulacao intestino recuperacao cicatrizacao dor"},
- {slug:"tb-500", nome:"TB-500", cat:"recuperacao", selos:["manip"],
-  v:[["10mg","até 3 semanas"],["20mg","até 6 semanas"]],
-  classe:"Peptídeo sintético baseado na Timosina Beta-4", estrutura:"Fragmento ativo da Timosina β4",
-  resumo:"Recuperação muscular com ação sistêmica.",
-  oque:"Baseado na Timosina Beta-4, proteína presente em quase todas as células e ligada à mobilidade celular. É estudado pela capacidade de levar células de reparo até a área lesionada, com atuação no corpo todo e não só no local.",
-  atua:["Músculos","Tendões","Flexibilidade tecidual","Inflamação"],
-  perfil:"Procurado para recuperação muscular, lesões de treino e mobilidade.",
-  combina:[["bpc-157","A dupla de recuperação mais usada."],["bpc-tb","Os dois juntos em um só frasco."]], kw:"lesao musculo recuperacao treino tendao articulacao"},
- {slug:"bpc-tb", nome:"BPC-157 + TB-500", cat:"recuperacao", selos:[],
-  v:[["10mg","",true]],
-  classe:"Blend de recuperação", estrutura:"BPC-157 + TB-500 · 10mg no frasco",
-  resumo:"A dupla de recuperação em um só frasco.",
-  oque:"Blend que reúne os dois peptídeos mais estudados em regeneração. O BPC-157 atua no local da lesão e na formação de novos vasos; o TB-500 leva células de reparo para o corpo todo. Juntos, cobrem a recuperação local e sistêmica em uma única aplicação.",
-  atua:["Tendões e ligamentos","Músculos","Inflamação","Formação de vasos"],
-  perfil:"Procurado na recuperação de lesões e dores articulares por quem prefere a praticidade de um frasco só.",
-  combina:[["cartalax","Recuperação de tendões com suporte à cartilagem."]], kw:"lesao tendao articulacao recuperacao blend wolverine"},
- {slug:"ipamorelin-cjc", nome:"Ipamorelin + CJC-1295", cat:"recuperacao", selos:[],
-  v:[["10mg / 10mg","até 60 dias"]],
-  classe:"Blend: secretagogo de GH + análogo de GHRH (sem DAC)", estrutura:"Aib-His-D-2Nal-D-Phe-Lys-NH₂ + Mod GRF(1-29)",
-  resumo:"Liberação natural de GH, sono e recuperação.",
-  oque:"Combinação de dois peptídeos que estimulam a liberação natural de GH por vias complementares. O CJC-1295 sem DAC amplia o pulso e o Ipamorelin o desencadeia de forma seletiva, sem elevar de forma relevante o cortisol.",
-  atua:["Hipófise","Eixo GH / IGF-1","Sono","Recuperação"],
-  perfil:"Procurado para recomposição corporal, qualidade do sono e recuperação.",
-  combina:[["bpc-157","Recuperação com suporte de GH."],["dsip","Potencializa o sono profundo, quando o GH é liberado."]], kw:"gh hormonio crescimento recomposicao sono massa magra cjc"},
- {slug:"thymosin-alpha-1", nome:"Timosina Alfa-1", cat:"recuperacao", selos:[],
-  v:[["10mg","até 1 mês"]],
-  classe:"Peptídeo do timo (28 aminoácidos)", estrutura:"Ac-SDAAVDTSSEITTKDLKEKKEVVEEAEN",
-  resumo:"Modulação da imunidade.",
-  oque:"Peptídeo produzido naturalmente pelo timo. Sua forma sintética, a timalfasina, é aprovada para uso clínico em diversos países e estudada pela modulação da imunidade, especialmente das células T.",
-  atua:["Sistema imune","Células T","Resposta inflamatória"],
-  perfil:"Procurado para fortalecer a imunidade em fases de maior desgaste ou recuperação.",
-  combina:[["bpc-157","Defesa imune com proteção de mucosas."]], kw:"imunidade defesa thymosin timalfasina"},
- {slug:"cartalax", nome:"Cartalax", cat:"recuperacao", selos:[],
-  v:[["20mg","até 10 dias"]],
-  classe:"Tripeptídeo biorregulador", estrutura:"Ala-Glu-Asp",
-  resumo:"Suporte à cartilagem.",
-  oque:"Tripeptídeo da linha de biorreguladores desenvolvida em São Petersburgo. É estudado pela ação sobre as células da cartilagem e do tecido conjuntivo.",
-  atua:["Cartilagem","Articulações","Tecido conjuntivo"],
-  perfil:"Procurado por quem tem desgaste articular ou quer suporte à cartilagem.",
-  combina:[["bpc-157","Cartilagem com reparo de tendões e ligamentos."]], kw:"articulacao joelho cartilagem artrose"},
- {slug:"kpv", nome:"KPV", cat:"recuperacao", selos:["manip"],
-  v:[["30mg","até 5 meses"]],
-  classe:"Tripeptídeo derivado do α-MSH", estrutura:"Lys-Pro-Val",
-  resumo:"Ação anti-inflamatória no intestino e na pele.",
-  oque:"Tripeptídeo derivado da porção final do α-MSH. É estudado pela ação anti-inflamatória, com destaque para intestino e pele.",
-  atua:["Mucosa intestinal","Pele","Inflamação"],
-  perfil:"Procurado em protocolos de saúde intestinal e inflamação de pele.",
-  combina:[["bpc-157","Intestino: reparo da mucosa com controle da inflamação."]], kw:"intestino inflamacao pele colite"},
- {slug:"glutationa", nome:"Glutationa", cat:"recuperacao", selos:[],
-  v:[["600mg",""]],
-  classe:"Tripeptídeo antioxidante", estrutura:"γ-Glu-Cys-Gly",
-  resumo:"Principal antioxidante do corpo.",
-  oque:"Tripeptídeo produzido pelo próprio corpo e considerado o principal antioxidante dentro das células. Participa da neutralização de radicais livres e dos processos de desintoxicação do fígado.",
-  atua:["Fígado","Estresse oxidativo","Pele"],
-  perfil:"Procurado para suporte antioxidante, desintoxicação e luminosidade da pele.",
-  combina:[["nad","Energia celular com proteção antioxidante."]], kw:"antioxidante detox figado clareamento pele"},
-
- {slug:"ghk-cu", nome:"GHK-Cu", cat:"pele", selos:["estudos"], po:"blue",
-  v:[["50mg","até 25 dias"],["100mg","até 50 dias"]],
-  classe:"Tripeptídeo ligado ao cobre", estrutura:"Gly-His-Lys : Cu²⁺",
-  resumo:"Colágeno, pele e cabelo.",
-  oque:"Tripeptídeo ligado ao cobre, presente naturalmente no plasma, com níveis que caem com a idade. É estudado há décadas pela ação sobre colágeno, elastina, cicatrização e folículo capilar.",
-  atua:["Colágeno e elastina","Pele","Folículo capilar","Cicatrização"],
-  perfil:"Procurado para qualidade da pele, queda de cabelo e regeneração.",
-  combina:[["bpc-157","Pele e cabelo com regeneração."],["glow","GHK-Cu já combinado com BPC-157 e TB-500."]], kw:"pele cabelo colageno queda capilar rugas antienvelhecimento cobre"},
- {slug:"ahk-cu", nome:"AHK-Cu", cat:"pele", selos:[], po:"blue",
-  v:[["100mg",""]],
-  classe:"Tripeptídeo ligado ao cobre", estrutura:"Ala-His-Lys : Cu²⁺",
-  resumo:"Folículo capilar e colágeno.",
-  oque:"Tripeptídeo ligado ao cobre, da mesma família do GHK-Cu. É estudado principalmente pela ação sobre o folículo capilar, além de colágeno e qualidade da pele.",
-  atua:["Folículo capilar","Colágeno","Pele"],
-  perfil:"Procurado para queda de cabelo e qualidade dos fios e da pele.",
-  combina:[["ghk-cu","Peptídeo de cobre irmão, focado em colágeno e pele."]], kw:"ahk cabelo queda capilar foliculo colageno pele cobre"},
- {slug:"glow", nome:"GLOW", cat:"pele", selos:[], po:"blue",
-  v:[["70mg","até 25 dias"]],
-  classe:"Blend regenerativo", estrutura:"GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg",
-  resumo:"Pele e tecidos de dentro para fora.",
-  oque:"Blend que une o peptídeo de cobre focado em colágeno a dois dos peptídeos mais estudados em regeneração. A proposta é tratar pele e tecidos com um único frasco.",
-  atua:["Pele","Colágeno","Regeneração tecidual"],
-  perfil:"Procurado para estética de pele com suporte regenerativo.",
-  combina:[["klow","Versão com KPV para pele reativa."]], kw:"pele colageno blend regeneracao"},
- {slug:"klow", nome:"KLOW", cat:"pele", selos:[], po:"blue",
-  v:[["80mg","de 25 a 50 dias, conforme a dose diária"]],
-  classe:"Blend regenerativo e anti-inflamatório", estrutura:"GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg + KPV 10mg",
-  resumo:"GLOW com controle da inflamação.",
-  oque:"Versão ampliada do GLOW com o KPV, que acrescenta ação anti-inflamatória. Pensado para pele reativa e para quem quer regeneração com controle da inflamação.",
-  atua:["Pele","Colágeno","Inflamação","Regeneração tecidual"],
-  perfil:"Procurado para pele sensível ou inflamada e regeneração completa.",
-  combina:[["glow","A versão sem KPV."]], kw:"pele colageno blend inflamacao acne"},
- {slug:"melanotan-2", nome:"Melanotan II", cat:"pele", selos:[],
-  v:[["10mg",""]],
-  classe:"Análogo cíclico do α-MSH", estrutura:"Ac-Nle-c[Asp-His-D-Phe-Arg-Trp-Lys]-NH₂",
-  resumo:"Estímulo à pigmentação da pele.",
-  oque:"Análogo sintético do α-MSH, hormônio que estimula os melanócitos. É estudado pelo estímulo à produção de melanina, o pigmento responsável pelo bronzeado.",
-  atua:["Melanócitos","Pigmentação da pele"],
-  perfil:"Procurado para bronzeado com menor tempo de exposição ao sol.",
-  combina:[], kw:"bronzeado melanina sol melatonan mt2 mt-ii"},
-
- {slug:"pt-141", nome:"PT-141", cat:"libido", selos:["fda"],
-  v:[["10mg","até 7 aplicações"]],
-  classe:"Análogo cíclico de melanocortina (bremelanotida)", estrutura:"Ac-Nle-c[Asp-His-D-Phe-Arg-Trp-Lys]-OH",
-  resumo:"Desejo e resposta sexual.",
-  oque:"Também chamado de bremelanotida, princípio ativo aprovado pela FDA para baixo desejo sexual em mulheres na pré-menopausa. Atua no sistema nervoso central, por receptores de melanocortina, e não pelo sistema vascular.",
-  atua:["Sistema nervoso central","Receptores de melanocortina","Libido"],
-  perfil:"Procurado por homens e mulheres para desejo e resposta sexual.",
-  combina:[], kw:"libido desejo sexual bremelanotida"},
-
- {"slug": "eloralintide", "nome": "Eloralintide", "cat": "metabolismo", "selos": [], "v": [["10mg", "", true]], "resumo": "Análogo de amilina em estudo.", "atua": [], "preview": true},
- {"slug": "epitalon", "nome": "Epitalon", "cat": "energia", "selos": [], "v": [["50mg", "", true]], "resumo": "Tetrapeptídeo sintético em estudo.", "atua": [], "preview": true},
- {"slug": "oxytocin", "nome": "Ocitocina", "cat": "libido", "selos": [], "v": [["10mg", "", true]], "resumo": "Hormônio peptídico.", "atua": [], "preview": true, "kw": "oxytocin ocitona"},
- {"slug": "5-amino-1mq", "nome": "5-Amino-1MQ", "cat": "metabolismo", "selos": [], "v": [["50mg", "", true]], "resumo": "Pequena molécula investigada como inibidora de NNMT.", "atua": [], "preview": true},
- {"slug": "kisspeptin", "nome": "Kisspeptin", "cat": "libido", "selos": [], "v": [["10mg", "", true]], "resumo": "Peptídeo relacionado à sinalização reprodutiva.", "atua": [], "preview": true},
- {"slug": "melanotan-1", "nome": "Melanotan I", "cat": "pele", "selos": [], "v": [["10mg", "", true]], "resumo": "Análogo de α-MSH.", "atua": [], "preview": true},
- {"slug": "ara-290", "nome": "ARA-290", "cat": "recuperacao", "selos": [], "v": [["15mg", "", true]], "resumo": "Cibinetida.", "atua": [], "preview": true},
- {slug:"agua-bac", nome:"Água BAC", cat:"insumos", selos:[],
-  v:[["10 mL",""],["3 mL",""]],
-  classe:"Água bacteriostática para reconstituição", estrutura:"Água estéril + álcool benzílico 0,9%",
-  resumo:"Para preparar qualquer peptídeo em pó.",
-  oque:"Água estéril com 0,9% de álcool benzílico, usada para reconstituir peptídeos liofilizados. O conservante permite várias aspirações do mesmo frasco com segurança.",
-  atua:["Reconstituição de peptídeos"],
-  perfil:"Necessária para preparar qualquer peptídeo do catálogo.",
-  combina:[], kw:"diluente agua bacteriostatica reconstituir"}
-];
-
-/* Fotos por gramatura. Para adicionar: salve em img/ e coloque o nome aqui. Sem foto, aparece o frasco ilustrado. */
-const FOTOS = {
-  "semax":{"10mg":"semax"}, "n-acetyl-semax":{"50mg":"n-acetyl-semax"}, "n-acetyl-selank":{"10mg":"n-acetyl-selank"},
-  "selank":{"10mg":"selank"}, "illumineuro":{"48mg":"illumineuro"},
-  "mots-c":{"10mg":"mots-c-10","40mg":"mots-c-40"},
-  "retatrutida":{"30mg":"retatrutida-30","40mg":"retatrutida-40"}, "cagrilintide":{"10mg":"cagrilintide"}, "aod-9604":{"5mg":"aod-9604"},
-  "bpc-157":{"10mg":"bpc-157-10","20mg":"bpc-157-20"}, "tb-500":{"10mg":"tb-500-10","20mg":"tb-500-20"}, "bpc-tb":{"10mg":"bpc-tb"}, "ipamorelin-cjc":{"10mg / 10mg":"ipamorelin-cjc"},
-  "ghk-cu":{"50mg":"ghk-cu-50","100mg":"ghk-cu-100"}, "melanotan-2":{"10mg":"melanotan-2"}, "pt-141":{"10mg":"pt-141"},
-  "dsip":{"10mg":"dsip"}, "nad":{"1000mg":"nad"}, "ss-31":{"100mg":"ss-31"},
-  "tesamorelin":{"10mg":"tesamorelin-10","20mg":"tesamorelin-20"}, "tirzepatida":{"60mg":"tirzepatida"},
-  "thymosin-alpha-1":{"10mg":"thymosin-alpha-1"}, "kpv":{"30mg":"kpv"}, "glutationa":{"600mg":"glutationa"},
-  "glow":{"70mg":"glow"}, "klow":{"80mg":"klow"}, "agua-bac":{"10 mL":"agua-bac-10","3 mL":"agua-bac-3"}, "cartalax":{"20mg":"cartalax-20"}, "ahk-cu":{"100mg":"ahk-cu"}
-};
-
-/* Preços da tabela (nov/2026). Produto sem preço aqui mostra "Consultar valor". */
-const PRECOS = window.VIRTUS_PRECOS || {};
-const brl = n => "R$ " + n.toLocaleString("pt-BR",{minimumFractionDigits:2, maximumFractionDigits:2});
-const priceOf = (p, vi) => (PRECOS[p.slug]||{})[p.v[vi][0]];
-const isUpcoming = v => v[2] === true;
-const upcomingOnly = p => p.v.every(isUpcoming);
-const upcomingLabel = "Disponível em breve";
-
-/* Black (individuais), estoque e metricas */
-const BLACK = window.VIRTUS_BLACK || null, ESTOQUE = window.VIRTUS_ESTOQUE || {};
-const SIMULA = new URLSearchParams(location.search).get("simular") === "individuais";
-const BLK = !!BLACK && (SIMULA || (Date.now() >= Date.parse(BLACK.inicio) && Date.now() <= Date.parse(BLACK.fim)));
-function blackTiers(p, vi){
-  if(!BLK) return null;
-  const g = p.v[vi][0];
-  const pr = (BLACK.progressivo[p.slug]||{})[g];
-  if(pr){ const mx = ((BLACK.maxNivel||{})[p.slug]||{})[g] || pr.length; return pr.slice(0, mx); }
-  const f = (BLACK.fixo[p.slug]||{})[g];
-  return f != null ? [f] : null;
-}
-function tierGroups(t){ const g = []; t.forEach((v,k)=>{ const last = g[g.length-1]; if(last && last.v === v) last.to = k+1; else g.push({from:k+1, to:k+1, v}); }); return g.map((x,k)=>({lbl: (x.from === x.to ? x.from : x.from + "–" + x.to) + (k === g.length-1 && t.length === 3 && x.to === 3 ? "+" : ""), v: x.v})); }
-function unitPrice(p, vi, q){ const t = blackTiers(p, vi); return t ? t[Math.min(q||1, t.length)-1] : priceOf(p, vi); }
-function stockOf(p, vi){ const x = (ESTOQUE[p.slug]||{})[p.v[vi][0]]; return !x ? null : typeof x === "string" ? {status:x} : x; }
-const soldOut = (p, vi) => (stockOf(p, vi)||{}).status === "esgotado";
-const lastUnits = (p, vi) => (stockOf(p, vi)||{}).status === "ultimas";
-const orderable = (p, vi) => !isUpcoming(p.v[vi]) && priceOf(p, vi) != null && !soldOut(p, vi);
-const firstOrderable = p => p.v.findIndex((v,i) => orderable(p, i));
-function track(ev, data){ try{ if(window.umami) window.umami.track(ev, data); }catch(e){} }
-function offPct(p, vi){ const t = blackTiers(p, vi), b = priceOf(p, vi); if(!t || !b) return 0; return Math.floor((1 - t[t.length-1]/b)*100 + 1e-6); }
-/* Blends da Black que contem o produto (so os ja revelados) */
-const BLENDS = window.VIRTUS_BLENDS || [];
-const BLENDS_FIM = Date.parse("2026-11-23T23:59:59-03:00"), BLENDS_INI = Date.parse("2026-11-20T12:00:00-03:00");
-function blendsFor(p){
-  if(Date.now() > BLENDS_FIM) return "";
-  const list = BLENDS.filter(b => b.revelado && !b.esgotado && b.itens.includes(p.slug) && document.getElementById("blend-" + b.n));
-  if(!list.length) return "";
-  const antes = Date.now() < BLENDS_INI;
-  return '<span class="eyebrow">Na Black Week</span>' + list.map(b =>
-    '<a href="#" class="pd-blend" data-blend="' + b.n + '"><b>Blend ' + b.n + '</b><span>' + esc(b.nome) + '</span><em>' + (antes ? 'Revelado em 20/11 →' : 'Ver blend →') + '</em></a>').join("");
-}
-let flySrc = null;
-function minPrice(p){ const ps = p.v.map((v,i)=>!isUpcoming(v) ? priceOf(p,i) : null).filter(x=>x!=null); return ps.length ? {n:Math.min(...ps), multi:ps.length>1} : null; }
-
-const COMBOS = [
-  {t:"Foco e produtividade", items:["semax","selank"], nota:"Semax ativa foco e memória, Selank segura a ansiedade. Mente desperta sem tensão."},
-  {t:"Articulações e recuperação", items:["bpc-157","tb-500"], nota:"BPC-157 age no local da lesão e TB-500 leva células de reparo para o corpo todo. Também disponível em blend, no mesmo frasco."},
-  {t:"Pele e cabelo", items:["ghk-cu","bpc-157"], nota:"GHK-Cu estimula colágeno e folículo; BPC-157 acelera a regeneração do tecido."},
-  {t:"Energia mitocondrial", items:["ss-31","mots-c"], seq:true, nota:"Usados em sequência: SS-31 primeiro para reparar a mitocôndria, MOTS-C depois para otimizar."},
-  {t:"Emagrecimento avançado", items:["retatrutida","mots-c","tesamorelin"], nota:"Saciedade e gasto energético, sensibilidade à insulina e redução de gordura visceral."},
-  {t:"Imunidade", items:["thymosin-alpha-1","bpc-157"], nota:"Timosina Alfa-1 modula as células de defesa; BPC-157 protege mucosas e acelera o reparo."}
-];
-
-const SEAL_TXT = {fda:"Princípio ativo aprovado pela FDA", estudos:"Base robusta de estudos clínicos ou uso documentado há décadas", manip:"Liberado para manipulação com receita nos EUA"};
-const bySlug = Object.fromEntries(P.map(p=>[p.slug,p]));
-const catOf = Object.fromEntries(CATS.map(c=>[c.id,c]));
-const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-
-function starsHTML(selos){
-  if(!selos.length) return "";
-  let h = "";
-  if(selos.includes("fda")) h += '<span class="g">★</span><span class="g">★</span>';
-  if(selos.includes("estudos")) h += '<span class="g">★</span>';
-  if(selos.includes("manip")) h += '<span class="r">★</span>';
-  return '<span class="stars" title="' + esc(selos.map(s=>SEAL_TXT[s]).join(" · ")) + '">' + h + "</span>";
-}
-
-/* Frasco ilustrado, ocupa o lugar da foto até ela chegar */
-let vialN = 0;
-function vialSVG(p, vi){
-  const id = "v" + (vialN++);
-  const tom = catOf[p.cat].tom;
-  const T = {
-    navy:{cap:["#4C6CC4","#1B2F6E"], band:"#1E3478", ink:"#13245C"},
-    silver:{cap:["#E4E7EB","#8B9098"], band:"#6A7079", ink:"#3A3F46"},
-    red:{cap:["#E8574C","#8E1A14"], band:"#C42A1F", ink:"#B0231A"},
-    gold:{cap:["#6E9BFF","#1D45C8"], band:"#2D63FF", ink:"#1A3AA8"}
-  }[tom];
-  const cap = T.cap, band = T.band, ink = T.ink;
-  const pow = p.po==="blue" ? "#4A45C8" : "#F2F2F0";
-  const name = p.nome.length > 13 ? p.nome.replace(" + ", "+") : p.nome;
-  const long = name.length > 7;
-  const fs = long ? 15 : 24;
-  const mg = p.v[vi||0][0];
-  return '<svg viewBox="0 0 300 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frasco ' + esc(p.nome) + '">' +
-   '<defs><linearGradient id="'+id+'c" x1="0" x2="1"><stop offset="0" stop-color="'+cap[1]+'"/><stop offset=".35" stop-color="'+cap[0]+'"/><stop offset=".7" stop-color="'+cap[1]+'"/><stop offset="1" stop-color="'+cap[0]+'" stop-opacity=".8"/></linearGradient>' +
-   '<linearGradient id="'+id+'g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".18" stop-color="#fff" stop-opacity=".05"/><stop offset=".8" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/></linearGradient>' +
-   '<linearGradient id="'+id+'r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+cap[0]+'" stop-opacity=".22"/><stop offset="1" stop-color="'+cap[0]+'" stop-opacity="0"/></linearGradient></defs>' +
-   '<rect x="104" y="58" width="92" height="38" rx="7" fill="url(#'+id+'c)"/>' +
-   '<rect x="104" y="88" width="92" height="8" fill="#000" opacity=".18"/>' +
-   '<rect x="118" y="96" width="64" height="20" fill="#9AA0A8" opacity=".55"/>' +
-   '<path d="M112 116h76v8c0 4 10 6 10 16v170a8 8 0 0 1-8 8H110a8 8 0 0 1-8-8V140c0-10 10-12 10-16z" fill="#0d0f12" stroke="#C3C8CF" stroke-opacity=".35"/>' +
-   '<path d="M104 290h92v20a8 8 0 0 1-8 8h-76a8 8 0 0 1-8-8z" fill="'+pow+'" opacity=".92"/>' +
-   '<rect x="102" y="168" width="96" height="70" fill="#F4F5F6"/>' +
-   '<rect x="102" y="238" width="96" height="40" fill="'+band+'"/>' +
-   '<image href="img/logo.png" x="114" y="243" width="72" height="30" preserveAspectRatio="xMidYMid meet"/>' +
-   '<text x="150" y="'+(long?196:199)+'" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="'+fs+'" fill="'+ink+'"'+(long?' textLength="84" lengthAdjust="spacingAndGlyphs"':'')+'>'+esc(name)+'</text>' +
-   '<text x="150" y="218" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="12" fill="'+ink+'">'+esc(mg)+'</text>' +
-   (isUpcoming(p.v[vi||0]) ? '' : '<text x="150" y="231" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-size="7" fill="'+ink+'" textLength="84" lengthAdjust="spacingAndGlyphs">99% pure · Research use only</text>') +
-   '<path d="M102 140h96v178H102z" fill="url(#'+id+'g)"/>' +
-   '</svg>';
-}
-function photoFor(p, vi){
-  const f = FOTOS[p.slug]; if(!f) return null;
-  if(vi == null){ for(const v of p.v){ if(f[v[0]]) return f[v[0]]; } return null; }
-  return f[p.v[vi][0]] || null;
-}
-function mediaHTML(p, vi){
-  const ph = photoFor(p, vi);
-  return ph ? '<img src="img/' + ph + '.webp" alt="Frasco ' + esc(p.nome) + ' Virtus" loading="lazy" decoding="async" onload="this.classList.add(\'ok\')" onerror="this.classList.add(\'ok\')">' : vialSVG(p, vi||0);
-}
-function msgFor(p, vi){
-  const v = p.v[vi||0];
-  const pr = unitPrice(p, vi||0, 1);
-  return pr!=null
-    ? "Olá, equipe Virtus! Vi no catálogo e quero comprar o " + p.nome + " " + v[0] + " (" + brl(pr) + (BLK && blackTiers(p, vi||0) && blackTiers(p, vi||0)[0] < priceOf(p, vi||0) ? ", preço da Black" : "") + ")." +
-      (BLK && (blackTiers(p, vi||0)||[]).length > 1 ? " Progressivo da Black: " + tierGroups(blackTiers(p, vi||0)).map(x=>x.lbl+" un "+brl(x.v)+" cada").join(" · ") + "." : "")
-    : "Olá, equipe Virtus! Vi no catálogo e quero saber valor e disponibilidade do " + p.nome + " " + v[0] + ".";
-}
-
-/* Links gerais de WhatsApp */
-const general = wa("Olá, equipe Virtus! Vim pelo catálogo e quero ajuda para escolher meu protocolo.");
-
-/* Black Week: contagem 20/11 a 27/11 (horario de Brasilia); some sozinho depois do fim */
-(function(){
-  const box = document.getElementById("blackWeek"); if(!box) return;
-  const START = Date.parse("2026-11-20T12:00:00-03:00"), END = Date.parse("2026-11-27T23:59:59-03:00");
-  const cnt = document.getElementById("bwCount");
-  document.getElementById("bwWa").href = wa("Olá! Vim pelo catálogo e quero aproveitar a Black Week Virtus.");
-  const p = n => String(n).padStart(2,"0");
-  function fim(){
-    box.classList.add("over"); box.hidden = false;
-    const h = box.querySelector(".bw-inner h2");
-    if(h) h.innerHTML = 'Black Friday<br><em>encerrada</em>';
-    if(cnt && !box.querySelector(".bw-end-msg")) cnt.insertAdjacentHTML("afterend", '<p class="bw-end-msg">A Black Week Virtus 2026 terminou em 27/11, às 23h59. Obrigado a todos que participaram! Os preços do catálogo já voltaram aos valores normais.</p>');
-    document.querySelectorAll('[data-mto="blackWeek"] small').forEach(x => x.textContent = "Encerrada");
-  }
-  function tick(){
-    const now = Date.now();
-    if(now > END){ fim(); clearInterval(t); return; }
-    const target = now < START ? START : END;
-    let d = Math.max(0, Math.floor((target - now)/1000));
-    const dd = Math.floor(d/86400); d %= 86400; const hh = Math.floor(d/3600); d %= 3600; const mm = Math.floor(d/60), ss = d%60;
-    cnt.innerHTML = '<small>' + (now < START ? 'Começa em' : 'Termina em') + '</small>' +
-      [[dd,'dias'],[hh,'horas'],[mm,'min'],[ss,'seg']].map(x => '<div><b>' + p(x[0]) + '</b><span>' + x[1] + '</span></div>').join('');
-  }
-  const t = setInterval(tick, 1000); tick();
-})();
-
-/* Black Week: carrossel de blends */
-(function(){
-  const rail = document.getElementById("bwRail"); if(!rail) return;
-  const O = window.VirtusOferta, BL = (window.VIRTUS_BLENDS || []).filter(b => b.revelado);
-  const fase = O ? O.fase() : "antes";
-  const sec = rail.closest(".bw-blends");
-  if(fase === "fim"){ if(sec) sec.innerHTML = '<div class="bw-bl-end"><b>Encerrado</b><span>As vendas dos blends da Black Week terminaram em 23/11.</span></div>'; return; }
-  if(fase === "ativo"){
-    const e = document.getElementById("bwBlEye"), t = document.getElementById("bwBlTitle");
-    if(e) e.textContent = "Blends da Black · até 23/11, 23h59"; if(t) t.textContent = "Os blends da Black";
-  }
-  const verBtns = b => b.versoes.length < 2 ? "" : '<div class="bl-ver" role="group" aria-label="Versão do Blend '+b.n+'">' + b.versoes.map((v,i) => '<button type="button" data-v="'+i+'" aria-pressed="'+(i===0)+'">'+esc(v.nome)+'</button>').join("") + '</div>';
-  function offer(b, vi){
-    if(b.esgotado) return '<div class="bl-out"><b>Esgotado</b><span>O lote deste blend acabou.</span></div>';
-    if(fase !== "ativo" || !O) return '<span class="blend-soon">Preço revelado em 20/11, às 12h</span>';
-    const r = O.resumo(b.versoes[vi]);
-    return '<div class="bl-price"><s>de '+brl(r.de)+'</s><b>'+brl(r.por)+'</b><em>-'+r.off+'%</em></div>' +
-      '<p class="bl-cmp">Comprando individualmente na Black: <s>'+brl(r.somaBlack)+'</s><br>Economia de '+brl(r.economia)+' sobre a tabela</p>' +
-      '<div class="bl-tags">'+(r.frete?'<span class="ok">Frete grátis</span>':'')+'<span>Lote de 5 kits</span></div>';
-  }
-  rail.innerHTML = BL.map(b => '<article class="blend wide'+(b.esgotado?' sold':'')+'" id="blend-'+b.n+'" data-n="'+b.n+'">' + (b.esgotado?'<span class="sold-tag" aria-hidden="true">Esgotado</span>':'') +
-    '<div class="blend-body"><span class="blend-n">Blend '+b.n+'</span><span class="blend-kicker">'+esc(b.nome)+'</span>' +
-    '<h4 class="sm">'+esc(b.curto)+'</h4><p>'+esc(b.frase)+'</p>' + verBtns(b) +
-    '<div class="bl-offer">'+offer(b,0)+'</div>' +
-    '<div class="bl-cta">'+(fase==="ativo"&&O&&!b.esgotado?'<a class="blend-buy" target="_blank" rel="noopener" href="'+O.wa(O.msg(b,0))+'">'+WA_ICON+'Quero este blend</a>':'')+'<a class="blend-more" href="blends/'+b.n+'/" aria-label="Saiba mais sobre o Blend '+b.n+'">Saiba mais</a>'+(b.video?'<a class="blend-video" href="blends/'+b.n+'/#video">▶ Assista ao vídeo</a>':'')+'</div></div>' +
-    '<div class="blend-img"><img src="img/'+b.foto+'" alt="Frascos do Blend '+b.n+' Virtus" loading="lazy" decoding="async"></div></article>').join("");
-  rail.addEventListener("click", e => {
-    const bb = e.target.closest(".blend-buy");
-    if(bb && O && window.VirtusBAC){
-      e.preventDefault();
-      const card = bb.closest(".blend"), b = BL.filter(x => String(x.n) === card.dataset.n)[0];
-      const on = card.querySelector('.bl-ver button[aria-pressed="true"]'), vi = on ? +on.dataset.v : 0;
-      window.VirtusBAC.ask({vials: O.frascos(b, vi), confirm: "Adicionar e enviar no WhatsApp", confirmEmpty: "Enviar no WhatsApp sem água", skip: "Não, enviar sem água BAC", done: sel => {
-        const url = O.wa(O.msg(b, vi, sel));
-        track("whatsapp", {origem: "blend-" + b.n});
-        const w = window.open(url, "_blank"); if(w) w.opener = null; else location.href = url;
-      }});
-      return;
-    }
-    const v = e.target.closest(".bl-ver button"); if(!v) return;
-    const card = v.closest(".blend"), b = BL.filter(x => String(x.n) === card.dataset.n)[0], vi = +v.dataset.v;
-    card.querySelectorAll(".bl-ver button").forEach(x => x.setAttribute("aria-pressed", String(x === v)));
-    card.querySelector(".bl-offer").innerHTML = offer(b, vi);
-    const buy = card.querySelector(".blend-buy"); if(buy && O) buy.href = O.wa(O.msg(b, vi));
-  });
-  const cards = [...rail.children], dots = document.getElementById("bwDots");
-  const prev = document.getElementById("bwPrev"), next = document.getElementById("bwNext");
-  dots.innerHTML = cards.map(() => "<i></i>").join("");
-  const step = () => cards[0].getBoundingClientRect().width + 14;
-  prev.onclick = () => rail.scrollBy({left: -step(), behavior: "smooth"});
-  next.onclick = () => rail.scrollBy({left: step(), behavior: "smooth"});
-  function upd(){
-    const max = rail.scrollWidth - rail.clientWidth;
-    const idx = max <= 2 ? 0 : Math.round(rail.scrollLeft / step());
-    [...dots.children].forEach((d,i) => d.classList.toggle("on", i === Math.min(idx, cards.length-1)));
-    prev.disabled = rail.scrollLeft <= 2; next.disabled = rail.scrollLeft >= max - 2;
-    dots.hidden = max <= 2;
-  }
-  rail.addEventListener("scroll", upd, {passive:true}); addEventListener("resize", upd); upd();
-})();
-
-/* Oferta relampago: Kit GHK-Cu 5 frascos ate 25/11 23h59 (some sozinha depois) */
-(function(){
-  const box = document.getElementById("kit48"); if(!box) return;
-  const END = Date.parse("2026-11-25T23:59:59-03:00");
-  if(Date.now() > END) return;
-  const MSG = "Olá, equipe Virtus! Vim pelo site e quero o Kit GHK-Cu 100mg com 5 frascos por R$ 1.625 (oferta de 48 horas da Black Week).";
-  const btn = document.getElementById("kit48Wa"), img = document.getElementById("kit48Img"), cnt = document.getElementById("kit48Count");
-  btn.innerHTML = WA_ICON + "Quero o kit no WhatsApp";
-  btn.href = img.href = wa(MSG);
-  function send(e){
-    track("whatsapp", {origem: "kit-ghk-cu"});
-    if(!window.VirtusBAC) return;
-    e.preventDefault();
-    window.VirtusBAC.ask({vials: 5, confirm: "Adicionar e enviar no WhatsApp", confirmEmpty: "Enviar no WhatsApp sem água", skip: "Não, enviar sem água BAC", done: sel => {
-      const ag = window.VirtusBAC.linhas(sel);
-      const url = wa(MSG + (ag.txt ? "\n\nÁgua BAC para reconstituir:\n" + ag.txt : ""));
-      const w = window.open(url, "_blank"); if(w) w.opener = null; else location.href = url;
-    }});
-  }
-  btn.addEventListener("click", send); img.addEventListener("click", send);
-  const p = n => String(n).padStart(2,"0");
-  function tick(){
-    let d = Math.floor((END - Date.now())/1000);
-    if(d < 0){ box.hidden = true; clearInterval(t); return; }
-    const hh = Math.floor(d/3600); d %= 3600; const mm = Math.floor(d/60), ss = d%60;
-    cnt.innerHTML = '<small>A oferta termina em</small>' + [[hh,'horas'],[mm,'min'],[ss,'seg']].map(x => '<div><b>' + p(x[0]) + '</b><span>' + x[1] + '</span></div>').join('');
-  }
-  box.hidden = false;
-  const t = setInterval(tick, 1000); tick();
-})();
-
-/* Black Week: fase do dia (chip vermelho) e texto da faixa */
-(function(){
-  const box = document.getElementById("bwPhases"), track = document.getElementById("bwTrack"); if(!box || !track) return;
-  const B = Date.parse("2026-11-20T12:00:00-03:00"), I = Date.parse("2026-11-24T00:00:00-03:00"), F = Date.parse("2026-11-27T00:00:00-03:00");
-  let last = "";
-  function run(){
-    const now = Date.now();
-    box.querySelectorAll("span[data-s]").forEach(c => {
-      const a = Date.parse(c.dataset.s), e = Date.parse(c.dataset.e);
-      c.classList.toggle("on", now >= a && now <= e); c.classList.toggle("past", now > e);
-    });
-    const msg = now < B ? "De 20 a 27 de novembro" : now < I ? "Blends até 23/11 · descontos individuais até 27/11" : now < F ? "Descontos progressivos até 27/11" : "Última chamada · até 23h59";
-    if(msg !== last){ last = msg; track.innerHTML = ("<span>Black Week Virtus 2026<i>✦</i>" + msg + "<i>✦</i></span>").repeat(8); }
-  }
-  run(); setInterval(run, 30000);
-})();
-["topWa","fab","emptyWa","communityBuy","footBuy"].forEach(id=>{ document.getElementById(id).href = general; });
 const COMMUNITY = "https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi";
-["communityLink","footCommunity"].forEach(id=>{ document.getElementById(id).href = COMMUNITY; });
-
-/* Chips */
-let activeCat = "all";
-const chips = document.getElementById("chips");
-chips.innerHTML = '<button class="chip" type="button" data-cat="all" aria-pressed="true">Todos <i>' + P.length + '</i></button>' +
-  CATS.map(c=>'<button class="chip" type="button" data-cat="'+c.id+'" aria-pressed="false">'+esc(c.nome)+' <i>'+P.filter(p=>p.cat===c.id).length+'</i></button>').join("");
-chips.addEventListener("click", e=>{
-  const b = e.target.closest(".chip"); if(!b) return;
-  setCat(b.dataset.cat);
-  q.value = "";
-  apply();
-  goResults();
-});
-function setCat(id){
-  activeCat = id;
-  chips.querySelectorAll(".chip").forEach(x=>{
-    const on = x.dataset.cat===id;
-    x.setAttribute("aria-pressed", String(on));
-    if(on) x.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
-  });
-}
-function goResults(){
-  const el = document.getElementById("status").hidden ? document.getElementById("catalog") : document.getElementById("status");
-  const offset = document.querySelector(".top").offsetHeight + document.querySelector(".filters").offsetHeight + 12;
-  const top = el.getBoundingClientRect().top + window.scrollY - offset;
-  window.scrollTo({top, behavior:"smooth"});
-}
-
-/* Catálogo */
-const upcomingPrices = document.getElementById("upcomingPrices");
-upcomingPrices.innerHTML = P.flatMap(p=>p.v.map((v,i)=>{
-  if(!isUpcoming(v)) return "";
-  return '<tr><td><a href="#'+esc(p.slug)+'">'+esc(p.nome)+'</a></td><td>'+esc(v[0]||"—")+
-    '</td><td>'+brl(priceOf(p,i))+'</td><td>'+upcomingLabel+'</td></tr>';
-})).join("");
-
-const catalog = document.getElementById("catalog");
-catalog.innerHTML = CATS.map(c=>{
-  const items = P.filter(p=>p.cat===c.id);
-  return '<section class="cat" id="cat-'+c.id+'" data-cat="'+c.id+'">' +
-    '<div class="cat-head"><div><h2>'+esc(c.nome)+'</h2><p>'+esc(c.desc)+'</p></div><span class="cat-count">'+items.length+(items.length>1?" itens":" item")+'</span></div>' +
-    '<div class="grid">' + items.map(p=>{
-      const specs = p.v.map((v,i)=>{
-        if(isUpcoming(v)){
-          const price = priceOf(p,i);
-          return '<span class="upcoming">'+[v[0] && '<b>'+esc(v[0])+'</b>', upcomingLabel, price != null && brl(price)].filter(Boolean).join(' · ')+'</span>';
-        }
-        const st = soldOut(p,i) ? '<em class="st out">esgotado</em>' : lastUnits(p,i) ? '<em class="st last">últimas unidades</em>' : '';
-        return '<span><b>'+esc(v[0])+'</b>'+(v[1]?' · rende '+esc(v[1]):'')+st+'</span>';
-      }).join("");
-      const mp = minPrice(p);
-      let priceHTML = upcomingOnly(p) ? "" : mp ? '<p class="price">'+(mp.multi?'<small>a partir de</small>':'')+brl(mp.n)+'</p>' : '<p class="price none">Valor sob consulta</p>';
-      let bfTag = "";
-      if(BLK && !upcomingOnly(p)){
-        let best = null;
-        p.v.forEach((v,i)=>{ if(!orderable(p,i) || !blackTiers(p,i)) return; const b = unitPrice(p,i,1); if(!best || b < best.b) best = {i, b, t:priceOf(p,i), tiers:blackTiers(p,i)}; });
-        if(best){
-          const multi = p.v.filter((v,i)=>orderable(p,i)).length > 1;
-          const cut = best.b < best.t;
-          priceHTML = '<p class="price'+(cut?' bf':'')+'"><small>'+(cut?(multi?'Black · a partir de':'Preço Black'):(multi?'a partir de':'1 unidade'))+'</small>'+(cut?'<s>'+brl(best.t)+'</s>':'')+brl(best.b)+'</p>' +
-            (best.tiers.length > 1 ? '<p class="tier">'+best.tiers.map((t,k)=>k && t < best.tiers[k-1] ? '<b>'+brl(t)+'</b>/un levando '+(k+1)+(k+1===3?'+':'') : '').filter(Boolean).join('<br>')+'</p>' : '');
-          const pct = Math.max(...p.v.map((v,i)=>orderable(p,i)?offPct(p,i):0));
-          const prog = p.v.some((v,i)=>orderable(p,i) && (blackTiers(p,i)||[]).length > 1);
-          bfTag = '<span class="bf-tag">'+(prog?'até ':'')+'-'+pct+'%</span>';
-        }
-      }
-      const allOut = !upcomingOnly(p) && p.v.every((v,i)=>isUpcoming(v) || soldOut(p,i));
-      const anyLast = p.v.some((v,i)=>lastUnits(p,i));
-      const stTag = allOut ? '<span class="st-tag out">Esgotado</span>' : anyLast ? '<span class="st-tag last">Últimas unidades</span>' : '';
-      const hay = norm([p.nome,p.resumo,p.classe,p.atua.join(" "),p.kw||"",c.nome,p.estrutura].join(" "));
-      return '<article class="card" data-slug="'+p.slug+'" data-hay="'+esc(hay)+'">' +
-        '<a class="card-link" href="#'+p.slug+'" aria-label="Ver ficha de '+esc(p.nome)+'">' +
-          '<div class="media">'+mediaHTML(p)+starsHTML(p.selos)+bfTag+stTag+'</div>' +
-          '<div class="body"><h3>'+esc(p.nome)+'</h3><p class="sum">'+esc(p.resumo)+'</p><div class="specs">'+specs+'</div>'+priceHTML+'</div>' +
-        '</a>' +
-        (upcomingOnly(p) ? '' : allOut ? '<span class="card-wa card-off">Esgotado</span>' : mp ? (p.v.filter((v,i)=>orderable(p,i)).length > 1 ? '<a class="card-wa card-add" href="#'+p.slug+'">'+ICON_PLUS+'Escolher e adicionar</a>' : '<button type="button" class="card-wa card-add" data-add="'+p.slug+'" data-i="'+firstOrderable(p)+'">'+ICON_PLUS+'Adicionar à lista</button>') : '<a class="card-wa" href="'+wa(msgFor(p,p.v.findIndex(v=>!isUpcoming(v))))+'" target="_blank" rel="noopener">'+WA_ICON+'Consultar valor</a>') +
-      '</article>';
-    }).join("") + '</div></section>';
-}).join("");
-
-/* Busca */
-const q = document.getElementById("q"), clearQ = document.getElementById("clearQ"), empty = document.getElementById("empty");
-function apply(){
-  const terms = norm(q.value.trim()).split(/\s+/).filter(Boolean);
-  let total = 0;
-  catalog.querySelectorAll(".cat").forEach(sec=>{
-    let n = 0;
-    const catOk = activeCat==="all" || sec.dataset.cat===activeCat;
-    sec.querySelectorAll(".card").forEach(card=>{
-      const ok = catOk && terms.every(t=>card.dataset.hay.includes(t));
-      card.hidden = !ok; if(ok) n++;
-    });
-    sec.hidden = n===0; total += n;
-  });
-  empty.hidden = total>0;
-  clearQ.hidden = !q.value;
-  const st = document.getElementById("status"), stt = document.getElementById("statusTxt");
-  const qv = q.value.trim();
-  if(qv){ st.hidden = false; stt.innerHTML = total + (total===1?" resultado":" resultados") + ' para <b>' + esc(qv) + '</b>'; }
-  else if(activeCat!=="all"){ st.hidden = false; stt.innerHTML = 'Mostrando <b>' + esc(catOf[activeCat].nome) + '</b> · ' + total + (total===1?" item":" itens"); }
-  else st.hidden = true;
-}
-q.addEventListener("input", ()=>{ if(activeCat!=="all") setCat("all"); apply(); });
-document.getElementById("searchForm").addEventListener("submit", e=>{
-  e.preventDefault();
-  if(activeCat!=="all") setCat("all");
-  apply(); q.blur(); goResults();
-});
-clearQ.addEventListener("click", ()=>{ q.value=""; apply(); q.focus(); });
-document.getElementById("resetAll").addEventListener("click", ()=>{ q.value=""; setCat("all"); apply(); goResults(); });
-document.querySelectorAll(".hint button").forEach(b=>b.addEventListener("click", ()=>{
-  setCat("all"); q.value = b.dataset.q; apply(); goResults();
-}));
-apply();
-
-document.querySelectorAll("[data-seal]").forEach(el=>{
-  const n = P.filter(p=>p.selos.includes(el.dataset.seal)).length;
-  el.textContent = n + (n===1?" produto no catálogo":" produtos no catálogo");
-});
-
-/* Combinações */
-document.getElementById("combos").innerHTML = COMBOS.map(c=>{
-  const pills = c.items.map(s=>'<a href="#'+s+'">'+esc(bySlug[s].nome)+'</a>').join('<span>'+(c.seq?"→":"+")+'</span>');
-  const msg = "Olá, equipe Virtus! Vi no catálogo a combinação " + c.t + " (" + c.items.map(s=>bySlug[s].nome).join(c.seq?" depois ":" + ") + ") e quero saber mais.";
-  return '<div class="combo"><h3>'+esc(c.t)+'</h3><div class="pills">'+pills+'</div><p>'+esc(c.nota)+'</p>' +
-    '<a class="card-wa" style="border-top:0;padding:4px 0 0;justify-content:flex-start" href="'+wa(msg)+'" target="_blank" rel="noopener">'+WA_ICON+'Montar essa combinação</a></div>';
-}).join("");
-
-/* Ficha do produto */
-const sheet = document.getElementById("sheet");
+const HOME_TITLE = document.title;
+const WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>';
+function track(ev, data){ try{ if(window.umami) window.umami.track(ev, data); }catch(e){} }
+const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const brl = n => "R$ " + n.toLocaleString("pt-BR",{minimumFractionDigits:2, maximumFractionDigits:2});
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* Fichas da biblioteca: links antigos do catálogo (#slug) abrem a ficha de pesquisa */
+const FICHAS = new Set(["semax","n-acetyl-semax","n-acetyl-selank","selank","illumineuro","dsip","nad","mots-c","ss-31","tesamorelin","retatrutida","tirzepatida","cagrilintide","epitalon","5-amino-1mq","aod-9604","bpc-157","tb-500","bpc-tb","ipamorelin-cjc","thymosin-alpha-1","ara-290","cartalax","kpv","glutationa","ghk-cu","glow","klow","melanotan-2","pt-141"]);
 let lastScroll = 0;
-function openProduct(slug){
-  const p = bySlug[slug]; if(!p){ closeSheet(); return; }
-  const c = catOf[p.cat];
-  if(sheet.hidden) lastScroll = window.scrollY;
-  const vars = p.v.map((v,i)=>'<button type="button" class="var" data-i="'+i+'" aria-pressed="'+(i===0)+'"><b>'+esc(v[0] || p.nome)+'</b><span>'+(isUpcoming(v)?upcomingLabel:soldOut(p,i)?'Esgotado':lastUnits(p,i)?'Últimas unidades':v[1]?"rende "+esc(v[1]):"Apresentação")+'</span>'+(priceOf(p,i)!=null?'<em>'+(blackTiers(p,i)&&orderable(p,i)?'<s>'+brl(priceOf(p,i))+'</s> '+brl(unitPrice(p,i,1)):brl(priceOf(p,i)))+'</em>':'')+'</button>').join("");
-  const seals = p.selos.map(s=>'<div class="seal">'+starsHTML([s])+esc(SEAL_TXT[s])+'</div>').join("");
-  const rel = (p.combina||[]).filter(r=>bySlug[r[0]]).map(r=>{
-    const o = bySlug[r[0]];
-    return '<a href="#'+o.slug+'"><span class="thumb">'+mediaHTML(o)+'</span><span style="min-width:0"><b>'+esc(o.nome)+'</b><small>'+esc(r[1])+'</small></span></a>';
-  }).join("");
-  sheet.innerHTML =
-   '<div class="sheet-bar"><div class="wrap"><button class="back" type="button" id="backBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Catálogo</button>' +
-   '<a class="btn btn-gold" id="sheetWa" target="_blank" rel="noopener">'+WA_ICON+(minPrice(p)?'Comprar':'Consultar valor')+'</a></div></div>' +
-   '<div class="wrap"><div class="pd">' +
-     '<div class="pd-media" id="pdMedia"></div>' +
-     '<div class="pd-info">' +
-       '<span class="eyebrow">'+esc(c.nome)+'</span>' +
-       '<h1 id="pdName">'+esc(p.nome)+'</h1>' +
-       '<p class="pd-class">'+esc(p.classe || p.resumo)+'</p>' +
-       (seals?'<div class="seals">'+seals+'</div>':'') +
-       '<div class="vars"><span class="eyebrow label">'+(p.v.length>1?"Escolha a gramatura":"Gramatura")+'</span><div class="var-list">'+vars+'</div></div>' +
-       '<div class="buybox"><div class="pd-price" id="pdPrice"></div><div class="yield" id="yield"></div></div>' +
-       '<div class="pd-blends" id="pdBlends"></div>' +
-       '<div class="pd-cta"><button type="button" class="btn btn-gold" id="pdAdd">'+ICON_PLUS+'Adicionar à lista</button><a class="btn btn-line" id="pdWa" target="_blank" rel="noopener">'+WA_ICON+(minPrice(p)?'Comprar só este':'Consultar valor e disponibilidade')+'</a></div>' +
-       (['5-amino-1mq','epitalon'].includes(p.slug) ? '<div class="block"><a class="btn btn-line" href="protocolos/'+p.slug+'/">Abrir ficha na biblioteca</a></div>' : '') +
-       (p.preview ? '' :
-       '<div class="block"><h2>O que é</h2><p>'+esc(p.oque)+'</p></div>' +
-       '<div class="block"><h2>Onde atua</h2><div class="targets">'+p.atua.map(a=>'<span>'+esc(a)+'</span>').join("")+'</div></div>' +
-       '<div class="block"><h2>Perfil de uso</h2><p>'+esc(p.perfil)+'</p></div>' +
-       '<div class="block"><h2>Ficha técnica</h2><table class="spec"><tbody>' +
-         '<tr><th>Classe</th><td>'+esc(p.classe)+'</td></tr>' +
-         '<tr><th>'+(["glow","klow","illumineuro","bpc-tb"].includes(p.slug)?"Composição":"Estrutura")+'</th><td>'+esc(p.estrutura)+'</td></tr>' +
-         '<tr><th>Apresentação</th><td>'+(p.cat==="insumos"?"Frasco líquido estéril":"Pó liofilizado, frasco de dose múltipla")+'</td></tr>' +
-         (p.cat==="insumos"?'':'<tr><th>Pureza</th><td>99% · laudos COA atualizados</td></tr>') +
-         '<tr><th>Gramaturas</th><td>'+p.v.map(v=>esc(v[0])).join(" · ")+'</td></tr>' +
-       '</tbody></table></div>' +
-       (rel?'<div class="block"><h2>Combina com</h2><div class="rel">'+rel+'</div></div>':'') +
-       '<p class="note">Rendimento estimado no protocolo mais comum. A dose e a forma de uso para o seu objetivo são definidas com a nossa equipe.</p>') +
-     '</div>' +
-   '</div></div>' +
-   '<div class="pd-bar" id="pdBar"><div class="pd-bar-p"><small id="pdBarLbl"></small><b id="pdBarPrice"></b></div><button type="button" class="btn btn-gold" id="pdBarAdd">'+ICON_PLUS+'Adicionar</button></div>';
-  document.getElementById("pdBlends").innerHTML = blendsFor(p);
-  function setVar(i){
-    const v = p.v[i];
-    document.getElementById("pdMedia").innerHTML = mediaHTML(p, i) + (photoFor(p, i) ? '' : '<span class="photo-note">Imagem ilustrativa</span>');
-    sheet.querySelectorAll(".var").forEach(b=>b.setAttribute("aria-pressed", String(+b.dataset.i===i)));
-    document.getElementById("yield").hidden = !v[0];
-    document.getElementById("yield").innerHTML = v[1]
-      ? '<span class="eyebrow">Rende</span><b>'+esc(v[1])+'</b><span>no protocolo mais comum</span>'
-      : '<span class="eyebrow">Apresentação</span><b>'+esc(v[0])+'</b><span>'+(p.cat==="insumos"?"por frasco":"rendimento conforme o protocolo")+'</span>';
-    const pr = priceOf(p,i), tiers = orderable(p,i) ? blackTiers(p,i) : null;
-    const prevShown = sheet._lastPrice, nowShown = pr == null ? null : (tiers ? tiers[0] : pr);
-    document.getElementById("pdPrice").innerHTML = pr==null
-      ? '<span class="eyebrow">Valor</span><b class="none">Sob consulta</b><span>fale com a equipe</span>'
-      : tiers
-      ? '<span class="eyebrow">Preço Black Week</span><b>'+(tiers[0] < pr ? '<s>'+brl(pr)+'</s> ' : '')+'<span class="pv">'+brl(tiers[0])+'</span></b>' +
-        (tiers.length>1 ? '<div class="tiers">'+tierGroups(tiers).map(x=>'<span><small>'+x.lbl+' un</small>'+brl(x.v)+'<small>/un</small></span>').join("")+'</div>' : '<span>frasco de '+esc(v[0])+' · até 27/11</span>')
-      : '<span class="eyebrow">Valor</span><b><span class="pv">'+brl(pr)+'</span></b><span>'+(isUpcoming(v)?upcomingLabel:soldOut(p,i)?'Esgotado no momento':'frasco de '+esc(v[0]))+'</span>';
-    if(prevShown != null && sheet._lastSlug === p.slug) rollPrice(document.querySelector("#pdPrice .pv"), prevShown, nowShown);
-    sheet._lastPrice = nowShown; sheet._lastSlug = p.slug;
-    const link = wa(msgFor(p,i));
-    for(const id of ["pdWa","sheetWa"]){
-      const action = document.getElementById(id);
-      action.hidden = isUpcoming(v) || soldOut(p,i);
-      if(action.hidden) action.removeAttribute("href");
-      else action.href = link;
-    }
-    const add = document.getElementById("pdAdd");
-    add.hidden = !orderable(p,i);
-    add.onclick = () => { flySrc = document.querySelector("#pdMedia img, #pdMedia svg"); addToCart(p.slug, i); };
-    const bAdd = document.getElementById("pdBarAdd"), bp = document.getElementById("pdBarPrice"), bl = document.getElementById("pdBarLbl");
-    bAdd.hidden = !orderable(p,i);
-    bAdd.onclick = () => { flySrc = document.querySelector("#pdMedia img, #pdMedia svg"); addToCart(p.slug, i); };
-    const tz = orderable(p,i) ? blackTiers(p,i) : null;
-    bl.textContent = (v[0] || p.nome) + (tz ? " · preço Black" : "");
-    bp.innerHTML = pr==null ? "Sob consulta" : isUpcoming(v) ? upcomingLabel : soldOut(p,i) ? "Esgotado" : tz && tz[0] < pr ? '<s>'+brl(pr)+'</s> '+brl(tz[0]) : brl(pr);
-  }
-  sheet.querySelectorAll(".var").forEach(b=>b.addEventListener("click", ()=>setVar(+b.dataset.i)));
-  setVar(Math.max(0, firstOrderable(p)));
-  document.getElementById("backBtn").addEventListener("click", closeSheet);
-  sheet.hidden = false;
-  sheet.scrollTop = 0;
-  document.body.style.overflow = "hidden";
-  try{ document.title = p.nome + " · Catálogo Virtus"; }catch(e){}
-}
-function closeSheet(){
-  if(location.hash) { location.hash = ""; return; }
-  sheet.hidden = true; sheet.innerHTML = "";
-  document.body.style.overflow = "";
-  document.title = "Catálogo Virtus";
-  window.scrollTo(0, lastScroll);
-}
+
 /* Artigos */
 const ARTIGOS = [
   {slug:"progressao-reducao-doses", capa:"img/capa-progressao-doses.webp", capaAlt:"Frascos de Tirzepatida, Retatrutida, BPC-157 e TB-500 sobre uma linha de dose que sobe, se mantém, desce e pausa", titulo:"Progressão e redução de doses: quando aumentar, manter ou diminuir seus peptídeos", tag:"Protocolos e dosagem",
    resumo:"Por que os receptores se adaptam ao longo do ciclo, as 4 lógicas de ajuste de dose para Retatrutida, Tirzepatida, BPC-157, TB-500 e outros peptídeos, e como evitar a falsa sensação de que o protocolo parou de funcionar.",
-   leitura:"14 min de leitura", data:"Dezembro de 2026", zap:"Olá! Li o artigo sobre progressão e redução de doses no site e queria tirar uma dúvida."},
+   leitura:"14 min de leitura", data:"Dezembro de 2026"},
   {slug:"keto-glp1", capa:"img/capa-keto-glp1-v2.webp", capaAlt:"Homem segurando prato com carnes, salmão, ovo, queijo e castanhas em uma academia caseira", titulo:"Keto e GLP‑1: combinando dietas cetogênicas com terapia peptídica", tag:"Emagrecimento",
    resumo:"Como a cetose e a semaglutida ou tirzepatida atuam juntas, macros e cardápio, eletrólitos, quem não deve combinar e como usar a cetose para sair do GLP-1 sem efeito rebote.",
    leitura:"11 min de leitura", data:"Novembro de 2026"},
@@ -2993,8 +2197,11 @@ const ARTIGOS = [
    leitura:"32 min de leitura", data:"Novembro de 2026"}
 ];
 const artBySlug = Object.fromEntries(ARTIGOS.map(a=>[a.slug,a]));
-document.getElementById("artGrid").innerHTML = ARTIGOS.map(a=>
-  '<a class="art-card'+(a.capa?' has-cover':'')+'" href="#artigo-'+a.slug+'">'+(a.capa?'<img class="art-cover-sm" src="'+a.capa+'" alt="" loading="lazy" width="1200" height="675">':'')+'<span class="art-tag">'+esc(a.tag)+'</span><h3>'+esc(a.titulo)+'</h3><p>'+esc(a.resumo)+'</p><small>'+esc(a.leitura)+' · '+esc(a.data)+'</small><span class="more">Ler artigo →</span></a>').join("");
+const artCard = a =>
+'<a class="art-card'+(a.capa?' has-cover':'')+'" href="#artigo-'+a.slug+'">'+(a.capa?'<img class="art-cover-sm" src="'+a.capa+'" alt="" loading="lazy" width="1200" height="675">':'')+'<span class="art-tag">'+esc(a.tag)+'</span><h3>'+esc(a.titulo)+'</h3><p>'+esc(a.resumo)+'</p><small>'+esc(a.leitura)+' · '+esc(a.data)+'</small><span class="more">Ler artigo →</span></a>';
+document.getElementById("artGrid").innerHTML = ARTIGOS.map(artCard).join("");
+document.getElementById("homeArts").innerHTML = ARTIGOS.map(artCard).join("");
+document.getElementById("artCount").textContent = ARTIGOS.length;
 /* Leitura dos artigos: posição salva, progresso, botão Índice e compartilhar */
 const SHARE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/></svg>';
 const artAv = document.getElementById("artigos"), artProg = artAv.querySelector(".art-prog i"), artIdx = artAv.querySelector(".art-idx");
@@ -3051,7 +2258,7 @@ function showArticles(h){
     (a.capa ? '<img class="art-cover" src="'+a.capa+'" alt="'+esc(a.capaAlt||'')+'" width="1200" height="675">' : '') +
     (toc ? '<nav class="art-toc" aria-label="Neste artigo"><details'+(matchMedia("(max-width:680px)").matches ? '' : ' open')+'><summary><b>Neste artigo</b><span class="toc-n">'+(toc.match(/<li>/g)||[]).length+' tópicos</span></summary><ol>'+toc+'</ol></details></nav>' : '') + '<div class="art-body"></div>' +
     '<div class="art-end"><a class="btn btn-line" href="#artigos">Ver todos os artigos</a><a class="btn btn-calc" href="#calculadora">Calculadora de Reconstituição</a>' +
-    (a.zap ? '<a class="btn btn-gold" href="'+wa(a.zap)+'" target="_blank" rel="noopener">'+WA_ICON+'Falar com a equipe Virtus</a>' : '') +
+    '<a class="btn btn-gold art-com" href="'+COMMUNITY+'" target="_blank" rel="noopener">'+WA_ICON+'Tirar dúvidas na comunidade</a>' +
     '<button class="btn btn-line art-share" type="button">'+SHARE_ICON+'Compartilhar</button></div>';
   read.querySelector(".art-body").appendChild(frag);
   read.querySelectorAll(".art-toc a").forEach(l=>l.addEventListener("click", e=>{ e.preventDefault(); const t = document.getElementById(l.dataset.to); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); }));
@@ -3064,9 +2271,9 @@ function route(){
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
   const cv = document.getElementById("calculadora");
   const av = document.getElementById("artigos");
+  if(FICHAS.has(h)){ location.replace("./protocolos/#ficha/" + h); return; }
   artSavePos(); const artNew = artFresh; artFresh = false;
   if(h === "artigos" || h.indexOf("artigo-") === 0){
-    if(!sheet.hidden){ sheet.hidden = true; sheet.innerHTML = ""; }
     if(!cv.hidden) cv.hidden = true;
     if(av.hidden){ lastScroll = window.scrollY; av.hidden = false; }
     showArticles(h); av.scrollTop = (artCur && !artNew && artPos[artCur]) || 0;
@@ -3074,20 +2281,19 @@ function route(){
     artUpdate();
     return;
   }
-  if(!av.hidden){ av.hidden = true; document.body.style.overflow = ""; document.title = "Catálogo Virtus"; if(h !== "calculadora" && !(h && bySlug[h])) window.scrollTo(0, lastScroll); }
+  if(!av.hidden){ av.hidden = true; document.body.style.overflow = ""; document.title = HOME_TITLE; if(h !== "calculadora") window.scrollTo(0, lastScroll); }
   if(h === "calculadora"){
-    if(!sheet.hidden){ sheet.hidden = true; sheet.innerHTML = ""; }
     if(cv.hidden){ lastScroll = window.scrollY; cv.hidden = false; cv.scrollTop = 0; }
     document.body.style.overflow = "hidden";
     try{ document.title = "Calculadora de Reconstituição · Virtus"; }catch(e){}
     return;
   }
-  if(!cv.hidden){ cv.hidden = true; document.body.style.overflow = ""; document.title = "Catálogo Virtus"; if(!(h && bySlug[h])) window.scrollTo(0, lastScroll); }
-  if(h && bySlug[h]) openProduct(h);
-  else if(!sheet.hidden){ sheet.hidden = true; sheet.innerHTML=""; document.body.style.overflow=""; document.title="Catálogo Virtus"; window.scrollTo(0,lastScroll); }
+  if(!cv.hidden){ cv.hidden = true; document.body.style.overflow = ""; document.title = HOME_TITLE; window.scrollTo(0, lastScroll); }
+  /* endereços antigos do catálogo (lista de pedido, Black Week, combinações) voltam para o início */
+  if(["lista","blackWeek","combinacoes","como-comprar"].indexOf(h) >= 0) history.replaceState(null, "", location.pathname + location.search);
 }
 window.addEventListener("hashchange", route);
-document.addEventListener("keydown", e=>{ if(e.key!=="Escape") return; if(!sheet.hidden) closeSheet(); else if(!document.getElementById("calculadora").hidden || !document.getElementById("artigos").hidden) location.hash = ""; });
+document.addEventListener("keydown", e=>{ if(e.key!=="Escape") return; if(!document.getElementById("calculadora").hidden || !document.getElementById("artigos").hidden) location.hash = ""; });
 route();
 
 /* Calculadora de reconstituição */
@@ -3096,15 +2302,13 @@ route();
   const num = el => { const v = parseFloat(String(el.value).replace(/\s/g,"").replace(",", ".")); return isFinite(v) ? v : NaN; };
   const fmt = (n, d, min) => n.toLocaleString("pt-BR", {minimumFractionDigits:min||0, maximumFractionDigits:d});
   const mgOf = label => (String(label).match(/[\d.,]+(?=\s*mg)/gi)||[]).reduce((a,x)=>a+parseFloat(x.replace(",", ".")),0);
-  const PRE = ["retatrutida","klow","bpc-157","pt-141","tesamorelin","semax","selank"];
-  const presets = [];
-  PRE.forEach(slug=>{ const p = bySlug[slug]; if(!p) return; p.v.forEach((v,i)=>{ const mg = mgOf(v[0]); if(mg>0 && !isUpcoming(v)) presets.push({p, i, mg, label:p.nome+" "+v[0]}); }); });
+  /* Atalhos com os frascos mais comuns (só preenchem os mg) */
+  const presets = [["Retatrutida","30mg"],["Retatrutida","40mg"],["KLOW","80mg"],["BPC-157","10mg"],["BPC-157","20mg"],["PT-141","10mg"],["Tesamorelin","10mg"],["Tesamorelin","20mg"],["Semax","10mg"],["Selank","10mg"]].map(x=>({mg:mgOf(x[1]), label:x[0]+" "+x[1]}));
   $("cPresets").innerHTML = presets.map((x,k)=>'<button type="button" data-k="'+k+'" aria-pressed="false">'+esc(x.label)+'</button>').join("");
   $("cPresets").addEventListener("click", e=>{
     const b = e.target.closest("button"); if(!b) return;
     const x = presets[+b.dataset.k];
     $("cMg").value = fmt(x.mg, 3);
-    const pr = priceOf(x.p, x.i); $("cPrice").value = pr!=null ? String(pr) : "0";
     $("cPresets").querySelectorAll("button").forEach(o=>o.setAttribute("aria-pressed", String(o===b)));
     calc();
   });
@@ -3180,11 +2384,7 @@ route();
   calc();
 })();
 
-
-
-/* ===== Experiencia: topo, menu, barra inferior, animacoes, busca ===== */
-const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const isMob = () => matchMedia("(max-width:680px)").matches;
+/* ===== Experiencia: topo, menu, voltar ao topo, titulos ===== */
 // altura real do topo -> barra de categorias gruda logo abaixo
 (function(){
   const top = document.querySelector(".top");
@@ -3192,10 +2392,10 @@ const isMob = () => matchMedia("(max-width:680px)").matches;
   set(); addEventListener("resize", set);
   try{ new ResizeObserver(set).observe(top); }catch(e){}
 })();
+
 // menu do celular
 (function(){
   const m = document.getElementById("mMenu"), b = document.getElementById("mMenuBtn");
-  document.getElementById("mMenuWa").href = general;
   const open = () => { m.hidden = false; b.setAttribute("aria-expanded","true"); document.body.classList.add("menu-open"); };
   const close = () => { m.hidden = true; b.setAttribute("aria-expanded","false"); document.body.classList.remove("menu-open"); };
   b.addEventListener("click", open);
@@ -3206,226 +2406,18 @@ const isMob = () => matchMedia("(max-width:680px)").matches;
     close();
   });
   addEventListener("keydown", e => { if(e.key === "Escape" && !m.hidden) close(); });
-  document.getElementById("mSearch").addEventListener("click", () => {
-    const f = document.getElementById("searchForm");
-    const y = f.getBoundingClientRect().top + scrollY - (document.querySelector(".top").offsetHeight + 20);
-    scrollTo({top:y, behavior: RM ? "auto" : "smooth"});
-    setTimeout(() => q.focus({preventScroll:true}), RM ? 0 : 450);
-  });
-  document.getElementById("mCart").addEventListener("click", () => openCart());
 })();
-// barra inferior (celular) e voltar ao topo
-document.body.insertAdjacentHTML("beforeend",
-  '<div class="mbar" id="mbar"><button type="button" class="mb-list" id="mbList">'+ICON_BAG+'<span><b>Minha lista</b><small id="mbInfo"></small></span><em id="mbCount">0</em></button>' +
-  '<a class="mb-wa" id="mbWa" target="_blank" rel="noopener" href="'+general+'">'+WA_ICON+'WhatsApp</a></div>' +
-  '<button type="button" class="to-top" id="toTop" aria-label="Voltar ao topo" hidden>'+'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>'+'</button>');
-document.getElementById("mbList").addEventListener("click", () => openCart());
+// voltar ao topo
+document.body.insertAdjacentHTML("beforeend", '<button type="button" class="to-top" id="toTop" aria-label="Voltar ao topo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>');
 (function(){
   const t = document.getElementById("toTop");
   let tick = false;
   addEventListener("scroll", () => { if(tick) return; tick = true; requestAnimationFrame(() => { t.hidden = scrollY < innerHeight * 2; tick = false; }); }, {passive:true});
   t.addEventListener("click", () => scrollTo({top:0, behavior: RM ? "auto" : "smooth"}));
 })();
-// fotos: marca as que ja estavam em cache
-function markLoaded(root){ (root||document).querySelectorAll(".media img").forEach(i => { if(i.complete && i.naturalWidth) i.classList.add("ok"); }); }
-markLoaded();
-// cards entrando ao rolar
-(function(){
-  if(RM || !("IntersectionObserver" in window)) return;
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if(!e.isIntersecting) return;
-    const c = e.target; io.unobserve(c);
-    const sib = [...c.parentElement.children].filter(x => !x.hidden);
-    const cols = getComputedStyle(c.parentElement).gridTemplateColumns.split(" ").length || 1;
-    c.style.transitionDelay = (sib.indexOf(c) % cols) * 70 + "ms";
-    c.classList.remove("rv");
-    c.addEventListener("transitionend", () => { c.style.transitionDelay = ""; }, {once:true});
-  }), {rootMargin:"0px 0px -6% 0px", threshold:0.08});
-  document.querySelectorAll(".card").forEach(c => { if(c.getBoundingClientRect().top > innerHeight){ c.classList.add("rv"); io.observe(c); } });
-  // garantia: se o observador atrasar, revela pelo scroll
-  let tk = false;
-  const sweep = () => { tk = false; document.querySelectorAll(".card.rv").forEach(c => { const r = c.getBoundingClientRect(); if(r.top < innerHeight * 1.05 && r.bottom > 0){ io.unobserve(c); c.classList.remove("rv"); } }); };
-  addEventListener("scroll", () => { if(!tk){ tk = true; setTimeout(sweep, 400); } }, {passive:true});
-  const iv = setInterval(() => { sweep(); if(!document.querySelector(".card.rv")) clearInterval(iv); }, 1200);
-})();
-// frascos com profundidade (computador)
-(function(){
-  if(RM || !matchMedia("(hover:hover) and (pointer:fine)").matches) return;
-  document.addEventListener("pointermove", e => {
-    const m = e.target.closest && e.target.closest(".card .media"); if(!m) return;
-    const r = m.getBoundingClientRect(), x = (e.clientX - r.left)/r.width - .5, y = (e.clientY - r.top)/r.height - .5;
-    m.style.setProperty("--ry", (x*10).toFixed(2)+"deg"); m.style.setProperty("--rx", (-y*8).toFixed(2)+"deg");
-  }, {passive:true});
-  document.addEventListener("pointerout", e => { const m = e.target.closest && e.target.closest(".card .media"); if(m && !m.contains(e.relatedTarget)){ m.style.removeProperty("--rx"); m.style.removeProperty("--ry"); } });
-})();
-// ficha abrindo com o frasco "voando" do card
-(function(){
-  if(RM || !document.startViewTransition) return;
-  catalog.addEventListener("click", e => {
-    const a = e.target.closest(".card-link"); if(!a || e.metaKey || e.ctrlKey) return;
-    e.preventDefault();
-    const slug = a.getAttribute("href").slice(1);
-    const src = a.querySelector(".media img, .media svg");
-    if(src) src.style.viewTransitionName = "vial";
-    document.documentElement.classList.add("vt");
-    const t = document.startViewTransition(() => {
-      if(src) src.style.viewTransitionName = "";
-      history.pushState(null, "", "#" + slug);
-      openProduct(slug);
-      const dst = document.querySelector("#pdMedia img, #pdMedia svg");
-      if(dst){ dst.classList.add("ok"); dst.style.viewTransitionName = "vial"; }
-    });
-    t.finished.finally(() => { const d = document.querySelector("#pdMedia img, #pdMedia svg"); if(d) d.style.viewTransitionName = ""; document.documentElement.classList.remove("vt"); });
-  });
-})();
-// link "Ver blend" na ficha
-document.addEventListener("click", e => {
-  const b = e.target.closest(".pd-blend"); if(!b) return;
-  e.preventDefault();
-  const card = document.getElementById("blend-" + b.dataset.blend); if(!card) return;
-  history.replaceState(null, "", location.pathname + location.search);
-  sheet.hidden = true; sheet.innerHTML = ""; document.body.style.overflow = ""; document.title = "Catálogo Virtus";
-  card.scrollIntoView({block:"center", inline:"start", behavior: RM ? "auto" : "smooth"});
-  card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
-});
-// categoria atual destacada na barra
-(function(){
-  if(!("IntersectionObserver" in window)) return;
-  const vis = new Map();
-  const io = new IntersectionObserver(es => {
-    es.forEach(e => vis.set(e.target.dataset.cat, e.isIntersecting ? e.intersectionRect.height : 0));
-    if(activeCat !== "all" || q.value.trim()){ chips.querySelectorAll(".chip.spy").forEach(c => c.classList.remove("spy")); return; }
-    let best = null, h = 0; vis.forEach((v,k) => { if(v > h){ h = v; best = k; } });
-    chips.querySelectorAll(".chip").forEach(c => {
-      const on = c.dataset.cat === best && c.dataset.cat !== "all";
-      if(on && !c.classList.contains("spy")) chips.scrollTo({left: c.offsetLeft - 16, behavior: RM ? "auto" : "smooth"});
-      c.classList.toggle("spy", on);
-    });
-  }, {rootMargin:"-30% 0px -55% 0px", threshold:[0, .01, .25, .5]});
-  catalog.querySelectorAll(".cat").forEach(s => io.observe(s));
-})();
-// busca instantanea
-(function(){
-  const box = document.createElement("div");
-  box.className = "sugg"; box.id = "sugg"; box.hidden = true; box.setAttribute("role","listbox");
-  document.body.appendChild(box);
-  const form = document.getElementById("searchForm");
-  let items = [], act = -1;
-  const place = () => { const r = form.getBoundingClientRect(); box.style.left = (r.left + scrollX) + "px"; box.style.top = (r.bottom + scrollY + 8) + "px"; box.style.width = r.width + "px"; };
-  const hide = () => { box.hidden = true; act = -1; };
-  function show(){
-    const v = norm(q.value.trim());
-    if(v.length < 2){ hide(); return; }
-    const terms = v.split(/\s+/);
-    const scored = P.map(p => {
-      const card = catalog.querySelector('.card[data-slug="'+p.slug+'"]'); if(!card) return null;
-      const hay = card.dataset.hay; if(!terms.every(t => hay.includes(t))) return null;
-      const n = norm(p.nome); return {p, s: n.startsWith(v) ? 0 : n.includes(v) ? 1 : 2};
-    }).filter(Boolean).sort((a,b) => a.s - b.s);
-    items = scored.slice(0, 6).map(x => x.p);
-    if(!items.length){ box.innerHTML = '<div class="sugg-empty">Nada encontrado para <b>'+esc(q.value.trim())+'</b>. Tente um objetivo, como sono ou pele.</div>'; place(); box.hidden = false; return; }
-    box.innerHTML = items.map((p,i) => {
-      const fi = firstOrderable(p) >= 0 ? firstOrderable(p) : 0;
-      const pr = priceOf(p, fi), up = unitPrice(p, fi, 1);
-      const price = pr == null ? '' : up < pr ? '<s>'+brl(pr)+'</s>'+brl(up) : brl(pr);
-      return '<a href="#'+p.slug+'" role="option" class="sg'+(i===act?' on':'')+'" data-i="'+i+'"><span class="sg-img">'+mediaHTML(p).replace(' loading="lazy"','')+'</span><span class="sg-t"><b>'+esc(p.nome)+'</b><small>'+esc(catOf[p.cat].nome)+'</small></span><span class="sg-p">'+(upcomingOnly(p)?'<small>Em breve</small>':price)+'</span></a>';
-    }).join("") + (scored.length > 6 ? '<button type="button" class="sg-all">Ver todos os '+scored.length+' resultados</button>' : '');
-    place(); box.hidden = false;
-  }
-  q.addEventListener("input", show);
-  q.addEventListener("focus", show);
-  q.addEventListener("keydown", e => {
-    if(box.hidden || !items.length) return;
-    if(e.key === "ArrowDown" || e.key === "ArrowUp"){ e.preventDefault(); act = (act + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length; box.querySelectorAll(".sg").forEach((a,i) => a.classList.toggle("on", i === act)); }
-    else if(e.key === "Enter" && act >= 0){ e.preventDefault(); location.hash = items[act].slug; hide(); q.blur(); }
-    else if(e.key === "Escape") hide();
-  });
-  q.addEventListener("blur", () => setTimeout(hide, 180));
-  box.addEventListener("mousedown", e => e.preventDefault());
-  box.addEventListener("click", e => {
-    if(e.target.closest(".sg-all")){ hide(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit")); return; }
-    if(e.target.closest(".sg")){ hide(); q.blur(); track("busca", {termo: q.value.trim()}); }
-  });
-  addEventListener("resize", () => { if(!box.hidden) place(); });
-  form.addEventListener("submit", hide);
-})();
-// miniatura voando ate a lista + vibracao
-function flyToCart(){
-  const src = flySrc; flySrc = null;
-  try{ if(navigator.vibrate && matchMedia("(hover:none)").matches) navigator.vibrate(18); }catch(e){}
-  if(RM || !src) return;
-  const cands = ["mbList","cartFab","mCart"].map(id => document.getElementById(id));
-  const tgt = cands.find(el => { if(!el || !el.offsetParent && getComputedStyle(el).position !== "fixed") return false; const r = el.getBoundingClientRect(); if(!r.width) return false; const hit = document.elementFromPoint(r.left + r.width/2, r.top + r.height/2); return hit && (hit === el || el.contains(hit)); });
-  if(!tgt) return;
-  const a = src.getBoundingClientRect(), b = tgt.getBoundingClientRect();
-  const ghost = src.cloneNode(true);
-  ghost.removeAttribute("id"); ghost.style.cssText = "position:fixed;z-index:80;pointer-events:none;left:"+a.left+"px;top:"+a.top+"px;width:"+a.width+"px;height:"+a.height+"px;border-radius:14px;object-fit:cover;opacity:1;view-transition-name:none";
-  document.body.appendChild(ghost);
-  const dx = b.left + b.width/2 - (a.left + a.width/2), dy = b.top + b.height/2 - (a.top + a.height/2);
-  const anim = ghost.animate([
-    {transform:"translate(0,0) scale(1)", opacity:1},
-    {transform:"translate("+dx*0.55+"px,"+(dy*0.55 - 60)+"px) scale(.45)", opacity:.95, offset:.55},
-    {transform:"translate("+dx+"px,"+dy+"px) scale(.08)", opacity:.3}
-  ], {duration:700, easing:"cubic-bezier(.4,.1,.2,1)"});
-  anim.onfinish = () => { ghost.remove(); tgt.classList.remove("bump"); void tgt.offsetWidth; tgt.classList.add("bump"); };
-}
-
-
-/* ===== Design premium: vitrine, faixa, icones, trilhos, microinteracoes ===== */
-const CAT_ICON = {
-  cognicao:'<path d="M9 4a3 3 0 0 0-3 3v.2A3 3 0 0 0 4 10a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17a3 3 0 0 0 3 3V4Zm6 0a3 3 0 0 1 3 3v.2A3 3 0 0 1 20 10a3 3 0 0 1-1 2.2A3 3 0 0 1 18 17a3 3 0 0 1-3 3V4Z"/>',
-  sono:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/>',
-  energia:'<path d="M13 3 5 13h6l-1 8 8-10h-6l1-8Z"/>',
-  metabolismo:'<path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.5 1 2.5 2 3 0-3 0-5 1-7.5Z"/>',
-  recuperacao:'<path d="M8 3v5a4 4 0 0 0 8 0V3M12 12v9M8 21h8"/>',
-  pele:'<path d="M12 3l1.8 4.6L18 9.5l-4.2 1.9L12 16l-1.8-4.6L6 9.5l4.2-1.9L12 3ZM18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/>',
-  libido:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
-  insumos:'<path d="M9 3h6M10 3v5l-4 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-9V3"/>'
-};
-const catIcon = id => CAT_ICON[id] ? '<svg class="ci-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+CAT_ICON[id]+'</svg>' : '';
-// icones nos chips e nos titulos das categorias
-chips.querySelectorAll(".chip").forEach(c => { if(c.dataset.cat !== "all") c.insertAdjacentHTML("afterbegin", catIcon(c.dataset.cat)); });
-catalog.querySelectorAll(".cat").forEach(sec => {
-  const h = sec.querySelector(".cat-head h2"); if(h) h.insertAdjacentHTML("afterbegin", '<span class="cat-ic">'+catIcon(sec.dataset.cat)+'</span>');
-  const n = sec.querySelectorAll(".card").length;
-  if(n > 2) sec.querySelector(".cat-head").insertAdjacentHTML("beforeend", '<button type="button" class="see-all" aria-expanded="false">Ver todos <span>'+n+'</span></button>');
-});
-// "em breve" com cara de novidade
-catalog.querySelectorAll(".card").forEach(c => { const p = bySlug[c.dataset.slug]; if(p && upcomingOnly(p)){ c.classList.add("soon"); c.querySelector(".media").insertAdjacentHTML("beforeend", '<span class="soon-tag">Em breve</span>'); } });
-// trilhos horizontais no celular
-catalog.addEventListener("click", e => {
-  const b = e.target.closest(".see-all"); if(!b) return;
-  const sec = b.closest(".cat"), open = !sec.classList.contains("expanded");
-  sec.classList.toggle("expanded", open); b.setAttribute("aria-expanded", String(open));
-  b.firstChild.textContent = open ? "Ver menos " : "Ver todos ";
-  if(!open) sec.scrollIntoView({block:"start", behavior: RM ? "auto" : "smooth"});
-});
-function syncRails(){ document.body.classList.toggle("rails", activeCat === "all" && !q.value.trim()); }
-syncRails(); q.addEventListener("input", syncRails); chips.addEventListener("click", () => setTimeout(syncRails, 0));
-document.getElementById("resetAll").addEventListener("click", () => setTimeout(syncRails, 0));
-// vitrine viva: frascos reais passando
-(function(){
-  const sc = document.getElementById("showcase"); if(!sc) return;
-  let list = P.filter(p => !upcomingOnly(p) && photoFor(p) && firstOrderable(p) >= 0);
-  if(matchMedia("(max-width:680px)").matches) list = list.slice(0, 12);
-  const item = p => '<a href="#'+p.slug+'" class="sc-item" tabindex="-1"><span class="sc-img"><img src="img/'+photoFor(p)+'.webp" alt="" loading="lazy" decoding="async"></span><b>'+esc(p.nome)+'</b></a>';
-  const half = list.map(item).join("");
-  sc.innerHTML = '<div class="sc-track">' + half + half + '</div>';
-  sc.querySelector(".sc-track").style.setProperty("--n", list.length);
-})();
-// faixa editorial gigante acompanhando a rolagem
-(function(){
-  const t = document.getElementById("mtTrack"); if(!t) return;
-  const words = CATS.filter(c => c.id !== "insumos").map(c => c.nome.split(" e ")[0].split(" ")[0]).map(w => w.toUpperCase());
-  t.innerHTML = (words.map(w => '<span>'+esc(w)+'</span><i>✦</i>').join("")).repeat(3);
-  if(RM) return;
-  const box = t.parentElement; let tk = false;
-  const move = () => { tk = false; const r = box.getBoundingClientRect(); if(r.bottom < 0 || r.top > innerHeight) return; const p = (innerHeight - r.top) / (innerHeight + r.height); t.style.transform = "translateX(" + (-p * 35) + "%)"; };
-  addEventListener("scroll", () => { if(!tk){ tk = true; requestAnimationFrame(move); } }, {passive:true}); move();
-})();
 // titulos que se desenham ao aparecer
 (function(){
-  const hs = document.querySelectorAll(".cat-head, .band > h2, .community h2, .bw-bl-head, .steps");
+  const hs = document.querySelectorAll(".band > h2, .community h2, .steps");
   if(RM || !("IntersectionObserver" in window)){ return; }
   document.documentElement.classList.add("draw-on");
   const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("drawn"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -12% 0px"});
@@ -3433,153 +2425,11 @@ document.getElementById("resetAll").addEventListener("click", () => setTimeout(s
   setTimeout(() => hs.forEach(h => { if(h.getBoundingClientRect().top < innerHeight * 1.1) h.classList.add("drawn"); }), 2500);
   let tk = false; addEventListener("scroll", () => { if(tk) return; tk = true; setTimeout(() => { tk = false; hs.forEach(h => { if(!h.classList.contains("drawn") && h.getBoundingClientRect().top < innerHeight) h.classList.add("drawn"); }); }, 300); }, {passive:true});
 })();
-// luz que segue o mouse nos cards
-(function(){
-  if(!matchMedia("(hover:hover) and (pointer:fine)").matches) return;
-  catalog.addEventListener("pointermove", e => { const c = e.target.closest(".card"); if(!c) return; const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px"); }, {passive:true});
-})();
-// pilula deslizando entre as categorias
-(function(){
-  const pill = document.createElement("span"); pill.className = "chip-pill"; pill.setAttribute("aria-hidden","true");
-  chips.prepend(pill); chips.classList.add("has-pill");
-  const go = () => { const a = chips.querySelector('.chip[aria-pressed="true"]'); if(!a) return; pill.style.width = a.offsetWidth + "px"; pill.style.transform = "translateX(" + a.offsetLeft + "px)"; };
-  new MutationObserver(go).observe(chips, {subtree:true, attributes:true, attributeFilter:["aria-pressed"]});
-  addEventListener("resize", go); setTimeout(go, 50); if(document.fonts) document.fonts.ready.then(go);
-})();
-// preco rolando ao trocar de gramatura
-function rollPrice(el, from, to){
-  if(RM || from == null || to == null || from === to || !el) return;
-  const t0 = performance.now(), d = 420;
-  const f = now => { const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 3); el.textContent = brl(Math.round(from + (to - from) * e)); if(k < 1) requestAnimationFrame(f); else el.textContent = brl(to); };
-  requestAnimationFrame(f);
-}
 
-/* Lista de pedido (carrinho pelo WhatsApp) */
-const CART_KEY = "virtus-lista-v1";
-let cart = [];
-try{ cart = JSON.parse(localStorage.getItem(CART_KEY) || "[]") || []; }catch(e){ cart = []; }
-const viOf = it => (bySlug[it.slug]||{v:[]}).v.findIndex(v=>v[0]===it.g);
-cart = cart.filter(it => bySlug[it.slug] && viOf(it) >= 0 && orderable(bySlug[it.slug], viOf(it)) && it.q > 0);
-const saveCart = () => { try{ localStorage.setItem(CART_KEY, JSON.stringify(cart)); }catch(e){} };
-const maxQty = (p, vi) => (stockOf(p, vi)||{}).max || 20;
-document.body.insertAdjacentHTML("beforeend",
-  '<button type="button" class="cart-fab" id="cartFab" hidden aria-label="Abrir minha lista de pedido">'+ICON_BAG+'<span>Minha lista</span><b id="cartCount">0</b></button>' +
-  '<div class="cart" id="cart" hidden role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="cart-bg" data-cart-close></div>' +
-  '<aside class="cart-panel"><header class="cart-head"><div><span class="eyebrow">Pedido pelo WhatsApp</span><h2 id="cartTitle">Minha lista</h2></div><button type="button" class="cart-x" data-cart-close aria-label="Fechar lista">×</button></header>' +
-  '<div class="cart-body" id="cartBody"></div><footer class="cart-foot" id="cartFoot"></footer></aside></div>' +
-  '<div class="toast" id="toast" role="status" aria-live="polite"></div>');
-const cartEl = document.getElementById("cart"), cartFab = document.getElementById("cartFab");
-let toastT;
-function toast(msg){ const t = document.getElementById("toast"); t.innerHTML = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(()=>t.classList.remove("on"), 2600); }
-function line(it){ const p = bySlug[it.slug], vi = viOf(it), t = priceOf(p, vi), u = unitPrice(p, vi, it.q); return {p, vi, t, u, tot:u*it.q, tab:t*it.q, tiers:blackTiers(p, vi)}; }
-function addToCart(slug, vi, q){
-  const p = bySlug[slug]; if(!p || !orderable(p, vi)) return;
-  const g = p.v[vi][0]; let it = cart.find(x=>x.slug===slug && x.g===g);
-  if(it){ if(it.q >= maxQty(p,vi)){ toast("Limite de "+maxQty(p,vi)+" unidades para "+esc(p.nome)+" "+esc(g)); return; } it.q++; }
-  else cart.push(it = {slug, g, q:q||1});
-  saveCart(); renderCart(true); flyToCart();
-  toast('<b>'+esc(p.nome)+' '+esc(g)+'</b> na lista <button type="button" data-cart-open>Ver lista</button>');
-  track("lista-adicionar", {produto: p.nome+" "+g});
-  if(p.cat !== "insumos") setTimeout(askBac, 650);
-}
-/* Depois de adicionar um peptideo: oferece Agua BAC (3 mL por frasco) */
-function askBac(){
-  if(!window.VirtusBAC || document.querySelector(".bac-ov")) return;
-  const vials = cart.reduce((a,it)=>a + ((bySlug[it.slug]||{}).cat !== "insumos" ? it.q : 0), 0);
-  const have = cart.reduce((a,it)=>a + (it.slug === "agua-bac" ? (parseFloat(it.g) || 0) * it.q : 0), 0);
-  if(!vials || have >= vials * window.VirtusBAC.ML_POR_FRASCO) return;
-  window.VirtusBAC.ask({vials, have, confirm: "Adicionar à lista", skip: "Não, obrigado", done: sel => {
-    if(!sel) return;
-    [["10 mL", sel.q10], ["3 mL", sel.q3]].forEach(([g, q]) => {
-      if(!q) return;
-      let it = cart.find(x => x.slug === "agua-bac" && x.g === g);
-      if(it) it.q += q; else cart.push({slug: "agua-bac", g, q});
-    });
-    saveCart(); renderCart(true);
-    toast('<b>Água BAC</b> na lista <button type="button" data-cart-open>Ver lista</button>');
-    track("lista-agua-bac", {ml: sel.q3 * 3 + sel.q10 * 10});
-  }});
-}
-function setQty(i, q){
-  const it = cart[i]; if(!it) return; const p = bySlug[it.slug], vi = viOf(it);
-  if(q <= 0) cart.splice(i,1); else it.q = Math.min(q, maxQty(p, vi));
-  saveCart(); renderCart();
-}
-function cartMsg(){
-  let tot = 0, tab = 0, pep = 0;
-  const rows = cart.map(it=>{ const l = line(it); tot += l.tot; tab += l.tab; if(l.p.cat!=="insumos") pep += it.q;
-    return "• " + it.q + "x " + l.p.nome + " " + it.g + " · " + brl(l.u) + (it.q>1 ? "/un = " + brl(l.tot) : ""); });
-  let m = "Olá, equipe Virtus! Montei este pedido no catálogo:\n\n" + rows.join("\n") + "\n\nTotal: " + brl(tot);
-  if(tab > tot) m += "\n(Preços da Black Week · economia de " + brl(tab - tot) + ")";
-  if(BLK && BLACK.freteGratisACada && pep >= BLACK.freteGratisACada) m += "\nFrete grátis: " + pep + " peptídeos na lista.";
-  return m + "\n\nPodem confirmar a disponibilidade e o envio?";
-}
-function renderCart(bump){
-  const n = cart.reduce((a,it)=>a+it.q, 0);
-  cartFab.hidden = n === 0; document.getElementById("cartCount").textContent = n;
-  document.body.classList.toggle("has-cart", n > 0);
-  const mc = document.getElementById("mCartCount"); if(mc){ mc.hidden = n === 0; mc.textContent = n; }
-  const mbc = document.getElementById("mbCount"); if(mbc) mbc.textContent = n;
-  const mbi = document.getElementById("mbInfo"); if(mbi){ const tt = cart.reduce((a,it)=>a+line(it).tot, 0); mbi.textContent = n + (n===1?" item · ":" itens · ") + brl(tt); }
-  if(bump){ cartFab.classList.remove("bump"); void cartFab.offsetWidth; cartFab.classList.add("bump"); }
-  const body = document.getElementById("cartBody"), foot = document.getElementById("cartFoot");
-  if(!n){ body.innerHTML = '<div class="cart-empty"><p>Sua lista está vazia.</p><p>Toque em <b>Adicionar à lista</b> nos produtos para montar o pedido e enviar tudo de uma vez pelo WhatsApp.</p></div>'; foot.innerHTML = ""; return; }
-  let tot = 0, tab = 0, pep = 0;
-  body.innerHTML = cart.map((it, i)=>{
-    const l = line(it); tot += l.tot; tab += l.tab; if(l.p.cat!=="insumos") pep += it.q;
-    const nx = l.tiers && l.tiers.length > 1 ? l.tiers.findIndex((t,k)=>k >= it.q && t < l.tiers[Math.min(it.q, l.tiers.length)-1]) : -1;
-    const next = nx > -1 ? '<small class="nudge">Levando '+(nx+1)+', cada um sai por '+brl(l.tiers[nx])+'</small>' : '';
-    return '<div class="ci"><span class="ci-img">'+mediaHTML(l.p, l.vi).replace(' loading="lazy"','')+'</span><div class="ci-info"><b>'+esc(l.p.nome)+' <span>'+esc(it.g)+'</span></b>' +
-      '<small>'+(l.u < l.t ? '<s>'+brl(l.t)+'</s> ' : '')+brl(l.u)+'/un</small>'+next+
-      '<div class="qty"><button type="button" data-q="'+i+'" data-d="-1" aria-label="Diminuir">−</button><span>'+it.q+'</span><button type="button" data-q="'+i+'" data-d="1" aria-label="Aumentar">+</button></div></div>' +
-      '<div class="ci-tot">'+brl(l.tot)+'<button type="button" class="ci-rm" data-q="'+i+'" data-d="0">Remover</button></div></div>';
-  }).join("");
-  const hasBac = cart.some(it=>it.slug==="agua-bac"), bac = bySlug["agua-bac"];
-  if(!hasBac && pep && bac){
-    const bi = firstOrderable(bac);
-    if(bi >= 0) body.innerHTML += '<div class="cart-sug"><span>Para reconstituir você vai precisar de <b>Água BAC</b> ('+esc(bac.v[bi][0])+' · '+brl(priceOf(bac,bi))+').</span><button type="button" data-add="agua-bac" data-i="'+bi+'">'+ICON_PLUS+'Adicionar</button></div>';
-  }
-  let frete = "";
-  if(BLK && BLACK.freteGratisACada){
-    const k = BLACK.freteGratisACada, falta = k - (pep % k || (pep ? k : 0));
-    const pc = Math.min(pep, k) / k * 100;
-    frete = '<div class="ship'+(pep>=k?' ok':'')+'"><p>'+(pep >= k ? '<b>Frete grátis garantido</b> · '+pep+' peptídeos na lista' : 'Mais <b>'+(k-pep)+' peptídeo'+(k-pep>1?'s':'')+'</b> e o frete é grátis')+'</p><div class="ship-bar"><i style="width:'+pc+'%"></i></div></div>';
-  }
-  foot.innerHTML = frete +
-    (tab > tot ? '<div class="sum-row"><span>Sem desconto</span><s>'+brl(tab)+'</s></div><div class="sum-row save"><span>Economia Black</span><b>− '+brl(tab-tot)+'</b></div>' : '') +
-    '<div class="sum-row total"><span>Total</span><b>'+brl(tot)+'</b></div>' +
-    '<a class="btn btn-gold cart-send" id="cartSend" target="_blank" rel="noopener" href="'+wa(cartMsg())+'">'+WA_ICON+'Enviar pedido no WhatsApp</a>' +
-    '<button type="button" class="cart-clear" id="cartClear">Limpar lista</button>' +
-    '<p class="cart-note">A equipe confirma disponibilidade, frete e pagamento pelo WhatsApp.</p>';
-  document.getElementById("cartSend").onclick = () => track("pedido-enviado", {itens:n, total:Math.round(tot)});
-  document.getElementById("cartClear").onclick = () => { if(confirm("Limpar a lista?")){ cart = []; saveCart(); renderCart(); } };
-}
-function openCart(){ renderCart(); cartEl.hidden = false; document.body.classList.add("cart-open"); track("lista-aberta"); }
-function closeCart(){ cartEl.hidden = true; document.body.classList.remove("cart-open"); }
-cartFab.addEventListener("click", openCart);
+/* cliques na comunidade (metricas) */
 document.addEventListener("click", e=>{
-  const add = e.target.closest("[data-add]");
-  if(add){ e.preventDefault(); const card = add.closest(".card"); flySrc = card ? card.querySelector(".media img, .media svg") : null; addToCart(add.dataset.add, +add.dataset.i); return; }
-  if(e.target.closest("[data-cart-open]")){ openCart(); return; }
-  if(e.target.closest("[data-cart-close]")){ closeCart(); return; }
-  const q = e.target.closest("[data-q]");
-  if(q){ const i = +q.dataset.q, d = +q.dataset.d; setQty(i, d === 0 ? 0 : cart[i].q + d); return; }
-  const w = e.target.closest('a[href^="https://wa.me"]');
-  if(w) track("whatsapp", {origem: w.id || w.className || "link"});
-});
-document.addEventListener("keydown", e=>{ if(e.key === "Escape" && !cartEl.hidden) closeCart(); });
-window.addEventListener("hashchange", ()=>{ if(!cartEl.hidden) closeCart(); });
-renderCart();
-if(location.hash === "#lista"){ history.replaceState(null, "", location.pathname + location.search); openCart(); }
-
-/* Copiar número */
-document.getElementById("copyPhone").addEventListener("click", function(){
-  const btn = this, txt = "+55 81 98577-9232";
-  const done = ()=>{ btn.textContent = "Copiado"; setTimeout(()=>btn.textContent="Copiar número",1800); };
-  try{
-    navigator.clipboard.writeText(txt).then(done).catch(sel);
-  }catch(e){ sel(); }
-  function sel(){ const r=document.createRange(); r.selectNodeContents(document.getElementById("phoneTxt")); const s=getSelection(); s.removeAllRanges(); s.addRange(r); }
+  const w = e.target.closest && e.target.closest('a[href^="https://chat.whatsapp.com"]');
+  if(w) track("comunidade", {origem: w.id || w.className || "link"});
 });
 })();
 </script>

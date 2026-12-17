@@ -3,12 +3,10 @@
 Publicado pelo GitHub Pages a partir da branch `main`. Cada alteração enviada aqui vai ao ar em 1 a 2 minutos.
 
 ## Onde mexer
-- `dados/precos.js`: preços do catálogo (uma linha por produto).
-- `dados/estoque.js`: selos "Esgotado" e "Últimas unidades".
-- `dados/black.js`: preços da Black Week (entram e saem sozinhos nas datas).
-- `dados/metricas.js`: código do site no Umami (métricas).
-- `index.html`: catálogo, fichas, calculadora, artigos e Black.
+- `index.html`: página inicial (biblioteca e comunidade), calculadora e artigos.
 - `protocolos/`: biblioteca de protocolos.
+- `dados/metricas.js`: código do site no Umami (métricas).
+- Link da comunidade do WhatsApp: constante `COMMUNITY` no `index.html` e em `protocolos/bpc-157/bpc-157.js`.
 
 ## Regras da equipe
 - Sempre baixe a versão mais recente antes de editar (`git pull`).

@@ -1,31 +1,23 @@
 # Instruções para agentes (Codex, Claude e outros)
 
-Site estático do catálogo Virtus Peptides, publicado pelo **GitHub Pages** a partir da branch `main` em https://virtusbiohacking.com. Não há build: o que está no repositório é o que vai ao ar, 1 a 2 minutos depois do push. O GitHub Pages guarda arquivos em cache por cerca de 10 minutos.
+Site estático da Virtus Biohacking (biblioteca e comunidade sobre peptídeos, **sem catálogo nem vendas**), publicado pelo **GitHub Pages** a partir da branch `main` em https://virtusbiohacking.com. Não há build: o que está no repositório é o que vai ao ar, 1 a 2 minutos depois do push. O GitHub Pages guarda arquivos em cache por cerca de 10 minutos.
 
 O domínio foi registrado no Netlify e o **DNS continua no Netlify** (4 registros A `185.199.108-111.153` no domínio e `www` como CNAME para `lukitho1.github.io`). O Netlify não hospeda mais o site: não publique nada por lá.
 
 ## Estrutura
-- `index.html`: tudo do catálogo num arquivo só (HTML, CSS em `<style>` e JS em `<script>`):
-  - topo, banner da Black Week e carrossel de blends;
-  - abertura com vitrine de frascos passando, busca instantânea e faixa de confiança;
-  - categorias (chips com pílula deslizante e ícones), catálogo e fichas dos produtos (abrem por `#slug`);
-  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`). Cada artigo tem também uma página própria só para a prévia de compartilhamento (WhatsApp): `artigos/<slug>/index.html`, com `og:*` e imagem `img/og-artigo-<slug>.jpg` (1200x630, JPG), que redireciona para `#artigo-<slug>`. **Artigo novo precisa dessa página e dessa imagem**; o botão "Compartilhar" do artigo envia esse endereço. A leitura dos artigos abre com **fundo claro** (classe `claro` em `#artigos`, paleta `--paper`/`--ink`); o botão "Fundo escuro" na barra do topo troca e a escolha fica salva em `localStorage` (`virtus-art-tema`). Componente novo de artigo precisa ficar legível nos dois fundos;
-  - lista de pedido (carrinho que envia um único pedido pelo WhatsApp, salvo em `localStorage` com a chave `virtus-lista-v1`).
-- `dados/precos.js`: preços do catálogo. **Mudar preço é aqui**, não no `index.html`.
-- `dados/estoque.js`: selos `"esgotado"` e `"ultimas"` (ou `{status:"ultimas", max:2}`, que limita a quantidade).
-- `dados/black.js`: preços da Black Week (individuais de 24 a 27/11/2026). Entram e saem sozinhos pelas datas. Para conferir antes, abra o site com `?simular=individuais`.
-- `dados/blends.js`: blends da Black. `revelado: true` faz o blend aparecer na ficha dos produtos que ele contém (o card precisa existir no carrossel com `id="blend-N"`).
+- `index.html`: tudo da página inicial num arquivo só (HTML, CSS em `<style>` e JS em `<script>`):
+  - topo, abertura com "Dúvidas comuns", biblioteca (protocolos, artigos e calculadora), artigos recentes, comunidade, como funciona e dúvidas frequentes;
+  - **toda chamada para ação leva à comunidade do WhatsApp** (`https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi`, constante `COMMUNITY` no script). O site não fala em compra, preço ou pedido;
+  - endereços antigos de produto (`#<slug>`) abrem a ficha de pesquisa em `protocolos/#ficha/<slug>`;
+  - calculadora de reconstituição (`#calculadora`) e artigos (`#artigos`, `#artigo-<slug>`, conteúdo em `<template id="tpl-<slug>">` + array `ARTIGOS`). Cada artigo tem também uma página própria só para a prévia de compartilhamento (WhatsApp): `artigos/<slug>/index.html`, com `og:*` e imagem `img/og-artigo-<slug>.jpg` (1200x630, JPG), que redireciona para `#artigo-<slug>`. **Artigo novo precisa dessa página e dessa imagem**; o botão "Compartilhar" do artigo envia esse endereço. A leitura dos artigos abre com **fundo claro** (classe `claro` em `#artigos`, paleta `--paper`/`--ink`); o botão "Fundo escuro" na barra do topo troca e a escolha fica salva em `localStorage` (`virtus-art-tema`). Componente novo de artigo precisa ficar legível nos dois fundos.
+- `blends/1` a `blends/8`: só redirecionam para o início (eram ofertas da Black Week).
 - `dados/metricas.js`: ID do Umami (métricas sem cookies). Vazio = métricas desligadas.
-- `protocolos/`: biblioteca de protocolos, de outro autor. Lista em `protocolos/index.html` + `protocolos.js`; cada ficha em `protocolos/<slug>/index.html`, com estilo compartilhado em `protocolos/bpc-157/bpc-157.css` e `bpc-157.js`.
-- `img/`: fotos dos produtos em `.webp` (600x900), capas e fotos dos artigos, ícones (`icone-180/192/512.png`), prévia de compartilhamento (`og-black.jpg`; a normal é `og.png`).
+- `protocolos/`: biblioteca de protocolos, de outro autor. Lista em `protocolos/index.html` + `protocolos.js`; cada ficha em `protocolos/<slug>/index.html`, com estilo compartilhado em `protocolos/bpc-157/bpc-157.css` e `bpc-157.js` (que mostra o botão "Tirar dúvidas na comunidade").
+- `img/`: logo (`logo.png`, "VIRTUS / BIOHACKING"; o "BIOHACKING" é Montserrat), fotos dos frascos em `.webp` (600x900, usadas nas fichas e artigos), capas e fotos dos artigos, ícones (`icone-180/192/512.png`), prévia de compartilhamento da página inicial (`og-comunidade.jpg`).
 - `CNAME`, `.nojekyll`, `404.html`, `manifest.webmanifest`: infraestrutura do GitHub Pages. Não apagar.
 
-## Comportamentos com data marcada (todos em horário de Brasília)
-- Tema Black (classe `html.black`) e banner da Black ficam ativos até **27/11/2026 23h59** e se desligam sozinhos.
-- Contagem regressiva até a abertura dos blends: **20/11/2026 12h**.
-- Bloco "Na Black Week" na ficha some depois de **23/11/2026 23h59**.
-- Preços dos individuais: **24/11 00h a 27/11 23h59**.
-- **Não volta sozinho:** depois da Black, troque `og:image`, `og:image:secure_url` e `twitter:image` de `img/og-black.jpg` para `img/og.png` e ajuste `og:image:type`/`og:image:alt`.
+## Comportamentos com data marcada
+- O tema Black (classe `html.black`) já se desligou sozinho em 27/11/2026. O banner, os blends e os preços da Black saíram do site junto com o catálogo.
 
 ## Regras
 1. Faça mudanças pequenas e focadas no que foi pedido. Não reescreva nem reformate arquivos inteiros.

@@ -444,11 +444,6 @@ const GROUP_ICON = {
   insumos:'<path d="M9 3h6M10 3v5l-4 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-9V3"/>'
 };
 const groupIcon = g => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (GROUP_ICON[g] || GROUP_ICON.insumos) + '</svg>';
-const brl = n => 'R$ ' + Number(n).toLocaleString('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-function priceFor(id) {
-  const pr = (window.VIRTUS_PRECOS || {})[id]; if (!pr) return null;
-  const v = Object.values(pr); return {min: Math.min(...v), multi: v.length > 1};
-}
 function protocolCard(record) {
   const item = element('li');
   const link = element('a', '', 'protocol-card');
@@ -469,13 +464,6 @@ function protocolCard(record) {
   action.append(element('span', '→'));
   link.append(action);
   item.append(link);
-  const price = priceFor(record.id);
-  if (price) {
-    const chip = element('a', (price.multi ? 'a partir de ' : '') + brl(price.min), 'card-price');
-    chip.href = '../#' + record.id;
-    chip.setAttribute('aria-label', 'Ver ' + record.name + ' no catálogo, ' + chip.textContent);
-    item.append(chip);
-  }
   return item;
 }
 
@@ -543,8 +531,8 @@ function showRecord(record) {
   const bibliography = element('div', '', 'sources');
   if (record.trial) bibliography.append(reference('Registro do ensaio · ' + record.trial, 'https://clinicaltrials.gov/study/' + record.trial));
   bibliography.append(reference('Pesquisar publicações no PubMed', 'https://pubmed.ncbi.nlm.nih.gov/?term=' + encodeURIComponent(record.query)));
-  const product = element('a', 'Ver ' + record.name + ' no catálogo →', 'product');
-  product.href = '../#' + record.id;
+  const product = element('a', 'Tirar dúvidas sobre ' + record.name + ' na comunidade →', 'product');
+  product.href = 'https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi'; product.target = '_blank'; product.rel = 'noopener';
   details.replaceChildren(tag, title, element('p', record.intro),
     element('h3', 'Como funciona'), element('p', record.note), element('h3', 'Fontes para consulta'), bibliography, product);
   if (!dialog.open) dialog.showModal();

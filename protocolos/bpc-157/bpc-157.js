@@ -17,7 +17,6 @@ printButton.addEventListener('click', () => window.print());
   var ROOT = "../../";
   var FOTO = {"semax":"semax","n-acetyl-semax":"n-acetyl-semax","selank":"selank","n-acetyl-selank":"n-acetyl-selank","dsip":"dsip","nad":"nad","mots-c":"mots-c-10","ss-31":"ss-31","tesamorelin":"tesamorelin-10","retatrutida":"retatrutida-30","cagrilintide":"cagrilintide","aod-9604":"aod-9604","bpc-157":"bpc-157-10","tb-500":"tb-500-10","bpc-tb":"bpc-tb","ipamorelin-cjc":"ipamorelin-cjc","ghk-cu":"ghk-cu-50","melanotan-2":"melanotan-2","pt-141":"pt-141","thymosin-alpha-1":"thymosin-alpha-1","kpv":"kpv","glutationa":"glutationa","glow":"glow","klow":"klow","cartalax":"cartalax-20","tirzepatida":"tirzepatida","illumineuro":"illumineuro"};
   var FICHAS = [["5-amino-1mq","5-Amino-1MQ"],["aod-9604","AOD-9604"],["ara-290","ARA-290"],["bpc-157","BPC-157"],["bpc-tb","BPC-157 + TB-500"],["cartalax","Cartalax"],["dsip","DSIP"],["epitalon","Epitalon"],["ghk-cu","GHK-Cu"],["glow","GLOW"],["glutationa","Glutationa"],["ipamorelin-cjc","Ipamorelin + CJC-1295"],["klow","KLOW"],["kpv","KPV"],["melanotan-2","Melanotan II"],["mots-c","MOTS-C"],["nad","NAD+"],["pt-141","PT-141"],["retatrutida","Retatrutida"],["selank","Selank"],["semax","Semax"],["tb-500","TB-500"],["tesamorelin","Tesamorelin"],["thymosin-alpha-1","Timosina Alfa-1"],["tirzepatida","Tirzepatida"]];
-  var brl = function(n){ return "R$ " + Number(n).toLocaleString("pt-BR", {minimumFractionDigits:2, maximumFractionDigits:2}); };
   var page = $(".page"), tr = $(".transcription"), head = $(".protocol-head"), h1 = $(".protocol-head h1");
   if(page && head && !tr){
     // fichas sem o bloco .transcription: agrupa o conteudo para o mesmo layout
@@ -72,30 +71,9 @@ printButton.addEventListener('click', () => window.print());
     head.appendChild(fx);
   }
   var buyBox = el("div", "fx-buy"); head.appendChild(buyBox);
-
-  function mountBuy(){
-    var P = window.VIRTUS_PRECOS || {};
-    var pr = P[slug]; if(!pr) return;
-    var keys = Object.keys(pr);
-    var want = frasco ? (frasco.replace(",", ".") + "mg") : "";
-    var g = keys.filter(function(k){ return k.replace(/\s/g, "") === want; })[0] || keys[0];
-    var min = Math.min.apply(null, keys.map(function(k){ return pr[k]; }));
-    buyBox.innerHTML = '<a class="fx-btn fx-btn-main" href="' + ROOT + '#' + slug + '">Ver no catálogo <span>' + (keys.length > 1 ? "a partir de " : "") + brl(min) + '</span></a>' +
-      '<button type="button" class="fx-btn fx-btn-line" id="fxAdd">Adicionar à lista</button>';
-    var add = $("#fxAdd");
-    add.addEventListener("click", function(){
-      var key = "virtus-lista-v1", cart = [];
-      try{ cart = JSON.parse(localStorage.getItem(key) || "[]") || []; }catch(e){}
-      var it = cart.filter(function(x){ return x.slug === slug && x.g === g; })[0];
-      if(it) it.q++; else cart.push({slug: slug, g: g, q: 1});
-      try{ localStorage.setItem(key, JSON.stringify(cart)); }catch(e){}
-      var n = cart.reduce(function(a, x){ return a + x.q; }, 0);
-      add.outerHTML = '<a class="fx-btn fx-btn-line fx-ok" href="' + ROOT + '#lista">✓ Na lista (' + n + ') · Ver lista</a>';
-      try{ if(navigator.vibrate && matchMedia("(hover:none)").matches) navigator.vibrate(18); }catch(e){}
-    });
-  }
-  if(window.VIRTUS_PRECOS) mountBuy();
-  else { var sc = document.createElement("script"); sc.src = ROOT + "dados/precos.js"; sc.onload = mountBuy; document.head.appendChild(sc); }
+  /* Comunidade no lugar da compra: o site e biblioteca e comunidade, sem catalogo */
+  var COMMUNITY = "https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi";
+  buyBox.innerHTML = '<a class="fx-btn fx-btn-main" href="' + COMMUNITY + '" target="_blank" rel="noopener">Tirar dúvidas na comunidade <span>WhatsApp</span></a>';
 
   // ---- Indice que acompanha a leitura
   var secs = $$(".protocol-section, .editorial").filter(function(s){ return s.id && $("h2", s); });
