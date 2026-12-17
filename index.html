@@ -1187,6 +1187,29 @@ footer .wrap{position:relative;padding-block:56px 40px!important;gap:34px!import
 .art-idx svg{width:16px;height:16px;flex:none}
 @media (prefers-reduced-motion:reduce){.art-idx,.art-toc .toc-n::after{transition:none}}
 .art-end .art-share{cursor:pointer;font-family:inherit}
+/* Artigos: opção de fundo claro (paleta clara do site: --paper / --ink) */
+.art-tema{display:inline-flex;align-items:center;gap:7px;margin-left:auto;margin-right:12px;background:transparent;border:1px solid var(--line-2);border-radius:999px;color:var(--fg);font-family:var(--body);font-weight:600;font-size:13px;padding:7px 12px;cursor:pointer}
+.art-tema:hover{border-color:var(--blue-hi)}
+.art-tema svg{width:16px;height:16px;flex:none}
+.art-tema .lua,.art-view.claro .art-tema .sol{display:none}
+.art-view.claro .art-tema .lua{display:block}
+@media (max-width:480px){.art-tema span{display:none}.art-tema{padding:7px 9px;margin-right:8px}}
+.art-view.claro{--bg:#F3F6FB;--panel:#FFFFFF;--panel-2:#EEF2FA;--line:#E3E9F3;--line-2:#D3DBEA;--fg:#0A1536;--silver:#3D4A6C;--muted:#5B6785;--blue-hi:#1F4FE0;--red-hi:#C8183A;color:var(--fg);background-color:var(--bg);background-image:radial-gradient(60% 40% at 100% 0%,rgba(45,99,255,.07),transparent 70%);color-scheme:light}
+.art-view.claro .sheet-bar{--fg:#F2F5FB;--line-2:rgba(110,150,255,.32);--blue-hi:#7FA4FF;color:#F2F5FB}
+.art-view.claro .art-body p,.art-view.claro .art-body li,.art-view.claro .art-timeline span{color:#26324F}
+.art-view.claro .art-body b,.art-view.claro .art-body h3,.art-view.claro .art-faq summary,.art-view.claro .art-signals h4,.art-view.claro .art-shapes h4,.art-view.claro .art-gauge .ok b,.art-view.claro .art-acc .acc-h b,.art-view.claro .art-duo .art-dose b,.art-view.claro .art-ladder .ld-steps b,.art-view.claro .art-levels .lv-h b,.art-view.claro .art-cycle .cy-h b,.art-view.claro .art-cycle .cy-leg b,.art-view.claro .art-cmp .pep,.art-view.claro .art-flow .fl-q>span,.art-view.claro .art-toc a:hover,.art-view.claro .art-phases .pk .lk a:hover{color:var(--fg)}
+.art-view.claro .art-cmp td{color:#26324F!important}
+.art-view.claro .art-cmp .pep img,.art-view.claro .art-phases .pk img{mix-blend-mode:normal}
+.art-view.claro .art-fig img{box-shadow:0 14px 34px rgba(10,21,54,.14)}
+.art-view.claro .art-gauge .g-pin{border-top-color:var(--fg)}
+.art-view.claro .art-signals .up{--c:#6A3BD6}.art-view.claro .art-signals .keep{--c:#1F4FE0}.art-view.claro .art-signals .down{--c:#9A6200}.art-view.claro .art-signals .pause{--c:#C8183A}
+.art-view.claro .art-signals .keep{background:linear-gradient(180deg,rgba(45,99,255,.08),transparent 70%),var(--panel)}
+.art-view.claro [stroke="#7FA4FF"]{stroke:#2D63FF}.art-view.claro [stroke="#FF5068"]{stroke:#E0203F}.art-view.claro [stroke="#98A4C0"]{stroke:#8F9BB8}.art-view.claro [stroke="#A97BFF"]{stroke:#7A4DE0}.art-view.claro [stroke="#F5B54A"]{stroke:#D08A0E}
+.art-view.claro .art-acc stop[stop-color="#7FA4FF"]{stop-color:#2D63FF}.art-view.claro .art-acc stop[stop-color="#A97BFF"]{stop-color:#7A4DE0}
+.art-view.claro .art-phone{--fg:#F2F5FB;--blue-hi:#7FA4FF;--muted:#98A4C0;--line:rgba(110,150,255,.16);--line-2:rgba(110,150,255,.32);--bg:#040A1A;color:#F2F5FB;box-shadow:0 22px 50px rgba(10,21,54,.25)}
+.art-view.claro .art-idx{background:rgba(255,255,255,.96);color:var(--fg);box-shadow:0 10px 30px rgba(10,21,54,.18)}
+.art-view.claro .art-card:hover{box-shadow:0 12px 34px rgba(45,99,255,.14)}
+.art-view.claro .art-scheme .best span{color:var(--fg)}.art-view.claro .art-scheme .warn span{color:#9A6200}
 /* Artigos no celular: carrossel das 4 lógicas e tamanho mínimo de letra */
 .art-body .art-swipe{display:none}
 @media (max-width:680px){
@@ -1580,6 +1603,7 @@ body:not(.rails) .megatype{display:none}
 <div class="calc-view art-view" id="artigos" hidden role="dialog" aria-modal="true" aria-label="Artigos Virtus">
   <div class="sheet-bar"><div class="wrap">
     <a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar ao catálogo</a>
+    <button class="art-tema" type="button" aria-label="Ler com fundo escuro"><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Fundo claro</span></button>
     <img src="img/logo.png" alt="Virtus Peptides" width="372" height="154" class="cv-logo">
   </div><div class="art-prog" aria-hidden="true"><i></i></div></div>
   <div class="wrap cv-body">
@@ -2999,6 +3023,17 @@ artIdx.addEventListener("click", ()=>{
   const d = toc.querySelector("details"); if(d) d.open = true;
   toc.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
 });
+/* Fundo da leitura dos artigos: abre no claro; quem preferir troca para o escuro (a escolha fica salva no aparelho) */
+const artTemaBtn = artAv.querySelector(".art-tema");
+function artTema(claro){
+  artAv.classList.toggle("claro", claro);
+  artTemaBtn.querySelector("span").textContent = claro ? "Fundo escuro" : "Fundo claro";
+  artTemaBtn.setAttribute("aria-label", claro ? "Ler com fundo escuro" : "Ler com fundo claro");
+}
+let artClaro = true;
+try{ artClaro = localStorage.getItem("virtus-art-tema") !== "escuro"; }catch(e){}
+artTema(artClaro);
+artTemaBtn.addEventListener("click", ()=>{ artClaro = !artClaro; artTema(artClaro); try{ localStorage.setItem("virtus-art-tema", artClaro ? "claro" : "escuro"); }catch(e){} });
 function artShare(a){
   const url = location.origin + "/artigos/" + a.slug + "/";
   if(navigator.share){ navigator.share({title:a.titulo, url:url}).catch(()=>{}); return; }
