@@ -1,6 +1,6 @@
 /* Insira apenas o Website ID público do Umami Cloud. Vazio desativa as métricas. */
 (() => {
-  const websiteId = "";
+  const websiteId = "90b51763-a1b3-4597-ae25-086a71afafe6";
   if (!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(websiteId)) return;
   if (!["virtusbiohacking.com", "www.virtusbiohacking.com"].includes(location.hostname)) return;
   if (document.querySelector('meta[name="robots"][content*="noindex"]')) return;
