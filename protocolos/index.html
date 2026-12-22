@@ -1,56 +1,202 @@
 <!doctype html>
 <html lang="pt-BR" class="claro">
 <head>
-  <meta charset="utf-8">
-<script>/* Tema: claro e o padrao; "escuro" salvo no aparelho vale para o site todo */try{if(localStorage.getItem("virtus-tema")==="escuro")document.documentElement.classList.remove("claro")}catch(e){}</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080e1b">
-  <title>Protocolos de pesquisa · Virtus Biohacking</title>
-  <meta name="description" content="Biblioteca de fichas de pesquisa da Virtus Biohacking. Explore temas por nome ou categoria e consulte as fontes científicas.">
-  <link rel="icon" href="../img/marca.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="protocolos.css">
-  <script src="protocolos.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca de moléculas | Virtus Biohacking</title>
+<meta name="description" content="Busque moléculas e peptídeos por objetivo e compare mecanismos de ação, referências e níveis de evidência científica.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://virtusbiohacking.com/protocolos/">
+<meta property="og:title" content="Biblioteca de moléculas | Virtus Biohacking">
+<meta property="og:description" content="Busque moléculas e peptídeos por objetivo e compare mecanismos de ação, referências e níveis de evidência científica.">
+<meta property="og:url" content="https://virtusbiohacking.com/protocolos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Virtus Biohacking">
+<meta property="og:image" content="https://virtusbiohacking.com/img/og-portal.jpg">
+<meta property="og:image:secure_url" content="https://virtusbiohacking.com/img/og-portal.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Estrutura molecular em azul e vidro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Biblioteca de moléculas | Virtus Biohacking">
+<meta name="twitter:description" content="Busque moléculas e peptídeos por objetivo e compare mecanismos de ação, referências e níveis de evidência científica.">
+<meta name="twitter:image" content="https://virtusbiohacking.com/img/og-portal.jpg">
+<meta name="twitter:image:alt" content="Estrutura molecular em azul e vidro">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../img/icone-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preload" href="../fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/portal.css">
+<script>try{if(localStorage.getItem("virtus-tema")==="escuro")document.documentElement.classList.remove("claro")}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Biblioteca de moléculas | Virtus Biohacking", "description": "Busque moléculas e peptídeos por objetivo e compare mecanismos de ação, referências e níveis de evidência científica.", "inLanguage": "pt-BR", "url": "https://virtusbiohacking.com/protocolos/", "image": "https://virtusbiohacking.com/img/og-portal.jpg", "publisher": {"@type": "Organization", "name": "Virtus Biohacking", "url": "https://virtusbiohacking.com/"}}</script>
+<script src="../dados/metricas.js" defer></script>
+<script src="../assets/portal.js" defer></script>
+
 </head>
 <body>
-  <a class="skip" href="#indice">Ir ao índice</a>
-  <header class="site-header">
-    <div class="wrap top">
-      <a class="brand" href="../"><img src="../img/logo.png" alt="Virtus Biohacking" width="124" height="51"></a>
-      <nav aria-label="Principal"><a class="nav-extra" href="../#artigos">Artigos</a><a class="nav-extra" href="../#calculadora">Calculadora</a><a class="nav-extra" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener">Comunidade</a><a class="catalog-link" href="../"><span aria-hidden="true">←</span> Início</a></nav>
-    </div>
-  </header>
-  <main class="wrap library" id="indice" aria-labelledby="index-title">
-    <div class="title-line">
-      <h1 id="index-title">Protocolos de pesquisa</h1>
-      <span class="counter" aria-live="polite" id="counter"></span>
-    </div>
-    <div class="fields">
-      <div class="search">
-        <label for="search">Buscar ficha</label>
-        <div><span class="lens" aria-hidden="true"></span><input type="search" id="search" placeholder="Nome, sinônimo ou tema"></div>
-      </div>
-      <div class="category">
-        <label for="category">Categoria</label>
-        <select id="category"><option value="">Todas as categorias</option></select>
-      </div>
-    </div>
-    <div class="goal-chips" id="goalChips" role="group" aria-label="Filtrar por objetivo"></div>
-    <div class="alphabet" id="alphabet" role="group" aria-label="Filtrar por inicial"></div>
-    <div id="protocol-list"></div>
-    <div hidden class="empty" id="empty">
-      <h2>Nenhuma ficha encontrada</h2>
-      <p>Tente outro termo ou limpe os filtros.</p>
-      <button type="button" id="reset">Limpar filtros</button>
-    </div>
-    <noscript>Ative o JavaScript para consultar as fichas interativas.</noscript>
-  </main>
-  <footer><div class="wrap foot"><img class="foot-logo" src="../img/logo.png" alt="Virtus Biohacking" width="124" height="51" loading="lazy"><span>Virtus Biohacking</span><a href="../">Voltar ao início ↑</a></div></footer>
-  <dialog id="sheet" aria-labelledby="entry-title">
-    <div class="dialog-head"><span class="kicker">Ficha de pesquisa</span><button type="button" id="close" aria-label="Fechar ficha" autofocus>×</button></div>
-    <div id="details"></div>
-  </dialog>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="wrap bar">
+<a href="../" class="brand" aria-label="Virtus Biohacking, início"><img src="../img/logo.png" alt="Virtus Biohacking" width="372" height="154"></a>
+<nav id="navegacao" aria-label="Menu principal"><a href="../artigos/">Artigos</a><a href="../protocolos/" aria-current="page">Biblioteca</a><a href="../calculadora/">Calculadora</a></nav>
+<div class="actions">
+<button id="tema" type="button" title="Alternar tema" aria-label="Alternar tema"><svg class="ico i-lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5a9 9 0 1 0 10.5 10.5Z"/></svg><svg class="ico i-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
+<a class="btn community-link" href="https://chat.whatsapp.com/DASNEo40fi6L4tPEggiEGi" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.3 8.3 0 1 1 12 20.2Zm4.5-6.1c-.25-.13-1.47-.73-1.7-.82-.23-.08-.4-.12-.56.13-.17.25-.64.82-.79.98-.14.17-.29.19-.54.06-1.5-.75-2.49-1.34-3.48-3.04-.26-.44.25-.4.75-1.39.08-.17.04-.31-.02-.44s-.56-1.35-.77-1.85c-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.09s.9 2.42 1.02 2.58c.13.17 1.76 2.68 4.26 3.76 1.59.68 2.21.74 3 .62.49-.07 1.48-.61 1.69-1.19.2-.59.2-1.09.14-1.19-.06-.1-.22-.16-.47-.28Z"/></svg>Comunidade</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Menu"><svg class="ico i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-fechar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+</div></div></header>
+<main id="conteudo">
+<section class="tint band" id="biblioteca"><div class="wrap">
+<div class="section-head"><h1>Biblioteca de moléculas</h1></div>
+<p class="intro">Busque por objetivo ou molécula para consultar os mecanismos de ação e os limites das evidências disponíveis.</p>
+<div class="search"><svg class="ico i-busca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" id="pesquisa" aria-label="Buscar por objetivo ou molécula" placeholder="Buscar por objetivo ou molécula" autocomplete="off"></div>
+<div class="topics" role="group" aria-label="Categorias"><button type="button" data-filter="" aria-pressed="true">Todas</button><button type="button" data-filter="cognicao" aria-pressed="false">Cognição e Equilíbrio Emocional</button><button type="button" data-filter="sono" aria-pressed="false">Sono</button><button type="button" data-filter="energia" aria-pressed="false">Energia Celular</button><button type="button" data-filter="metabolismo" aria-pressed="false">Metabolismo</button><button type="button" data-filter="recuperacao" aria-pressed="false">Recuperação Estrutural</button><button type="button" data-filter="pele" aria-pressed="false">Pele e Estética</button><button type="button" data-filter="sexual" aria-pressed="false">Saúde Sexual</button></div>
+<div class="results"><span role="status"></span><button type="button" id="reset" hidden>Limpar filtros</button></div>
+<div class="mol-grid" data-size="12"><article class="mol" data-topic="metabolismo" data-search="semaglutide apetite fome saciedade emagrecimento controle peso glicemia diabetes GLP1 semaglutida Metabolismo">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Semaglutida</h2>
+<p>Análogo do GLP-1 estudado no diabetes tipo 2 e na obesidade.</p><p class="mechanism">Atua nos receptores de GLP-1 e aumenta a liberação de insulina quando a glicose está elevada. Também participa dos sinais de saciedade.</p>
+<a href="../protocolos/semaglutida/" aria-label="Ler ficha técnica de Semaglutida"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="pele" data-search="ghkcu cobre colágeno pele estética cicatriz cicatrização fibroblastos envelhecimento ghk-cu Pele e Estética">
+<span class="badge manipulacao">★ Manipulação regulada nos EUA</span><h2>GHK-Cu</h2>
+<p>Complexo de cobre e um tripeptídeo estudado na organização do colágeno.</p><p class="mechanism">Em culturas de fibroblastos, o GHK-Cu influencia a produção e a renovação de proteínas da matriz que dá sustentação à pele.</p>
+<a href="../protocolos/ghk-cu/" aria-label="Ler ficha técnica de GHK-Cu"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="cognicao" data-search="foco concentração memória atenção neuroplasticidade ACTH AVC semax Cognição e Equilíbrio Emocional">
+<span class="badge limitada">Evidência limitada</span><h2>Semax</h2>
+<p>Peptídeo estudado na adaptação dos neurônios após lesões cerebrais.</p><p class="mechanism">Em ratos, pesquisadores observaram alterações no BDNF, uma proteína que participa da formação e da adaptação das conexões entre neurônios.</p>
+<a href="../protocolos/semax/" aria-label="Ler ficha técnica de Semax"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="energia" data-search="ss31 elamipretide elamipretida mitocôndria mitocondrial energia celular força muscular barth ss-31 Energia Celular">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>SS-31</h2>
+<p>A elamipretida interage com a membrana interna das mitocôndrias.</p><p class="mechanism">O SS-31 se liga à cardiolipina, um lipídio que ajuda a organizar as estruturas onde a célula produz ATP, uma de suas principais fontes de energia.</p>
+<a href="../protocolos/ss-31/" aria-label="Ler ficha técnica de SS-31"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="retatrutide glp1 glp-1 gip glucagon emagrecimento obesidade gordura hepática peso saciedade apetite glicose retatrutida Metabolismo">
+<span class="badge clinica">★ Base clínica robusta</span><h2>Retatrutida</h2>
+<p>Peptídeo estudado na obesidade e no diabetes tipo 2 por ativar três receptores hormonais.</p><p class="mechanism">A retatrutida ativa os receptores de GIP, GLP-1 e glucagon. Essas vias participam do controle do apetite, da glicemia e do gasto energético.</p>
+<a href="../protocolos/retatrutida/" aria-label="Ler ficha técnica de Retatrutida"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="bpc157 tendões tendão ligamentos lesões cicatrização intestino barreira intestinal reparo inflamação bpc-157 Recuperação Estrutural">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>BPC-157</h2>
+<p>Peptídeo investigado no reparo de tendões e da mucosa intestinal.</p><p class="mechanism">Nos modelos de lesão, pesquisadores estudam como o BPC-157 influencia a migração de células para a área afetada e a formação de pequenos vasos sanguíneos.</p>
+<a href="../protocolos/bpc-157/" aria-label="Ler ficha técnica de BPC-157"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="cognicao" data-search="humor equilíbrio emocional estresse ansiedade gaba selank Cognição e Equilíbrio Emocional">
+<span class="badge limitada">Evidência limitada</span><h2>Selank</h2>
+<p>Derivado da tuftsina investigado na resposta ao estresse e na ansiedade.</p><p class="mechanism">Em animais, o Selank alterou a atividade de genes ligados ao GABA, um mensageiro que ajuda a controlar a excitabilidade dos neurônios.</p>
+<a href="../protocolos/selank/" aria-label="Ler ficha técnica de Selank"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="cognicao" data-search="n acetil semax foco concentração cognição memória atenção n-acetyl-semax Cognição e Equilíbrio Emocional">
+<span class="badge limitada">Evidência limitada</span><h2>N-Acetyl Semax</h2>
+<p>Variante do Semax com uma modificação química em uma das extremidades.</p><p class="mechanism">A adição de um grupo acetil pode mudar a maneira como as enzimas degradam um peptídeo. O efeito dessa mudança no sistema nervoso permanece incerto.</p>
+<a href="../protocolos/n-acetyl-semax/" aria-label="Ler ficha técnica de N-Acetyl Semax"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="cognicao" data-search="n acetil selank humor estresse ansiedade emocional n-acetyl-selank Cognição e Equilíbrio Emocional">
+<span class="badge limitada">Evidência limitada</span><h2>N-Acetyl Selank</h2>
+<p>Variante acetilada do Selank investigada no contexto da ansiedade.</p><p class="mechanism">Um grupo acetil modifica a extremidade inicial do Selank. Ainda se investiga se isso altera a estabilidade da molécula e sua interação com os sistemas de resposta ao estresse.</p>
+<a href="../protocolos/n-acetyl-selank/" aria-label="Ler ficha técnica de N-Acetyl Selank"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="sono" data-search="sono profundo descanso dormir insônia ondas delta despertares noturnos dsip Sono">
+<span class="badge limitada">Evidência limitada</span><h2>DSIP</h2>
+<p>Peptídeo estudado pela relação com as ondas lentas do sono profundo.</p><p class="mechanism">Uma hipótese é que o DSIP influencie os circuitos que regulam a passagem da vigília ao sono. O mecanismo exato ainda é incerto.</p>
+<a href="../protocolos/dsip/" aria-label="Ler ficha técnica de DSIP"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="energia" data-search="motsc energia mitocôndria mitocondrial exercício resistência desempenho metabolismo glicose mots-c Energia Celular">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>MOTS-C</h2>
+<p>Peptídeo de origem mitocondrial investigado na adaptação muscular ao exercício.</p><p class="mechanism">Em modelos experimentais, o MOTS-C influencia a atividade da AMPK, uma enzima que ajuda a célula a ajustar o consumo de energia à disponibilidade de nutrientes.</p>
+<a href="../protocolos/mots-c/" aria-label="Ler ficha técnica de MOTS-C"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="energia" data-search="nad nicotinamida dinucleotídeo metabolismo celular mitocôndria longevidade envelhecimento nmn nr nad Energia Celular">
+<span class="badge manipulacao">★ Manipulação regulada nos EUA</span><h2>NAD+</h2>
+<p>Coenzima que participa do aproveitamento de nutrientes e do reparo do DNA.</p><p class="mechanism">Ao receber elétrons, o NAD+ se transforma em NADH. Esse ciclo sustenta reações envolvidas na produção de energia e o NAD+ também serve de matéria-prima para enzimas de reparo celular.</p>
+<a href="../protocolos/nad/" aria-label="Ler ficha técnica de NAD+"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="energia" data-search="epithalon epitalona telômeros longevidade envelhecimento celular epitalon Energia Celular">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>Epitalon</h2>
+<p>Peptídeo estudado na manutenção das extremidades dos cromossomos, os telômeros.</p><p class="mechanism">Em algumas culturas de células humanas, o Epitalon alterou a atividade da telomerase, enzima capaz de alongar os telômeros.</p>
+<a href="../protocolos/epitalon/" aria-label="Ler ficha técnica de Epitalon"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="tirzepatide glp1 gip glp-1 fome saciedade emagrecimento obesidade composição corporal peso diabetes apneia glicose tirzepatida Metabolismo">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Tirzepatida</h2>
+<p>Molécula que atua em duas vias hormonais ligadas à glicemia e ao apetite.</p><p class="mechanism">A ativação dos receptores de GIP e GLP-1 estimula a liberação de insulina quando a glicose está elevada. Também influencia a saciedade e o esvaziamento do estômago.</p>
+<a href="../protocolos/tirzepatida/" aria-label="Ler ficha técnica de Tirzepatida"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="cagrilintide amilina apetite fome saciedade obesidade emagrecimento peso semaglutida cagrilintide Metabolismo">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Cagrilintida</h2>
+<p>Análogo da amilina, hormônio envolvido na sensação de saciedade.</p><p class="mechanism">A cagrilintida ativa receptores da amilina em regiões do cérebro que recebem sinais sobre a alimentação e ajudam a regular o tamanho das refeições.</p>
+<a href="../protocolos/cagrilintide/" aria-label="Ler ficha técnica de Cagrilintida"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="tesamorelin gh ghrh gordura visceral composição corporal hiv lipodistrofia tesamorelin Metabolismo">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Tesamorelina</h2>
+<p>Análogo hormonal estudado no acúmulo de gordura abdominal associado ao HIV.</p><p class="mechanism">A tesamorelina imita o hormônio liberador do hormônio do crescimento, o GHRH. Isso estimula a hipófise a liberar GH, que participa do metabolismo das gorduras.</p>
+<a href="../protocolos/tesamorelin/" aria-label="Ler ficha técnica de Tesamorelina"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="5amino1mq nnmt tecido adiposo gordura composição corporal metabolismo nicotinamida 5-amino-1mq Metabolismo">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>5-Amino-1MQ</h2>
+<p>Pequena molécula estudada no metabolismo do tecido adiposo.</p><p class="mechanism">O composto inibe a NNMT, enzima que transforma a nicotinamida. Essa alteração pode modificar a quantidade de nicotinamida disponível para produzir NAD+ nas células de gordura.</p>
+<a href="../protocolos/5-amino-1mq/" aria-label="Ler ficha técnica de 5-Amino-1MQ"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="aod9604 gh gordura lipólise emagrecimento peso obesidade aod-9604 Metabolismo">
+<span class="badge limitada">Evidência limitada</span><h2>AOD-9604</h2>
+<p>Fragmento modificado do hormônio do crescimento estudado na obesidade.</p><p class="mechanism">Em roedores, pesquisadores investigaram se esse fragmento altera a mobilização e o uso de gorduras como fonte de energia.</p>
+<a href="../protocolos/aod-9604/" aria-label="Ler ficha técnica de AOD-9604"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="tb500 timosina beta 4 thymosin lesão tecidos cicatrização reparo tendões tb-500 Recuperação Estrutural">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>TB-500</h2>
+<p>Nome usado para um fragmento de sete aminoácidos da timosina beta-4.</p><p class="mechanism">O fragmento corresponde a uma região da timosina beta-4 envolvida na interação com a actina, proteína que participa do movimento celular. Essa relação motiva pesquisas sobre cicatrização.</p>
+<a href="../protocolos/tb-500/" aria-label="Ler ficha técnica de TB-500"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="ipamorelin grelina hormônio do crescimento gh hipófise recuperação muscular ipamorelin Recuperação Estrutural">
+<span class="badge limitada">Evidência limitada</span><h2>Ipamorelina</h2>
+<p>Peptídeo que ativa o receptor da grelina e influencia a liberação de GH.</p><p class="mechanism">A ligação ao receptor GHS-R1a estimula a hipófise a liberar o hormônio do crescimento, também chamado GH.</p>
+<a href="../protocolos/ipamorelin/" aria-label="Ler ficha técnica de Ipamorelina"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="cjc1295 mod grf dac ghrh hipófise gh igf-1 hormônio do crescimento recuperação muscular cjc-1295 Recuperação Estrutural">
+<span class="badge limitada">Evidência limitada</span><h2>CJC-1295</h2>
+<p>Análogo do hormônio que sinaliza à hipófise quando liberar GH.</p><p class="mechanism">O CJC-1295 ativa o receptor de GHRH. Na versão com DAC, a ligação à albumina prolonga sua permanência na circulação.</p>
+<a href="../protocolos/cjc-1295/" aria-label="Ler ficha técnica de CJC-1295"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="thymosin alpha 1 ta1 timalfasina imunidade defesa imunologia inflamação sepse thymosin-alpha-1 Recuperação Estrutural">
+<span class="badge clinica">★ Base clínica robusta</span><h2>Timosina alfa-1</h2>
+<p>Peptídeo estudado na regulação da resposta imune durante infecções.</p><p class="mechanism">A timosina alfa-1 participa de vias de sinalização que influenciam a maturação e a atividade dos linfócitos T, células do sistema imune.</p>
+<a href="../protocolos/thymosin-alpha-1/" aria-label="Ler ficha técnica de Timosina alfa-1"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="ara290 cibinetide neuropatia fibras nervosas dor formigamento nervos inflamação ara-290 Recuperação Estrutural">
+<span class="badge limitada">Evidência limitada</span><h2>ARA-290</h2>
+<p>A cibinetida é estudada em lesões das pequenas fibras nervosas.</p><p class="mechanism">Esse peptídeo deriva de uma região da eritropoetina. A hipótese é que ative sinais de proteção dos tecidos em resposta à inflamação.</p>
+<a href="../protocolos/ara-290/" aria-label="Ler ficha técnica de ARA-290"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="cartalaks aed fibroblastos cartilagem articulações tecido conjuntivo pele envelhecimento cartalax Recuperação Estrutural">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>Cartalax</h2>
+<p>Tripeptídeo investigado no envelhecimento das células de sustentação da pele.</p><p class="mechanism">Em culturas de fibroblastos, o tripeptídeo AED alterou marcadores da morte celular programada. Os fibroblastos produzem parte das proteínas que dão estrutura ao tecido.</p>
+<a href="../protocolos/cartalax/" aria-label="Ler ficha técnica de Cartalax"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="intestino colite mucosa barreira intestinal inflamação alfa msh kpv Recuperação Estrutural">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>KPV</h2>
+<p>Fragmento do hormônio alfa-MSH estudado na inflamação intestinal.</p><p class="mechanism">O transportador PepT1 facilita a entrada do KPV em células intestinais. Em laboratório, esse processo foi associado a mudanças em sinais que regulam a inflamação.</p>
+<a href="../protocolos/kpv/" aria-label="Ler ficha técnica de KPV"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="recuperacao" data-search="glutathione gsh gssg antioxidante estresse oxidativo defesa celular glutationa Recuperação Estrutural">
+<span class="badge manipulacao">★ Manipulação regulada nos EUA</span><h2>Glutationa</h2>
+<p>Tripeptídeo que ajuda as células a neutralizar compostos oxidantes.</p><p class="mechanism">Ao participar da neutralização de peróxidos, a glutationa passa da forma reduzida para a oxidada. A célula pode reciclá-la e reiniciar o ciclo.</p>
+<a href="../protocolos/glutationa/" aria-label="Ler ficha técnica de Glutationa"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="pele" data-search="melanotan 2 mt2 pigmentação melanina bronzeamento pele melanotan-2 Pele e Estética">
+<span class="badge limitada">Evidência limitada</span><h2>Melanotan II</h2>
+<p>Análogo de melanocortina estudado na pigmentação e em respostas fora da pele.</p><p class="mechanism">O Melanotan II ativa receptores de melanocortina nos melanócitos, células produtoras de melanina. Outros receptores sensíveis ao composto estão presentes no sistema nervoso.</p>
+<a href="../protocolos/melanotan-2/" aria-label="Ler ficha técnica de Melanotan II"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="sexual" data-search="pt141 bremelanotide bremelanotida libido desejo sexual saúde feminina pt-141 Saúde Sexual">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>PT-141</h2>
+<p>A bremelanotida foi estudada em mulheres que sentem sofrimento pela perda de desejo sexual.</p><p class="mechanism">A bremelanotida ativa receptores de melanocortina, inclusive no sistema nervoso central. A ligação entre essa ativação e as alterações no desejo ainda não está totalmente esclarecida.</p>
+<a href="../protocolos/pt-141/" aria-label="Ler ficha técnica de PT-141"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="pele" data-search="ahkcu cobre cabelo cabelos fios couro cabeludo queda capilar alopecia ahk-cu Pele e Estética">
+<span class="badge preclinica">Evidência pré-clínica</span><h2>AHK-Cu</h2>
+<p>Complexo de cobre e um tripeptídeo investigado na biologia dos folículos capilares.</p><p class="mechanism">Em culturas celulares, o AHK-Cu influenciou a multiplicação de células da papila dérmica, estrutura que participa do ciclo de crescimento dos fios.</p>
+<a href="../protocolos/ahk-cu/" aria-label="Ler ficha técnica de AHK-Cu"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="sexual" data-search="oxytocin oxitocina desejo libido vínculos parto amamentação oxytocin Saúde Sexual">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Ocitocina</h2>
+<p>Hormônio envolvido nas contrações uterinas, na amamentação e em pesquisas sobre vínculos sociais.</p><p class="mechanism">A ativação de receptores de ocitocina estimula contrações no útero e a ejeção de leite nas mamas. No cérebro, a molécula participa de circuitos ligados ao comportamento social.</p>
+<a href="../protocolos/oxytocin/" aria-label="Ler ficha técnica de Ocitocina"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="sexual" data-search="kisspeptin quisspeptina libido desejo fertilidade reprodução gnrh kisspeptin Saúde Sexual">
+<span class="badge limitada">Evidência limitada</span><h2>Kisspeptina</h2>
+<p>Peptídeo que participa do controle hormonal da reprodução.</p><p class="mechanism">A kisspeptina ativa receptores em neurônios do hipotálamo que liberam GnRH. Esse sinal regula a produção de hormônios da hipófise envolvidos na função dos ovários e dos testículos.</p>
+<a href="../protocolos/kisspeptin/" aria-label="Ler ficha técnica de Kisspeptina"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="pele" data-search="melanotan 1 mt1 afamelanotide melanina pigmentação sensibilidade luz pele melanotan-1 Pele e Estética">
+<span class="badge fda">★★ Princípio ativo aprovado pela FDA</span><h2>Melanotan I</h2>
+<p>A afamelanotida é um análogo hormonal que estimula a produção de pigmento na pele.</p><p class="mechanism">A molécula ativa o receptor MC1R nos melanócitos, favorecendo a produção de eumelanina, um tipo de melanina que absorve parte da radiação luminosa.</p>
+<a href="../protocolos/melanotan-1/" aria-label="Ler ficha técnica de Melanotan I"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article>
+<article class="mol" data-topic="metabolismo" data-search="eloralintide amilina apetite saciedade fome peso emagrecimento obesidade eloralintide Metabolismo">
+<span class="badge limitada">Evidência limitada</span><h2>Eloralintida</h2>
+<p>Molécula de ação prolongada investigada na regulação da saciedade.</p><p class="mechanism">A eloralintida ativa seletivamente receptores de amilina, que participam da comunicação entre o sistema digestivo e os circuitos cerebrais ligados ao apetite.</p>
+<a href="../protocolos/eloralintide/" aria-label="Ler ficha técnica de Eloralintida"><svg class="ico i-folhas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 12h6m-6 4h6M14 3v5h5"/></svg>Ler ficha técnica</a></article></div>
+<div class="more"><button class="btn secondary" type="button" id="mais" hidden><svg class="ico i-mais" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Mostrar mais moléculas</button></div>
+<details class="legend"><summary>Selos de evidência científica</summary>
+<p><span class="badge fda">★★ Princípio ativo aprovado pela FDA</span> A aprovação se aplica a um medicamento e a indicações específicas. Consulte o contexto em cada ficha.</p>
+<p><span class="badge clinica">★ Base clínica robusta</span> Há ensaios clínicos controlados de grande porte. Resultados negativos também contam como evidência.</p>
+<p><span class="badge manipulacao">★ Manipulação regulada nos EUA</span> O enquadramento provisório americano tem restrições e não comprova eficácia clínica.</p>
+<p>Quando faltam ensaios conclusivos, indicamos se a evidência é limitada ou vem principalmente de modelos pré-clínicos.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="footer-row"><a href="../" class="brand" aria-label="Virtus Biohacking, início"><img src="../img/logo.png" alt="Virtus Biohacking" width="372" height="154"></a>
+<nav aria-label="Rodapé"><a href="../artigos/">Artigos</a><a href="../protocolos/">Biblioteca</a><a href="../calculadora/">Calculadora</a><a href="../#faq">Perguntas frequentes</a></nav></div>
+<div class="legal"><small>© 2026 Virtus Biohacking</small>
+<p>Conteúdo de caráter estritamente educacional e informativo. Os textos e as ferramentas não substituem avaliação, diagnóstico ou orientação de um profissional de saúde.</p></div></div></footer>
 </body>
 </html>

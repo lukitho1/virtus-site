@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "keto-glp1",
+    "titulo": "Keto e GLP-1",
+    "categoria": "Nutrição",
+    "resumo": "Como a dieta cetogênica e os agonistas de GLP-1 afetam a saciedade, o peso e a massa muscular.",
+    "data": "2026-11",
+    "miniatura": "keto-prato.webp",
+    "capa": "capa-keto-glp1-v2.webp",
+    "alt": "Homem segurando um prato com salmão, ovo, queijo e castanhas",
+    "destaque": true
+  },
+  {
+    "slug": "jejum-intermitente-glp1",
+    "titulo": "Jejum intermitente e GLP-1",
+    "categoria": "Metabolismo",
+    "resumo": "O que os estudos mostram sobre janelas de alimentação, controle da glicose e uso de agonistas de GLP-1.",
+    "data": "2026-11",
+    "miniatura": "jejum.webp",
+    "capa": "capa-jejum-glp1-v2.webp",
+    "alt": "Prato com alimentos e talheres dispostos como ponteiros de um relógio",
+    "destaque": true
+  },
+  {
+    "slug": "progressao-reducao-doses",
+    "titulo": "Progressão e redução de doses no acompanhamento clínico",
+    "categoria": "Pesquisa clínica",
+    "resumo": "Por que o peso, a tolerância e a resposta ao tratamento precisam ser avaliados em conjunto.",
+    "data": "2026-12",
+    "miniatura": "foto-progressao-diario.webp",
+    "capa": "foto-progressao-diario.webp",
+    "alt": "Pessoa fazendo anotações em um diário ao lado de uma xícara de café",
+    "destaque": false
+  }
+]

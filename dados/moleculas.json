@@ -1,0 +1,809 @@
+[
+  {
+    "nome": "Semaglutida",
+    "slug": "semaglutida",
+    "categoria": "metabolismo",
+    "resumo": "Análogo do GLP-1 estudado no diabetes tipo 2 e na obesidade.",
+    "mecanismo": "Atua nos receptores de GLP-1 e aumenta a liberação de insulina quando a glicose está elevada. Também participa dos sinais de saciedade.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou medicamentos com semaglutida para indicações específicas que incluem o diabetes tipo 2 e o controle crônico do peso. A indicação varia conforme a formulação e a população estudada.",
+    "termos": "semaglutide apetite fome saciedade emagrecimento controle peso glicemia diabetes GLP1",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+        "titulo": "FDA. Indicações da semaglutida no diabetes tipo 2 (2026)."
+      },
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s012lbl.pdf",
+        "titulo": "FDA. Indicações da semaglutida para controle de peso (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2032183",
+        "titulo": "Wilding JPH et al. Estudo STEP 1 em adultos com sobrepeso ou obesidade (N Engl J Med, 2021)."
+      }
+    ]
+  },
+  {
+    "slug": "ghk-cu",
+    "nome": "GHK-Cu",
+    "categoria": "pele",
+    "resumo": "Complexo de cobre e um tripeptídeo estudado na organização do colágeno.",
+    "mecanismo": "Em culturas de fibroblastos, o GHK-Cu influencia a produção e a renovação de proteínas da matriz que dá sustentação à pele.",
+    "evidencia": "manipulacao",
+    "nota": "A categoria 1 da política provisória de manipulação da FDA sob a seção 503A inclui apenas formas não injetáveis de GHK-Cu. Essa avaliação em curso não equivale a uma aprovação de eficácia.",
+    "termos": "ghkcu cobre colágeno pele estética cicatriz cicatrização fibroblastos envelhecimento",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18644225/",
+        "titulo": "Pickart L. O tripeptídeo humano GHK e a remodelação tecidual. J Biomater Sci Polym Ed, 2008."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25302294/",
+        "titulo": "Pickart L, Vasquez-Soltero JM, Margolina A. GHK e DNA, expressão gênica e saúde. Biomed Res Int, 2014."
+      },
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "FDA. Avaliação de potenciais riscos de segurança de substâncias para manipulação, incluindo GHK-Cu injetável."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29986520/",
+        "titulo": "Pickart L, Margolina A. Ações regenerativas e protetoras do GHK-Cu à luz dos dados de expressão gênica. Int J Mol Sci, 2018."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4508379/",
+        "titulo": "Pickart L, Vasquez-Soltero JM, Margolina A. GHK como modulador de vias celulares na regeneração da pele. Biomed Res Int, 2015."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22937864/",
+        "titulo": "Campbell JD et al. Assinatura de expressão gênica associada ao enfisema e sua reversão pelo tripeptídeo GHK. Genome Med, 2012."
+      },
+      {
+        "url": "https://www.fda.gov/media/94155/download",
+        "titulo": "FDA. Substâncias em avaliação na seção 503A."
+      }
+    ]
+  },
+  {
+    "slug": "semax",
+    "nome": "Semax",
+    "categoria": "cognicao",
+    "resumo": "Peptídeo estudado na adaptação dos neurônios após lesões cerebrais.",
+    "mecanismo": "Em ratos, pesquisadores observaram alterações no BDNF, uma proteína que participa da formação e da adaptação das conexões entre neurônios.",
+    "evidencia": "limitada",
+    "nota": "Há estudos clínicos sobre recuperação após AVC. Eles não estabelecem melhora de memória ou atenção em pessoas saudáveis.",
+    "termos": "foco concentração memória atenção neuroplasticidade ACTH AVC",
+    "referencias": [
+      {
+        "url": "https://www.fda.gov/media/193348/download",
+        "titulo": "Avaliação da FDA"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16996037/",
+        "titulo": "Dolotov OV et al. Semax e expressão de BDNF e TrkB no hipocampo de ratos (Brain Res, 2006)."
+      }
+    ]
+  },
+  {
+    "slug": "ss-31",
+    "nome": "SS-31",
+    "categoria": "energia",
+    "resumo": "A elamipretida interage com a membrana interna das mitocôndrias.",
+    "mecanismo": "O SS-31 se liga à cardiolipina, um lipídio que ajuda a organizar as estruturas onde a célula produz ATP, uma de suas principais fontes de energia.",
+    "evidencia": "fda",
+    "nota": "A FDA concedeu aprovação acelerada à elamipretida para melhorar a força muscular em pessoas com síndrome de Barth que pesam pelo menos 30 kg. A confirmação do benefício clínico depende de estudos adicionais.",
+    "termos": "ss31 elamipretide elamipretida mitocôndria mitocondrial energia celular força muscular barth",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215244s000lbl.pdf",
+        "titulo": "FDA. Aprovação acelerada da elamipretida para a síndrome de Barth (2025)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33077895/",
+        "titulo": "Thompson WR et al. Ensaio de fase 2/3 sobre elamipretida na síndrome de Barth (Genet Med, 2021)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38602181/",
+        "titulo": "Thompson WR et al. Extensão aberta de 168 semanas do estudo TAZPOWER (Genet Med, 2024)."
+      }
+    ]
+  },
+  {
+    "slug": "retatrutida",
+    "nome": "Retatrutida",
+    "categoria": "metabolismo",
+    "resumo": "Peptídeo estudado na obesidade e no diabetes tipo 2 por ativar três receptores hormonais.",
+    "mecanismo": "A retatrutida ativa os receptores de GIP, GLP-1 e glucagon. Essas vias participam do controle do apetite, da glicemia e do gasto energético.",
+    "evidencia": "clinica",
+    "nota": "Ensaios de fase 3, como o TRIUMPH-1, compararam mudanças de peso e eventos adversos com placebo. Esse selo descreve a pesquisa clínica e não indica aprovação regulatória.",
+    "termos": "retatrutide glp1 glp-1 gip glucagon emagrecimento obesidade gordura hepática peso saciedade apetite glicose",
+    "referencias": [
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2604169",
+        "titulo": "TRIUMPH-1. Ensaio de fase 3 sobre retatrutida e obesidade (N Engl J Med, 2026)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37366315/",
+        "titulo": "Jastreboff AM et al. Retatrutida para obesidade, ensaio clínico de fase 2 (N Engl J Med, 2023)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38858523/",
+        "titulo": "Sanyal AJ et al. Retatrutida em doença hepática esteatótica associada à disfunção metabólica, ensaio de fase 2a (Nat Med, 2024)."
+      }
+    ]
+  },
+  {
+    "slug": "bpc-157",
+    "nome": "BPC-157",
+    "categoria": "recuperacao",
+    "resumo": "Peptídeo investigado no reparo de tendões e da mucosa intestinal.",
+    "mecanismo": "Nos modelos de lesão, pesquisadores estudam como o BPC-157 influencia a migração de células para a área afetada e a formação de pequenos vasos sanguíneos.",
+    "evidencia": "preclinica",
+    "nota": "A maior parte dos resultados vem de animais ou células em cultura. Os dados em pessoas são insuficientes para estabelecer eficácia e segurança na recuperação de lesões.",
+    "termos": "bpc157 tendões tendão ligamentos lesões cicatrização intestino barreira intestinal reparo inflamação",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40756949/",
+        "titulo": "Vasireddi N et al. Revisão sistemática sobre BPC-157 em ortopedia esportiva (HSS J, 2025)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40789979/",
+        "titulo": "McGuire FP et al. Revisão sobre BPC-157 e reparo musculoesquelético (Curr Rev Musculoskelet Med, 2025)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25415472/",
+        "titulo": "Chang CH et al. BPC-157 e expressão do receptor do hormônio do crescimento em fibroblastos de tendão (Molecules, 2014)."
+      },
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "Consultar avaliação de riscos da FDA"
+      }
+    ]
+  },
+  {
+    "slug": "selank",
+    "nome": "Selank",
+    "categoria": "cognicao",
+    "resumo": "Derivado da tuftsina investigado na resposta ao estresse e na ansiedade.",
+    "mecanismo": "Em animais, o Selank alterou a atividade de genes ligados ao GABA, um mensageiro que ajuda a controlar a excitabilidade dos neurônios.",
+    "evidencia": "limitada",
+    "nota": "Pequenos estudos em pessoas avaliaram sintomas de ansiedade por meio de questionários. Faltam dados consistentes sobre benefícios e riscos a longo prazo.",
+    "termos": "humor equilíbrio emocional estresse ansiedade gaba",
+    "referencias": [
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "Avaliação da FDA"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25176261/",
+        "titulo": "Medvedev VE, Tereshchenko ON et al. Comparação do efeito ansiolítico e da tolerabilidade de Selank e fenazepam (Zh Nevrol Psikhiatr, 2014)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26924987/",
+        "titulo": "Volkova A et al. Selank e expressão de genes ligados à sinalização pelo GABA em ratos (Front Pharmacol, 2016)."
+      }
+    ]
+  },
+  {
+    "slug": "n-acetyl-semax",
+    "nome": "N-Acetyl Semax",
+    "categoria": "cognicao",
+    "resumo": "Variante do Semax com uma modificação química em uma das extremidades.",
+    "mecanismo": "A adição de um grupo acetil pode mudar a maneira como as enzimas degradam um peptídeo. O efeito dessa mudança no sistema nervoso permanece incerto.",
+    "evidencia": "limitada",
+    "nota": "Os resultados obtidos com Semax em estudos sobre atenção e memória não podem ser atribuídos diretamente à variante acetilada.",
+    "termos": "n acetil semax foco concentração cognição memória atenção",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23652441/",
+        "titulo": "Shevchenko KV et al. Estabilidade do Semax acetilado diante da ação de enzimas em meios biológicos (2013)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27586814/",
+        "titulo": "Magrì A et al. Efeito da acetilação do Semax na interação com cobre e zinco (J Inorg Biochem, 2016)."
+      }
+    ]
+  },
+  {
+    "slug": "n-acetyl-selank",
+    "nome": "N-Acetyl Selank",
+    "categoria": "cognicao",
+    "resumo": "Variante acetilada do Selank investigada no contexto da ansiedade.",
+    "mecanismo": "Um grupo acetil modifica a extremidade inicial do Selank. Ainda se investiga se isso altera a estabilidade da molécula e sua interação com os sistemas de resposta ao estresse.",
+    "evidencia": "limitada",
+    "nota": "Os estudos clínicos com o Selank original não esclarecem a eficácia nem a segurança dessa variante.",
+    "termos": "n acetil selank humor estresse ansiedade emocional",
+    "referencias": []
+  },
+  {
+    "slug": "dsip",
+    "nome": "DSIP",
+    "categoria": "sono",
+    "resumo": "Peptídeo estudado pela relação com as ondas lentas do sono profundo.",
+    "mecanismo": "Uma hipótese é que o DSIP influencie os circuitos que regulam a passagem da vigília ao sono. O mecanismo exato ainda é incerto.",
+    "evidencia": "limitada",
+    "nota": "Pequenos ensaios em pessoas com insônia encontraram resultados inconsistentes para o tempo até adormecer e a duração do sono.",
+    "termos": "sono profundo descanso dormir insônia ondas delta despertares noturnos",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6391925/",
+        "titulo": "Schneider-Helmert D. DSIP em insônia (Eur Neurol, 1984)."
+      },
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "FDA. Avaliação de riscos potenciais de substâncias usadas em manipulação, incluindo emideltida."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/265572/",
+        "titulo": "Schoenenberger GA e Monnier M. Caracterização do peptídeo indutor de atividade delta (PNAS, 1977)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3583493/",
+        "titulo": "Monti JM et al. Administração de curto prazo de DSIP na insônia crônica (J Clin Psychopharmacol, 1987)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3792404/",
+        "titulo": "Schneider-Helmert D. Estudo de DSIP em adultos de meia-idade e idosos com insônia crônica (Eur Neurol, 1986)."
+      }
+    ]
+  },
+  {
+    "slug": "mots-c",
+    "nome": "MOTS-C",
+    "categoria": "energia",
+    "resumo": "Peptídeo de origem mitocondrial investigado na adaptação muscular ao exercício.",
+    "mecanismo": "Em modelos experimentais, o MOTS-C influencia a atividade da AMPK, uma enzima que ajuda a célula a ajustar o consumo de energia à disponibilidade de nutrientes.",
+    "evidencia": "preclinica",
+    "nota": "Estudos em humanos mediram o MOTS-C produzido pelo próprio organismo durante o esforço. Os efeitos de administrar o peptídeo sobre o desempenho foram estudados sobretudo em animais.",
+    "termos": "motsc energia mitocôndria mitocondrial exercício resistência desempenho metabolismo glicose",
+    "referencias": [
+      {
+        "url": "https://www.nature.com/articles/s41467-020-20790-0",
+        "titulo": "Reynolds JC et al. MOTS-c como regulador codificado pela mitocôndria e induzido pelo exercício (Nat Commun, 2021)."
+      }
+    ]
+  },
+  {
+    "slug": "nad",
+    "nome": "NAD+",
+    "categoria": "energia",
+    "resumo": "Coenzima que participa do aproveitamento de nutrientes e do reparo do DNA.",
+    "mecanismo": "Ao receber elétrons, o NAD+ se transforma em NADH. Esse ciclo sustenta reações envolvidas na produção de energia e o NAD+ também serve de matéria-prima para enzimas de reparo celular.",
+    "evidencia": "manipulacao",
+    "nota": "O NAD consta na categoria 1 da política provisória da FDA para manipulação sob a seção 503A. A substância está em avaliação e essa classificação não comprova benefícios para a longevidade.",
+    "termos": "nad nicotinamida dinucleotídeo metabolismo celular mitocôndria longevidade envelhecimento nmn nr",
+    "referencias": [
+      {
+        "url": "https://doi.org/10.1126/science.abe9985",
+        "titulo": "Yoshino M et al. NMN oral e sensibilidade muscular à insulina (Science, 2021)."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.cmet.2022.02.001",
+        "titulo": "Brakedal B et al. NADPARK, estudo de fase 1 de NR em Parkinson (Cell Metab, 2022)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31572171/",
+        "titulo": "Grant R et al. Estudo piloto de infusão intravenosa de NAD+ (Front Aging Neurosci, 2019)."
+      },
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding",
+        "titulo": "FDA. Comunicado sobre a segurança de preparações estéreis e relatos de eventos com NAD+ injetável."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.cmet.2016.05.006",
+        "titulo": "Camacho-Pereira J et al. CD38, declínio de NAD+ e função mitocondrial no envelhecimento (Cell Metab, 2016)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41580-020-00313-x",
+        "titulo": "Covarrubias AJ et al. Metabolismo de NAD+ e seus papéis durante o envelhecimento (Nat Rev Mol Cell Biol, 2021)."
+      },
+      {
+        "url": "https://www.fda.gov/media/94155/download",
+        "titulo": "FDA. Substâncias em avaliação na seção 503A."
+      }
+    ]
+  },
+  {
+    "slug": "epitalon",
+    "nome": "Epitalon",
+    "categoria": "energia",
+    "resumo": "Peptídeo estudado na manutenção das extremidades dos cromossomos, os telômeros.",
+    "mecanismo": "Em algumas culturas de células humanas, o Epitalon alterou a atividade da telomerase, enzima capaz de alongar os telômeros.",
+    "evidencia": "preclinica",
+    "nota": "A resposta varia conforme o tipo de célula. Não há demonstração clínica de que essas mudanças prolonguem a vida humana.",
+    "termos": "epithalon epitalona telômeros longevidade envelhecimento celular",
+    "referencias": [
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "FDA. Avaliação de riscos potenciais de substâncias usadas em manipulação, incluindo Epitalon."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14501183/",
+        "titulo": "Anisimov VN et al. Epitalon, marcadores de envelhecimento e sobrevida em camundongos SHR (Biogerontology, 2003)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40908429/",
+        "titulo": "Estudo da Universidade Brunel sobre Epitalon, telomerase e ALT em linhagens celulares humanas (Biogerontology, 2025)."
+      }
+    ]
+  },
+  {
+    "slug": "tirzepatida",
+    "nome": "Tirzepatida",
+    "categoria": "metabolismo",
+    "resumo": "Molécula que atua em duas vias hormonais ligadas à glicemia e ao apetite.",
+    "mecanismo": "A ativação dos receptores de GIP e GLP-1 estimula a liberação de insulina quando a glicose está elevada. Também influencia a saciedade e o esvaziamento do estômago.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou medicamentos com tirzepatida para diabetes tipo 2 e para controle do peso em populações específicas. Outra indicação é a apneia obstrutiva do sono moderada a grave em adultos com obesidade.",
+    "termos": "tirzepatide glp1 gip glp-1 fome saciedade emagrecimento obesidade composição corporal peso diabetes apneia glicose",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf",
+        "titulo": "FDA. Indicações da tirzepatida no diabetes tipo 2 (2026)."
+      },
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+        "titulo": "FDA. Indicações da tirzepatida para controle do peso e apneia obstrutiva do sono (2026)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40353578/",
+        "titulo": "Aronne LJ et al. Comparação de tirzepatida e semaglutida, SURMOUNT-5 (N Engl J Med, 2025)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39996356/",
+        "titulo": "Look M et al. Composição corporal durante a perda de peso no SURMOUNT-1 (Diabetes Obes Metab, 2025)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38078870/",
+        "titulo": "Aronne LJ et al. Continuação da tirzepatida para manutenção da perda de peso, SURMOUNT-4 (JAMA, 2024)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2206038",
+        "titulo": "Jastreboff AM et al. Tirzepatida semanal para o tratamento da obesidade, SURMOUNT-1 (N Engl J Med, 2022)."
+      }
+    ]
+  },
+  {
+    "slug": "cagrilintide",
+    "nome": "Cagrilintida",
+    "categoria": "metabolismo",
+    "resumo": "Análogo da amilina, hormônio envolvido na sensação de saciedade.",
+    "mecanismo": "A cagrilintida ativa receptores da amilina em regiões do cérebro que recebem sinais sobre a alimentação e ajudam a regular o tamanho das refeições.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou a combinação de cagrilintida e semaglutida para controle de peso em adultos com obesidade ou em adultos com sobrepeso e ao menos uma condição associada ao peso. Essa indicação não se estende à cagrilintida isolada.",
+    "termos": "cagrilintide amilina apetite fome saciedade obesidade emagrecimento peso semaglutida",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+        "titulo": "FDA. Informação regulatória sobre semaglutida em associação com cagrilintida (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "tesamorelin",
+    "nome": "Tesamorelina",
+    "categoria": "metabolismo",
+    "resumo": "Análogo hormonal estudado no acúmulo de gordura abdominal associado ao HIV.",
+    "mecanismo": "A tesamorelina imita o hormônio liberador do hormônio do crescimento, o GHRH. Isso estimula a hipófise a liberar GH, que participa do metabolismo das gorduras.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou a tesamorelina para reduzir o excesso de gordura abdominal em adultos com HIV e lipodistrofia. A indicação não inclui o controle geral do peso.",
+    "termos": "tesamorelin gh ghrh gordura visceral composição corporal hiv lipodistrofia",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+        "titulo": "FDA. Indicação da tesamorelina em adultos com HIV e lipodistrofia (2025)."
+      },
+      {
+        "url": "https://www.wada-ama.org/en/prohibited-list",
+        "titulo": "Agência Mundial Antidopagem. Lista de substâncias e métodos proibidos."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31611038/",
+        "titulo": "Stanley TL et al. Tesamorelina em pessoas com HIV e esteatose hepática (Lancet HIV, 2019)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18690162/",
+        "titulo": "Falutz J et al. Segurança e efeitos da tesamorelina na extensão de 26 semanas (AIDS, 2008)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28617838/",
+        "titulo": "Clemmons DR et al. Segurança e efeitos metabólicos da tesamorelina no diabetes tipo 2 (PLOS ONE, 2017)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+        "titulo": "Falutz J et al. Efeitos metabólicos de um fator liberador de GH em pessoas com HIV (N Engl J Med, 2007)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20554713/",
+        "titulo": "Falutz J et al. Análise conjunta de dois ensaios de fase 3 com extensão de segurança (J Clin Endocrinol Metab, 2010)."
+      }
+    ]
+  },
+  {
+    "slug": "5-amino-1mq",
+    "nome": "5-Amino-1MQ",
+    "categoria": "metabolismo",
+    "resumo": "Pequena molécula estudada no metabolismo do tecido adiposo.",
+    "mecanismo": "O composto inibe a NNMT, enzima que transforma a nicotinamida. Essa alteração pode modificar a quantidade de nicotinamida disponível para produzir NAD+ nas células de gordura.",
+    "evidencia": "preclinica",
+    "nota": "As mudanças de peso e composição corporal foram observadas principalmente em camundongos. A eficácia em pessoas permanece incerta.",
+    "termos": "5amino1mq nnmt tecido adiposo gordura composição corporal metabolismo nicotinamida",
+    "referencias": [
+      {
+        "url": "https://doi.org/10.1038/nature13198",
+        "titulo": "Kraus D et al. Redução da expressão de NNMT em camundongos com obesidade induzida por dieta (Nature, 2014)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29155147/",
+        "titulo": "Neelakantan H et al. Inibidores de NNMT em modelos de obesidade induzida por dieta (Biochem Pharmacol, 2018)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39161060/",
+        "titulo": "Neelakantan H et al. Inibição de NNMT e alterações metabólicas ligadas à obesidade em camundongos (Diabetes Obes Metab, 2024)."
+      }
+    ]
+  },
+  {
+    "slug": "aod-9604",
+    "nome": "AOD-9604",
+    "categoria": "metabolismo",
+    "resumo": "Fragmento modificado do hormônio do crescimento estudado na obesidade.",
+    "mecanismo": "Em roedores, pesquisadores investigaram se esse fragmento altera a mobilização e o uso de gorduras como fonte de energia.",
+    "evidencia": "limitada",
+    "nota": "Um ensaio de 24 semanas em pessoas com obesidade não demonstrou perda de peso significativamente maior que a observada com placebo.",
+    "termos": "aod9604 gh gordura lipólise emagrecimento peso obesidade",
+    "referencias": [
+      {
+        "url": "https://www.wada-ama.org/en/prohibited-list",
+        "titulo": "Agência Mundial Antidopagem. Lista de substâncias e métodos proibidos."
+      },
+      {
+        "url": "https://www.fda.gov/media/183584/download",
+        "titulo": "FDA. Revisão clínica e de segurança de AOD-9604 para o comitê consultivo sobre manipulação (2024)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11713213/",
+        "titulo": "Heffernan M et al. AOD-9604, metabolismo de lipídios e receptor adrenérgico beta-3 em camundongos (Endocrinology, 2001)."
+      },
+      {
+        "url": "https://www.nature.com/articles/0801740",
+        "titulo": "Heffernan MA et al. Oxidação de gordura e peso após administração de um fragmento de hGH em camundongos (Int J Obes, 2001)."
+      }
+    ]
+  },
+  {
+    "slug": "tb-500",
+    "nome": "TB-500",
+    "categoria": "recuperacao",
+    "resumo": "Nome usado para um fragmento de sete aminoácidos da timosina beta-4.",
+    "mecanismo": "O fragmento corresponde a uma região da timosina beta-4 envolvida na interação com a actina, proteína que participa do movimento celular. Essa relação motiva pesquisas sobre cicatrização.",
+    "evidencia": "preclinica",
+    "nota": "Parte importante da literatura sobre reparo de tecidos avaliou a timosina beta-4 inteira. Esses resultados não comprovam o efeito do fragmento em pessoas.",
+    "termos": "tb500 timosina beta 4 thymosin lesão tecidos cicatrização reparo tendões",
+    "referencias": [
+      {
+        "url": "https://www.wada-ama.org/en/prohibited-list",
+        "titulo": "Agência Mundial Antidopagem. Lista de substâncias e métodos proibidos."
+      },
+      {
+        "url": "https://www.fda.gov/media/193349/download",
+        "titulo": "FDA. Revisão do fragmento LKKTETQ da timosina beta-4 para o comitê consultivo."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22962027/",
+        "titulo": "Esposito S et al. Identificação do fragmento N-acetilado em um produto TB-500 (Drug Test Anal, 2012)."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820614/",
+        "titulo": "Sosne G et al. Estudo SEER-1 sobre timosina beta-4 oftálmica na ceratopatia neurotrófica (Int J Mol Sci, 2022, publicação online)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34346165/",
+        "titulo": "Wang X et al. Segurança, tolerabilidade e farmacocinética da timosina beta-4 humana recombinante em fase 1 (J Cell Mol Med, 2021)."
+      }
+    ]
+  },
+  {
+    "slug": "ipamorelin",
+    "nome": "Ipamorelina",
+    "categoria": "recuperacao",
+    "resumo": "Peptídeo que ativa o receptor da grelina e influencia a liberação de GH.",
+    "mecanismo": "A ligação ao receptor GHS-R1a estimula a hipófise a liberar o hormônio do crescimento, também chamado GH.",
+    "evidencia": "limitada",
+    "nota": "Estudos em voluntários mediram variações hormonais. Esses dados não demonstram recuperação mais rápida de lesões ou aumento de força muscular.",
+    "termos": "ipamorelin grelina hormônio do crescimento gh hipófise recuperação muscular",
+    "referencias": [
+      {
+        "url": "https://www.fda.gov/media/182088/download",
+        "titulo": "FDA. Revisão da ipamorelina para o comitê consultivo sobre manipulação (2024)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9849822/",
+        "titulo": "Raun K et al. Caracterização da ipamorelina como secretagogo de GH (Eur J Endocrinol, 1998)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10496658/",
+        "titulo": "Gobburu JVS et al. Modelagem farmacocinética e farmacodinâmica da ipamorelina em voluntários humanos (Pharm Res, 1999)."
+      }
+    ]
+  },
+  {
+    "slug": "cjc-1295",
+    "nome": "CJC-1295",
+    "categoria": "recuperacao",
+    "resumo": "Análogo do hormônio que sinaliza à hipófise quando liberar GH.",
+    "mecanismo": "O CJC-1295 ativa o receptor de GHRH. Na versão com DAC, a ligação à albumina prolonga sua permanência na circulação.",
+    "evidencia": "limitada",
+    "nota": "Os estudos com a versão com DAC avaliaram os níveis de GH e IGF-1. As conclusões sobre duração do efeito não se aplicam automaticamente à variante sem DAC.",
+    "termos": "cjc1295 mod grf dac ghrh hipófise gh igf-1 hormônio do crescimento recuperação muscular",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16352683/",
+        "titulo": "Teichman SL et al. Estimulação prolongada de GH e IGF-1 por CJC-1295 com DAC (J Clin Endocrinol Metab, 2006)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16822960/",
+        "titulo": "Alba M et al. CJC-1295 de ação prolongada em camundongos com deficiência de GHRH (Am J Physiol Endocrinol Metab, 2006)."
+      }
+    ]
+  },
+  {
+    "slug": "thymosin-alpha-1",
+    "nome": "Timosina alfa-1",
+    "categoria": "recuperacao",
+    "resumo": "Peptídeo estudado na regulação da resposta imune durante infecções.",
+    "mecanismo": "A timosina alfa-1 participa de vias de sinalização que influenciam a maturação e a atividade dos linfócitos T, células do sistema imune.",
+    "evidencia": "clinica",
+    "nota": "No ensaio de fase 3 TESTS, a mortalidade em 28 dias entre adultos com sepse não diferiu significativamente entre os grupos que receberam timosina alfa-1 e placebo.",
+    "termos": "thymosin alpha 1 ta1 timalfasina imunidade defesa imunologia inflamação sepse",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23327199/",
+        "titulo": "Wu J et al. Ensaio ETASS sobre timosina alfa-1 em sepse grave (Crit Care, 2013)."
+      },
+      {
+        "url": "https://www.bmj.com/content/388/bmj-2024-082583",
+        "titulo": "Ensaio TESTS de fase 3 sobre a eficácia e a segurança da timosina alfa-1 em sepse (BMJ, 2025)."
+      }
+    ]
+  },
+  {
+    "slug": "ara-290",
+    "nome": "ARA-290",
+    "categoria": "recuperacao",
+    "resumo": "A cibinetida é estudada em lesões das pequenas fibras nervosas.",
+    "mecanismo": "Esse peptídeo deriva de uma região da eritropoetina. A hipótese é que ative sinais de proteção dos tecidos em resposta à inflamação.",
+    "evidencia": "limitada",
+    "nota": "Um pequeno ensaio em pessoas com sarcoidose detectou mudanças nas fibras nervosas da córnea. A diferença de dor em relação ao placebo não foi estatisticamente significativa.",
+    "termos": "ara290 cibinetide neuropatia fibras nervosas dor formigamento nervos inflamação",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24136731/",
+        "titulo": "Dahan A et al. ARA-290 e neuropatia de fibras finas associada à sarcoidose (Mol Med, 2013)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32674280/",
+        "titulo": "Lois N et al. Ensaio de fase 2 de cibinetida no edema macular diabético (J Clin Med, 2020)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28475703/",
+        "titulo": "Culver DA et al. Ensaio de dose de cibinetida na sarcoidose (Invest Ophthalmol Vis Sci, 2017)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25387363/",
+        "titulo": "Brines M et al. ARA-290 e sintomas neuropáticos em pessoas com diabetes tipo 2 (Mol Med, 2015)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18676614/",
+        "titulo": "Brines M et al. Peptídeos de proteção tecidual derivados da estrutura da eritropoietina (PNAS, 2008)."
+      }
+    ]
+  },
+  {
+    "slug": "cartalax",
+    "nome": "Cartalax",
+    "categoria": "recuperacao",
+    "resumo": "Tripeptídeo investigado no envelhecimento das células de sustentação da pele.",
+    "mecanismo": "Em culturas de fibroblastos, o tripeptídeo AED alterou marcadores da morte celular programada. Os fibroblastos produzem parte das proteínas que dão estrutura ao tecido.",
+    "evidencia": "preclinica",
+    "nota": "Os resultados em células da pele não demonstram regeneração de cartilagem nem melhora da mobilidade das articulações em pessoas.",
+    "termos": "cartalaks aed fibroblastos cartilagem articulações tecido conjuntivo pele envelhecimento",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37782637/",
+        "titulo": "Myakisheva SN et al. Fenótipo secretor de condrócitos no envelhecimento e perspectivas de biorregulação peptídica (2023)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27259496/",
+        "titulo": "Linkova NS et al. Regulação peptídica de funções de fibroblastos cutâneos durante o envelhecimento in vitro (Bull Exp Biol Med, 2016)."
+      }
+    ]
+  },
+  {
+    "slug": "kpv",
+    "nome": "KPV",
+    "categoria": "recuperacao",
+    "resumo": "Fragmento do hormônio alfa-MSH estudado na inflamação intestinal.",
+    "mecanismo": "O transportador PepT1 facilita a entrada do KPV em células intestinais. Em laboratório, esse processo foi associado a mudanças em sinais que regulam a inflamação.",
+    "evidencia": "preclinica",
+    "nota": "As pesquisas incluem culturas celulares e modelos de colite em camundongos. Faltam ensaios clínicos que esclareçam o efeito em doenças intestinais humanas.",
+    "termos": "intestino colite mucosa barreira intestinal inflamação alfa msh",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18061177/",
+        "titulo": "Dalmasso G et al. Captação de KPV pelo transportador PepT1 e inflamação intestinal (Gastroenterology, 2008)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27458604/",
+        "titulo": "Viennois E et al. KPV e PepT1 em modelo de colite em camundongos (Cell Mol Gastroenterol Hepatol, 2016)."
+      }
+    ]
+  },
+  {
+    "slug": "glutationa",
+    "nome": "Glutationa",
+    "categoria": "recuperacao",
+    "resumo": "Tripeptídeo que ajuda as células a neutralizar compostos oxidantes.",
+    "mecanismo": "Ao participar da neutralização de peróxidos, a glutationa passa da forma reduzida para a oxidada. A célula pode reciclá-la e reiniciar o ciclo.",
+    "evidencia": "manipulacao",
+    "nota": "A glutationa consta na categoria 1 da política provisória da FDA para manipulação sob a seção 503A. Essa classificação indica avaliação em andamento e não comprova benefícios clínicos da suplementação.",
+    "termos": "glutathione gsh gssg antioxidante estresse oxidativo defesa celular",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22995213/",
+        "titulo": "Lu SC. Síntese da glutationa. Biochim Biophys Acta, 2013."
+      },
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-highlights-concerns-using-dietary-ingredient-glutathione-compound-sterile-injectables",
+        "titulo": "FDA. Riscos de usar glutationa de grau alimentar no preparo de produtos injetáveis."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28490897/",
+        "titulo": "Weschawalit S et al. Glutationa e parâmetros de pele. Clin Cosmet Investig Dermatol, 2017."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21875351/",
+        "titulo": "Allen J, Bradley RD. Glutationa oral e marcadores de estresse oxidativo. J Altern Complement Med, 2011."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24791752/",
+        "titulo": "Richie JP Jr et al. Ensaio controlado sobre suplementação oral e reservas de glutationa. Eur J Nutr, 2015."
+      },
+      {
+        "url": "https://www.fda.gov/media/94155/download",
+        "titulo": "FDA. Substâncias em avaliação na seção 503A."
+      }
+    ]
+  },
+  {
+    "slug": "melanotan-2",
+    "nome": "Melanotan II",
+    "categoria": "pele",
+    "resumo": "Análogo de melanocortina estudado na pigmentação e em respostas fora da pele.",
+    "mecanismo": "O Melanotan II ativa receptores de melanocortina nos melanócitos, células produtoras de melanina. Outros receptores sensíveis ao composto estão presentes no sistema nervoso.",
+    "evidencia": "limitada",
+    "nota": "Estudos iniciais envolveram poucos participantes e registraram efeitos adversos como náusea. A segurança para fins estéticos não foi estabelecida.",
+    "termos": "melanotan 2 mt2 pigmentação melanina bronzeamento pele",
+    "referencias": [
+      {
+        "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "titulo": "FDA. Avaliação de riscos de segurança e relatos de eventos adversos com Melanotan II."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8637402/",
+        "titulo": "Dorr RT et al. Estudo piloto de fase I do Melanotan II, com três participantes (Life Sciences, 1996)."
+      }
+    ]
+  },
+  {
+    "slug": "pt-141",
+    "nome": "PT-141",
+    "categoria": "sexual",
+    "resumo": "A bremelanotida foi estudada em mulheres que sentem sofrimento pela perda de desejo sexual.",
+    "mecanismo": "A bremelanotida ativa receptores de melanocortina, inclusive no sistema nervoso central. A ligação entre essa ativação e as alterações no desejo ainda não está totalmente esclarecida.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou a bremelanotida para o transtorno do desejo sexual hipoativo adquirido e generalizado em mulheres na pré-menopausa. A indicação não inclui melhora do desempenho sexual.",
+    "termos": "pt141 bremelanotide bremelanotida libido desejo sexual saúde feminina",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf",
+        "titulo": "Consultar a bula da FDA"
+      },
+      {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
+        "titulo": "Informações de prescrição do Vyleesi (bremelanotida). Bula dos Estados Unidos, DailyMed."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31599840/",
+        "titulo": "Kingsberg SA et al. Bremelanotida para transtorno do desejo sexual hipoativo, dois ensaios randomizados de fase 3 (RECONNECT, Obstet Gynecol, 2019)."
+      }
+    ]
+  },
+  {
+    "slug": "ahk-cu",
+    "nome": "AHK-Cu",
+    "categoria": "pele",
+    "resumo": "Complexo de cobre e um tripeptídeo investigado na biologia dos folículos capilares.",
+    "mecanismo": "Em culturas celulares, o AHK-Cu influenciou a multiplicação de células da papila dérmica, estrutura que participa do ciclo de crescimento dos fios.",
+    "evidencia": "preclinica",
+    "nota": "Os trabalhos com folículos humanos isolados não estabelecem efeito clínico contra a queda de cabelo.",
+    "termos": "ahkcu cobre cabelo cabelos fios couro cabeludo queda capilar alopecia",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17703734/",
+        "titulo": "Pyo HK et al. AHK-Cu e crescimento de folículos capilares humanos em laboratório (Arch Pharm Res, 2007)."
+      }
+    ]
+  },
+  {
+    "slug": "oxytocin",
+    "nome": "Ocitocina",
+    "categoria": "sexual",
+    "resumo": "Hormônio envolvido nas contrações uterinas, na amamentação e em pesquisas sobre vínculos sociais.",
+    "mecanismo": "A ativação de receptores de ocitocina estimula contrações no útero e a ejeção de leite nas mamas. No cérebro, a molécula participa de circuitos ligados ao comportamento social.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou medicamentos com ocitocina para indicações obstétricas, entre elas a indução do parto por necessidade médica. A aprovação não contempla o aumento da libido.",
+    "termos": "oxytocin oxitocina desejo libido vínculos parto amamentação",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018261Orig1s041lbl.pdf",
+        "titulo": "FDA. Indicações obstétricas da ocitocina (2021)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38626843/",
+        "titulo": "Zhou H et al. Ocitocina e comportamento social em mamíferos (Peptides, 2024)."
+      }
+    ]
+  },
+  {
+    "slug": "kisspeptin",
+    "nome": "Kisspeptina",
+    "categoria": "sexual",
+    "resumo": "Peptídeo que participa do controle hormonal da reprodução.",
+    "mecanismo": "A kisspeptina ativa receptores em neurônios do hipotálamo que liberam GnRH. Esse sinal regula a produção de hormônios da hipófise envolvidos na função dos ovários e dos testículos.",
+    "evidencia": "limitada",
+    "nota": "Pequenos ensaios em pessoas com baixo desejo sexual avaliaram respostas cerebrais a estímulos. Os efeitos sobre os sintomas no longo prazo ainda são incertos.",
+    "termos": "kisspeptin quisspeptina libido desejo fertilidade reprodução gnrh",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36287566/",
+        "titulo": "Thurston L et al. Ensaio clínico sobre kisspeptina em mulheres com transtorno do desejo sexual hipoativo (JAMA Netw Open, 2022)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36735255/",
+        "titulo": "Mills EG et al. Ensaio clínico sobre kisspeptina em homens com transtorno do desejo sexual hipoativo (JAMA Netw Open, 2023)."
+      }
+    ]
+  },
+  {
+    "slug": "melanotan-1",
+    "nome": "Melanotan I",
+    "categoria": "pele",
+    "resumo": "A afamelanotida é um análogo hormonal que estimula a produção de pigmento na pele.",
+    "mecanismo": "A molécula ativa o receptor MC1R nos melanócitos, favorecendo a produção de eumelanina, um tipo de melanina que absorve parte da radiação luminosa.",
+    "evidencia": "fda",
+    "nota": "A FDA aprovou a afamelanotida para ampliar o tempo de exposição à luz sem dor em adultos com protoporfiria eritropoiética e histórico de reações fototóxicas. A indicação não inclui bronzeamento estético.",
+    "termos": "melanotan 1 mt1 afamelanotide melanina pigmentação sensibilidade luz pele",
+    "referencias": [
+      {
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/210797s007lbl.pdf",
+        "titulo": "FDA. Indicação da afamelanotida para protoporfiria eritropoiética (2024)."
+      }
+    ]
+  },
+  {
+    "slug": "eloralintide",
+    "nome": "Eloralintida",
+    "categoria": "metabolismo",
+    "resumo": "Molécula de ação prolongada investigada na regulação da saciedade.",
+    "mecanismo": "A eloralintida ativa seletivamente receptores de amilina, que participam da comunicação entre o sistema digestivo e os circuitos cerebrais ligados ao apetite.",
+    "evidencia": "limitada",
+    "nota": "Um ensaio de fase 2 avaliou peso e eventos adversos ao longo de 48 semanas. A duração do estudo limita as conclusões sobre segurança a longo prazo.",
+    "termos": "eloralintide amilina apetite saciedade fome peso emagrecimento obesidade",
+    "referencias": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41207310/",
+        "titulo": "Billings LK et al. Ensaio clínico de fase 2 sobre a eloralintida em pessoas com obesidade (Lancet, 2025)."
+      }
+    ]
+  }
+]
